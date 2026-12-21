@@ -1,0 +1,338 @@
+import { useEffect, useRef, useState } from 'react';
+import type { GameModule, ItemRecord, Mode, Outcome, RunResult } from '../games/types';
+import { mixSeed, newSeed } from '../lib/rng';
+import { newId, store, type ItemLog } from '../lib/db';
+import { useKeys } from '../lib/hooks';
+
+export interface RunnerProps {
+  game: GameModule;
+  mode: Mode;
+  /** Drill: starting level (then adaptive). */
+  startLevel?: number;
+  /** Fix the run seed to replay a run exactly. */
+  seed?: number;
+  tutorialRounds?: number;
+  batteryId?: string;
+  batterySession?: string;
+  onFinish: (result: RunResult) => void;
+  /** Leave without a result (drill: "Quit"; test: "Abandon"). */
+  onQuit?: () => void;
+}
+
+interface Current {
+  round: number;
+  level: number;
+  seed: number;
+  item: unknown;
+}
+
+function fmtClock(ms: number): string {
+  const s = Math.ceil(ms / 1000);
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}
+
+/**
+ * Runs one game in one mode: serves items, enforces timers, scores, logs every item.
+ * Timers use the wall clock, so leaving the tab does not pause anything (as in the real test).
+ */
+export function GameRunner(props: RunnerProps) {
+  const { game, mode, startLevel = 1, tutorialRounds = 3, onFinish, onQuit } = props;
+  const cfg = game.config;
+  const tutorial = mode === 'tutorial';
+  const feedbackOn = mode !== 'test' || !!game.liveFeedbackInTest;
+  const roundsLimit = tutorial ? tutorialRounds : mode === 'drill' || cfg.openEnded ? Infinity : cfg.rounds;
+  const totalMs = !tutorial && mode !== 'drill' && cfg.totalSeconds ? cfg.totalSeconds * 1000 : null;
+
+  const run = useRef({
+    id: newId(),
+    seed: props.seed ?? newSeed(),
+    startedAt: Date.now(),
+    round: -1,
+    level: startLevel,
+    recent: [] as boolean[],
+    streak: 0,
+    score: 0,
+    records: [] as ItemRecord[],
+    itemStart: 0,
+    itemDeadline: null as number | null,
+    totalDeadline: null as number | null,
+    partial: undefined as unknown,
+    answered: false,
+    ended: false,
+    pending: 0 as number,
+  }).current;
+
+  const [cur, setCur] = useState<Current | null>(null);
+  const [reveal, setReveal] = useState<Outcome | null>(null);
+  const [waitNext, setWaitNext] = useState(false);
+  const [, setTick] = useState(0);
+
+  function perItemMs(round: number): number | null {
+    if (tutorial) return null;
+    const p = cfg.perRoundSeconds;
+    if (p == null) {
+      if (mode === 'drill' && cfg.totalSeconds && !cfg.openEnded) return (cfg.totalSeconds / cfg.rounds) * 1000;
+      return null;
+    }
+    if (Array.isArray(p)) {
+      if (mode === 'drill') return (p.reduce((a, b) => a + b, 0) / p.length) * 1000;
+      return p[Math.min(round, p.length - 1)] * 1000;
+    }
+    return p * 1000;
+  }
+
+  function levelFor(round: number): number {
+    if (tutorial) return 1;
+    if (mode === 'drill') return run.level;
+    if (game.testLevel) return game.testLevel(round, cfg.rounds);
+    return Math.min(cfg.maxLevel, 1 + Math.floor((round * cfg.maxLevel) / cfg.rounds));
+  }
+
+  function startItem(round: number) {
+    const level = levelFor(round);
+    const seed = mixSeed(run.seed, round);
+    const item = game.generate(level, seed);
+    run.round = round;
+    run.itemStart = Date.now();
+    const per = perItemMs(round);
+    run.itemDeadline = per ? run.itemStart + per : null;
+    run.partial = undefined;
+    run.answered = false;
+    setReveal(null);
+    setWaitNext(false);
+    setCur({ round, level, seed, item });
+  }
+
+  function end() {
+    if (run.ended) return;
+    run.ended = true;
+    window.clearTimeout(run.pending);
+    const recs = run.records;
+    const result: RunResult = {
+      runId: run.id,
+      gameId: game.id,
+      mode,
+      startedAt: run.startedAt,
+      endedAt: Date.now(),
+      score: run.score,
+      items: recs,
+      correct: recs.filter((r) => r.outcome.correct).length,
+      avgMs: recs.length ? Math.round(recs.reduce((a, r) => a + r.ms, 0) / recs.length) : 0,
+      batteryId: props.batteryId,
+    };
+    if (!tutorial) {
+      void store.putRun({
+        id: result.runId,
+        gameId: game.id,
+        mode,
+        batteryId: props.batteryId,
+        batterySession: props.batterySession,
+        startedAt: result.startedAt,
+        endedAt: result.endedAt,
+        score: result.score,
+        rounds: recs.length,
+        correct: result.correct,
+        avgMs: result.avgMs,
+      });
+    }
+    onFinish(result);
+  }
+
+  function next() {
+    if (run.ended) return;
+    const r = run.round + 1;
+    if (r >= roundsLimit || (run.totalDeadline != null && Date.now() >= run.totalDeadline)) {
+      end();
+      return;
+    }
+    startItem(r);
+  }
+
+  function finishItem(answer: unknown, timedOut: boolean) {
+    if (run.answered || run.ended || !curRef.current) return;
+    run.answered = true;
+    const c = curRef.current;
+    const ms = Date.now() - run.itemStart;
+    const outcome: Outcome = { ...game.score(c.item, answer, ms, timedOut) };
+    run.streak = outcome.correct ? run.streak + 1 : 0;
+    if (outcome.correct && game.bonus) {
+      const b = game.bonus(run.streak);
+      if (b) {
+        outcome.points += b;
+        outcome.detail = { ...outcome.detail, bonus: b };
+      }
+    }
+    run.score += outcome.points;
+    const rec: ItemRecord = { round: c.round, level: c.level, seed: c.seed, item: c.item, answer, outcome, ms, timedOut };
+    run.records.push(rec);
+
+    if (!tutorial) {
+      const log: ItemLog = {
+        runId: run.id,
+        gameId: game.id,
+        mode,
+        round: c.round,
+        level: c.level,
+        seed: c.seed,
+        prompt: game.prompt(c.item),
+        answer: game.answerText(c.item, answer),
+        correct: outcome.correct,
+        points: outcome.points,
+        ms,
+        timedOut,
+        detail: outcome.detail,
+        ts: Date.now(),
+      };
+      void store.addItems([log]);
+    }
+
+    if (mode === 'drill') {
+      // Adaptive: 3 right in a row -> harder; 2 wrong in a row -> easier.
+      run.recent.push(outcome.correct);
+      const last = run.recent.slice(-3);
+      if (last.length === 3 && last.every(Boolean)) {
+        run.level = Math.min(cfg.maxLevel, run.level + 1);
+        run.recent = [];
+      } else if (last.length >= 2 && !last[last.length - 1] && !last[last.length - 2]) {
+        run.level = Math.max(1, run.level - 1);
+        run.recent = [];
+      }
+    }
+
+    if (run.totalDeadline != null && Date.now() >= run.totalDeadline) {
+      end();
+      return;
+    }
+    if (feedbackOn) {
+      setReveal(outcome);
+      if (tutorial || (game.explainAfter && mode === 'drill')) {
+        setWaitNext(true);
+      } else {
+        run.pending = window.setTimeout(next, game.feedbackMs ?? 450);
+      }
+    } else {
+      setReveal(null);
+      run.pending = window.setTimeout(next, 150);
+    }
+  }
+
+  const curRef = useRef<Current | null>(null);
+  curRef.current = cur;
+  const fns = useRef({ finishItem, next, end });
+  fns.current = { finishItem, next, end };
+
+  useEffect(() => {
+    if (run.round === -1) {
+      run.totalDeadline = totalMs ? Date.now() + totalMs : null;
+      startItem(0);
+    }
+    const id = window.setInterval(() => {
+      if (run.ended) return;
+      const now = Date.now();
+      if (!run.answered && run.itemDeadline != null && now >= run.itemDeadline) {
+        fns.current.finishItem(run.partial, true);
+      } else if (run.totalDeadline != null && now >= run.totalDeadline) {
+        if (!run.answered) fns.current.finishItem(run.partial, true);
+        else fns.current.end();
+      }
+      setTick((t) => (t + 1) % 1_000_000);
+    }, 100);
+    return () => {
+      window.clearInterval(id);
+      window.clearTimeout(run.pending);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useKeys(waitNext, { Enter: () => fns.current.next(), ' ': () => fns.current.next() });
+
+  if (!cur) return null;
+  const View = game.View;
+  const now = Date.now();
+  const itemLeft = run.itemDeadline != null && !run.answered ? Math.max(0, run.itemDeadline - now) : null;
+  const itemTotal = perItemMs(cur.round);
+  const totalLeft = run.totalDeadline != null ? Math.max(0, run.totalDeadline - now) : null;
+  const showScore = feedbackOn && !tutorial;
+
+  let roundLabel: string;
+  if (tutorial) roundLabel = `Practice ${cur.round + 1} of ${tutorialRounds}`;
+  else if (mode === 'drill') roundLabel = `Item ${cur.round + 1} · level ${cur.level}`;
+  else if (cfg.openEnded) roundLabel = `Puzzle ${cur.round + 1}`;
+  else roundLabel = `Round ${cur.round + 1} of ${cfg.rounds}`;
+
+  return (
+    <div className="runner">
+      <div className="runner-bar">
+        <div className="runner-title">
+          <strong>{game.name}</strong>
+          <span className="muted">{roundLabel}</span>
+        </div>
+        <div className="runner-stats">
+          {showScore && game.bonus && run.streak >= 3 && <span className="pill pill-accent">Streak {run.streak}</span>}
+          {showScore && <span className="pill">Score {run.score}</span>}
+          {totalLeft != null && (
+            <span className={'pill' + (totalLeft < 15000 ? ' pill-warn' : '')} aria-label="Time left in this game">
+              ⏱ {fmtClock(totalLeft)}
+            </span>
+          )}
+          {mode === 'drill' && (
+            <button className="btn btn-small" onClick={() => fns.current.end()}>
+              End drill
+            </button>
+          )}
+          {onQuit && mode !== 'drill' && (
+            <button
+              className="btn btn-small btn-ghost"
+              onClick={() => {
+                if (confirm(mode === 'test' ? 'Abandon the rest of this test? This game will not count; games you have finished are kept.' : 'Quit this run?')) {
+                  run.ended = true;
+                  onQuit();
+                }
+              }}
+            >
+              {mode === 'test' ? 'Abandon' : 'Quit'}
+            </button>
+          )}
+        </div>
+      </div>
+      <div className="timer-track" aria-hidden>
+        {itemLeft != null && itemTotal ? (
+          <div
+            className={'timer-fill' + (itemLeft / itemTotal < 0.25 ? ' timer-low' : '')}
+            style={{ width: `${(itemLeft / itemTotal) * 100}%` }}
+          />
+        ) : null}
+      </div>
+      <div className="runner-stage">
+        <View
+          key={cur.round}
+          item={cur.item}
+          report={(a: unknown) => {
+            if (!run.answered) run.partial = a;
+          }}
+          submit={(a: unknown) => {
+            run.partial = a;
+            fns.current.finishItem(a, false);
+          }}
+          active={!run.answered && !run.ended}
+          reveal={reveal}
+          practice={tutorial}
+          feedback={feedbackOn}
+          review={waitNext}
+        />
+      </div>
+      {waitNext && (
+        <div className="runner-next">
+          {reveal && (
+            <span className={'verdict ' + (reveal.correct ? 'good' : 'bad')} role="status">
+              {reveal.correct ? '✓ Right' : run.partial == null ? '✗ Time up' : '✗ Not right'}
+            </span>
+          )}
+          <button className="btn btn-primary" onClick={() => fns.current.next()} autoFocus>
+            {cur.round + 1 >= roundsLimit ? 'Finish' : 'Next'} <kbd>Enter</kbd>
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}

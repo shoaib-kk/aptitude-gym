@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "v001",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "Since the 1990s, the sport has _____ much more popular.",
+    "options": [
+      "become",
+      "became",
+      "becoming",
+      "becomes"
+    ],
+    "answer": 0,
+    "explain": "After 'has', the past participle 'become' is required."
+  },
+  {
+    "id": "v002",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "Each of the new employees _____ required to complete the induction.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "be"
+    ],
+    "answer": 1,
+    "explain": "'Each' is singular, so it takes 'is'."
+  },
+  {
+    "id": "v003",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The manager gave the report to Sam and _____.",
+    "options": [
+      "I",
+      "myself",
+      "me",
+      "mine"
+    ],
+    "answer": 2,
+    "explain": "After the preposition 'to', the object pronoun 'me' is used."
+  },
+  {
+    "id": "v004",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "To _____ should I address the complaint?",
+    "options": [
+      "who",
+      "whose",
+      "whoever",
+      "whom"
+    ],
+    "answer": 3,
+    "explain": "'Whom' is the object of the preposition 'to'."
+  },
+  {
+    "id": "v005",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "This printer is _____ than the old one.",
+    "options": [
+      "faster",
+      "more fast",
+      "fastest",
+      "most fast"
+    ],
+    "answer": 0,
+    "explain": "One-syllable adjectives form the comparative with -er."
+  },
+  {
+    "id": "v006",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "There were _____ errors in this report than in the last one.",
+    "options": [
+      "less",
+      "fewer",
+      "lesser",
+      "least"
+    ],
+    "answer": 1,
+    "explain": "'Errors' can be counted, so use 'fewer'."
+  },
+  {
+    "id": "v007",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The new policy will _____ everyone in the department.",
+    "options": [
+      "effect",
+      "affects",
+      "affect",
+      "effects"
+    ],
+    "answer": 2,
+    "explain": "'Affect' is the verb meaning to influence; 'will' needs the base form."
+  },
+  {
+    "id": "v008",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "She _____ the folder on the desk and left.",
+    "options": [
+      "lay",
+      "lain",
+      "lied",
+      "laid"
+    ],
+    "answer": 3,
+    "explain": "'Laid' is the past tense of 'lay' (to put something down)."
+  },
+  {
+    "id": "v009",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "By the time we arrived, the meeting _____.",
+    "options": [
+      "had already started",
+      "has already started",
+      "already starts",
+      "will already start"
+    ],
+    "answer": 0,
+    "explain": "The past perfect shows an action completed before another past event."
+  },
+  {
+    "id": "v010",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "Neither the supervisor nor the clerks _____ available today.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "being"
+    ],
+    "answer": 1,
+    "explain": "The verb agrees with the nearer subject, 'clerks', which is plural."
+  },
+  {
+    "id": "v011",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "She is the _____ of the two sisters.",
+    "options": [
+      "tallest",
+      "more tall",
+      "taller",
+      "most tall"
+    ],
+    "answer": 2,
+    "explain": "Comparing two people uses the comparative 'taller'."
+  },
+  {
+    "id": "v012",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "He is interested _____ learning to code.",
+    "options": [
+      "at",
+      "on",
+      "for",
+      "in"
+    ],
+    "answer": 3,
+    "explain": "The correct collocation is 'interested in'."
+  },
+  {
+    "id": "v013",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The committee _____ its decision yesterday.",
+    "options": [
+      "announced",
+      "announce",
+      "announcing",
+      "has announce"
+    ],
+    "answer": 0,
+    "explain": "'Yesterday' calls for the simple past tense."
+  },
+  {
+    "id": "v014",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "Between you and _____, the deadline is unrealistic.",
+    "options": [
+      "I",
+      "me",
+      "myself",
+      "my"
+    ],
+    "answer": 1,
+    "explain": "'Between' is a preposition, so it takes the object pronoun 'me'."
+  },
+  {
+    "id": "v015",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "She has worked here _____ 2019.",
+    "options": [
+      "for",
+      "from",
+      "since",
+      "during"
+    ],
+    "answer": 2,
+    "explain": "'Since' is used with a specific starting point in time."
+  },
+  {
+    "id": "v016",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "She has worked here _____ six years.",
+    "options": [
+      "since",
+      "from",
+      "during",
+      "for"
+    ],
+    "answer": 3,
+    "explain": "'For' is used with a length of time."
+  },
+  {
+    "id": "v017",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "If I _____ you, I would take the offer.",
+    "options": [
+      "were",
+      "am",
+      "be",
+      "being"
+    ],
+    "answer": 0,
+    "explain": "The subjunctive mood after 'if' in an unreal condition uses 'were'."
+  },
+  {
+    "id": "v018",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "He _____ to the office every day last week.",
+    "options": [
+      "walk",
+      "walked",
+      "walks",
+      "walking"
+    ],
+    "answer": 1,
+    "explain": "'Last week' requires the simple past tense."
+  },
+  {
+    "id": "v019",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "Everyone in the room _____ a copy of the agenda.",
+    "options": [
+      "have",
+      "having",
+      "has",
+      "are having"
+    ],
+    "answer": 2,
+    "explain": "'Everyone' is singular, so it takes 'has'."
+  },
+  {
+    "id": "v020",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "The lawyer, along with her assistants, _____ preparing the case.",
+    "options": [
+      "are",
+      "were",
+      "be",
+      "is"
+    ],
+    "answer": 3,
+    "explain": "The subject is 'lawyer'; 'along with her assistants' does not make it plural."
+  },
+  {
+    "id": "v021",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "_____ is responsible for this mistake will be told.",
+    "options": [
+      "Whoever",
+      "Whomever",
+      "Whom",
+      "Whose"
+    ],
+    "answer": 0,
+    "explain": "'Whoever' is the subject of 'is responsible'."
+  },
+  {
+    "id": "v022",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "She speaks _____ than her brother.",
+    "options": [
+      "more fluent",
+      "more fluently",
+      "fluenter",
+      "most fluently"
+    ],
+    "answer": 1,
+    "explain": "An adverb modifying 'speaks' is needed, in comparative form."
+  },
+  {
+    "id": "v023",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "He has _____ the report already.",
+    "options": [
+      "wrote",
+      "write",
+      "written",
+      "writing"
+    ],
+    "answer": 2,
+    "explain": "'Has' needs the past participle 'written'."
+  },
+  {
+    "id": "v024",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The water has _____ over the edge.",
+    "options": [
+      "ran",
+      "runs",
+      "running",
+      "run"
+    ],
+    "answer": 3,
+    "explain": "'Has' needs the past participle 'run'."
+  },
+  {
+    "id": "v025",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The bell has _____ twice already.",
+    "options": [
+      "rung",
+      "rang",
+      "ringing",
+      "ring"
+    ],
+    "answer": 0,
+    "explain": "'Has' needs the past participle 'rung'."
+  },
+  {
+    "id": "v026",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "I would have called if I _____ you were waiting.",
+    "options": [
+      "knew",
+      "had known",
+      "would know",
+      "have known"
+    ],
+    "answer": 1,
+    "explain": "The past perfect is used in the 'if' clause of a past unreal condition."
+  },
+  {
+    "id": "v027",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The price of the tickets _____ risen sharply.",
+    "options": [
+      "have",
+      "are",
+      "has",
+      "were"
+    ],
+    "answer": 2,
+    "explain": "The subject is 'price', which is singular."
+  },
+  {
+    "id": "v028",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "Their manager is _____ than ours.",
+    "options": [
+      "most patient",
+      "patienter",
+      "more patienter",
+      "more patient"
+    ],
+    "answer": 3,
+    "explain": "Longer adjectives form the comparative with 'more'."
+  },
+  {
+    "id": "v029",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "Neither of the answers _____ correct.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
+    "answer": 0,
+    "explain": "'Neither' is singular, so it takes 'is'."
+  },
+  {
+    "id": "v030",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "She sat _____ the two directors at the table.",
+    "options": [
+      "among",
+      "between",
+      "amongst",
+      "within"
+    ],
+    "answer": 1,
+    "explain": "'Between' is used for two people or things."
+  },
+  {
+    "id": "v031",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The prize was shared _____ the five finalists.",
+    "options": [
+      "between",
+      "beside",
+      "among",
+      "besides"
+    ],
+    "answer": 2,
+    "explain": "'Among' is used for more than two."
+  },
+  {
+    "id": "v032",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "_____ car is parked in the driveway?",
+    "options": [
+      "Who's",
+      "Whom",
+      "Whos",
+      "Whose"
+    ],
+    "answer": 3,
+    "explain": "'Whose' shows possession; 'who's' means 'who is'."
+  },
+  {
+    "id": "v033",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The dog wagged _____ tail.",
+    "options": [
+      "its",
+      "it's",
+      "its'",
+      "their"
+    ],
+    "answer": 0,
+    "explain": "'Its' is the possessive; 'it's' means 'it is'."
+  },
+  {
+    "id": "v034",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The results were _____ to be published next week.",
+    "options": [
+      "suppose",
+      "supposed",
+      "supposing",
+      "supposes"
+    ],
+    "answer": 1,
+    "explain": "'Were supposed to' is the correct passive form."
+  },
+  {
+    "id": "v035",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "I am looking forward _____ meeting you.",
+    "options": [
+      "for",
+      "at",
+      "to",
+      "on"
+    ],
+    "answer": 2,
+    "explain": "The phrasal verb is 'look forward to'."
+  },
+  {
+    "id": "v036",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "He is very skilled _____ solving puzzles.",
+    "options": [
+      "of",
+      "to",
+      "by",
+      "at"
+    ],
+    "answer": 3,
+    "explain": "The correct collocation is 'skilled at'."
+  },
+  {
+    "id": "v037",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "The invoice is different _____ the quote.",
+    "options": [
+      "from",
+      "at",
+      "by",
+      "over"
+    ],
+    "answer": 0,
+    "explain": "'Different from' is the standard collocation."
+  },
+  {
+    "id": "v038",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "The sun _____ in the east.",
+    "options": [
+      "rise",
+      "rises",
+      "raises",
+      "raise"
+    ],
+    "answer": 1,
+    "explain": "'Rises' is intransitive and agrees with the singular 'sun'."
+  },
+  {
+    "id": "v039",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "She _____ the flag every morning.",
+    "options": [
+      "rises",
+      "rise",
+      "raises",
+      "arisen"
+    ],
+    "answer": 2,
+    "explain": "'Raise' takes an object (the flag); 'rise' does not."
+  },
+  {
+    "id": "v040",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "He decided to _____ down for a nap.",
+    "options": [
+      "lay",
+      "laid",
+      "lied",
+      "lie"
+    ],
+    "answer": 3,
+    "explain": "'Lie' (to recline) takes no object."
+  },
+  {
+    "id": "v041",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "The new software had a positive _____ on productivity.",
+    "options": [
+      "effect",
+      "affect",
+      "affects",
+      "affected"
+    ],
+    "answer": 0,
+    "explain": "'Effect' is the noun meaning result."
+  },
+  {
+    "id": "v042",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "_____ and Tom will present the results.",
+    "options": [
+      "Her",
+      "She",
+      "Hers",
+      "Herself"
+    ],
+    "answer": 1,
+    "explain": "The subject of the sentence needs the subject pronoun 'She'."
+  },
+  {
+    "id": "v043",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "Mia asked the two of _____ to wait.",
+    "options": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+    ],
+    "answer": 2,
+    "explain": "After 'of', the object pronoun 'them' is used."
+  },
+  {
+    "id": "v044",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "Has anyone seen _____ keys?",
+    "options": [
+      "me",
+      "I",
+      "mine",
+      "my"
+    ],
+    "answer": 3,
+    "explain": "A possessive adjective is needed before 'keys'."
+  },
+  {
+    "id": "v045",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The more you practise, the _____ you become.",
+    "options": [
+      "better",
+      "best",
+      "good",
+      "well"
+    ],
+    "answer": 0,
+    "explain": "'The more..., the better' uses the comparative."
+  },
+  {
+    "id": "v046",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "She is the _____ person in the office.",
+    "options": [
+      "more reliable",
+      "most reliable",
+      "reliabler",
+      "most reliably"
+    ],
+    "answer": 1,
+    "explain": "Comparing against the whole office needs the superlative."
+  },
+  {
+    "id": "v047",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "He was _____ tired that he fell asleep at his desk.",
+    "options": [
+      "such",
+      "very",
+      "so",
+      "too"
+    ],
+    "answer": 2,
+    "explain": "'So ... that' links an adjective to its result."
+  },
+  {
+    "id": "v048",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "It was _____ a long meeting that people left early.",
+    "options": [
+      "so",
+      "too",
+      "very",
+      "such"
+    ],
+    "answer": 3,
+    "explain": "'Such a' + noun phrase + 'that' shows result."
+  },
+  {
+    "id": "v049",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "I have _____ time to finish this today.",
+    "options": [
+      "little",
+      "few",
+      "many",
+      "several"
+    ],
+    "answer": 0,
+    "explain": "'Time' is uncountable, so 'little' is used."
+  },
+  {
+    "id": "v050",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "There are only a _____ chairs left.",
+    "options": [
+      "little",
+      "few",
+      "much",
+      "less"
+    ],
+    "answer": 1,
+    "explain": "'Chairs' are countable, so 'few' is used."
+  },
+  {
+    "id": "v051",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The number of applicants _____ increased.",
+    "options": [
+      "have",
+      "are",
+      "has",
+      "were"
+    ],
+    "answer": 2,
+    "explain": "'The number' is singular."
+  },
+  {
+    "id": "v052",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "A number of applicants _____ been interviewed.",
+    "options": [
+      "has",
+      "is",
+      "was",
+      "have"
+    ],
+    "answer": 3,
+    "explain": "'A number of' means 'several' and takes a plural verb."
+  },
+  {
+    "id": "v053",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "Several of the documents _____ currently missing.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "being"
+    ],
+    "answer": 0,
+    "explain": "'Several' is plural, so it takes 'are'."
+  },
+  {
+    "id": "v054",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "By next year, she _____ here for a decade.",
+    "options": [
+      "worked",
+      "will have worked",
+      "has worked",
+      "works"
+    ],
+    "answer": 1,
+    "explain": "The future perfect describes completion by a future time."
+  },
+  {
+    "id": "v055",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "While I _____ the report, the phone rang.",
+    "options": [
+      "am reading",
+      "will read",
+      "was reading",
+      "have read"
+    ],
+    "answer": 2,
+    "explain": "The past progressive shows an action in progress when another occurred."
+  },
+  {
+    "id": "v056",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "I wish I _____ more time to prepare.",
+    "options": [
+      "have",
+      "has",
+      "would have",
+      "had"
+    ],
+    "answer": 3,
+    "explain": "'Wish' for a present unreal situation takes the past tense."
+  },
+  {
+    "id": "v057",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "Despite the delay, the shipment finally _____ last Friday.",
+    "options": [
+      "arrived",
+      "arrive",
+      "arrives",
+      "arriving"
+    ],
+    "answer": 0,
+    "explain": "'Last Friday' calls for the simple past."
+  },
+  {
+    "id": "v058",
+    "type": "grammar",
+    "difficulty": 1,
+    "prompt": "She is as tall _____ her sister.",
+    "options": [
+      "than",
+      "as",
+      "like",
+      "that"
+    ],
+    "answer": 1,
+    "explain": "The pattern is 'as ... as'."
+  },
+  {
+    "id": "v059",
+    "type": "grammar",
+    "difficulty": 2,
+    "prompt": "He is taller _____ his brother.",
+    "options": [
+      "then",
+      "as",
+      "than",
+      "that"
+    ],
+    "answer": 2,
+    "explain": "Comparatives are followed by 'than'."
+  },
+  {
+    "id": "v060",
+    "type": "grammar",
+    "difficulty": 3,
+    "prompt": "The employees must bring _____ own ID badges.",
+    "options": [
+      "there",
+      "they're",
+      "them",
+      "their"
+    ],
+    "answer": 3,
+    "explain": "'Their' is the possessive form."
+  },
+  {
+    "id": "v061",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "accommodate",
+      "acommodate",
+      "accomodate",
+      "acomodate"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'accommodate'."
+  },
+  {
+    "id": "v062",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "occurence",
+      "occurrence",
+      "ocurrence",
+      "occurance"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'occurrence'."
+  },
+  {
+    "id": "v063",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "seperate",
+      "separete",
+      "separate",
+      "sepparate"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'separate'."
+  },
+  {
+    "id": "v064",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "neccessary",
+      "necesary",
+      "neccesary",
+      "necessary"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'necessary'."
+  },
+  {
+    "id": "v065",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "conscientious",
+      "consciencious",
+      "conscientous",
+      "concientious"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'conscientious'."
+  },
+  {
+    "id": "v066",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "orginise",
+      "organise",
+      "organnise",
+      "orgenise"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'organise'."
+  },
+  {
+    "id": "v067",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "collour",
+      "coulor",
+      "colour",
+      "culour"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'colour'."
+  },
+  {
+    "id": "v068",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "centar",
+      "cintre",
+      "centrre",
+      "centre"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'centre'."
+  },
+  {
+    "id": "v069",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "behaviour",
+      "behavour",
+      "behaviuor",
+      "beheviour"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'behaviour'."
+  },
+  {
+    "id": "v070",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "lisence",
+      "licence",
+      "licance",
+      "lisance"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'licence'."
+  },
+  {
+    "id": "v071",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "embarass",
+      "embarras",
+      "embarrass",
+      "embarrases"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'embarrass'."
+  },
+  {
+    "id": "v072",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "definately",
+      "definitly",
+      "defenitely",
+      "definitely"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'definitely'."
+  },
+  {
+    "id": "v073",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "receive",
+      "recieve",
+      "receve",
+      "reciev"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'receive'."
+  },
+  {
+    "id": "v074",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "acheive",
+      "achieve",
+      "achive",
+      "achieeve"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'achieve'."
+  },
+  {
+    "id": "v075",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "calender",
+      "calandar",
+      "calendar",
+      "calander"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'calendar'."
+  },
+  {
+    "id": "v076",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "commitee",
+      "comittee",
+      "committe",
+      "committee"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'committee'."
+  },
+  {
+    "id": "v077",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "environment",
+      "enviroment",
+      "environmant",
+      "envirnment"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'environment'."
+  },
+  {
+    "id": "v078",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "goverment",
+      "government",
+      "governmant",
+      "govenment"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'government'."
+  },
+  {
+    "id": "v079",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "immediatly",
+      "imediately",
+      "immediately",
+      "immediatley"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'immediately'."
+  },
+  {
+    "id": "v080",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "independant",
+      "independint",
+      "indepedent",
+      "independent"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'independent'."
+  },
+  {
+    "id": "v081",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "knowledge",
+      "knowlege",
+      "knowledgue",
+      "nowledge"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'knowledge'."
+  },
+  {
+    "id": "v082",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "maintainance",
+      "maintenance",
+      "maintenence",
+      "maintanance"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'maintenance'."
+  },
+  {
+    "id": "v083",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "millenium",
+      "milennium",
+      "millennium",
+      "millenum"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'millennium'."
+  },
+  {
+    "id": "v084",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "priviledge",
+      "privelege",
+      "privilage",
+      "privilege"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'privilege'."
+  },
+  {
+    "id": "v085",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "questionnaire",
+      "questionaire",
+      "questionnair",
+      "quesionnaire"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'questionnaire'."
+  },
+  {
+    "id": "v086",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "reccomend",
+      "recommend",
+      "recomend",
+      "recommned"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'recommend'."
+  },
+  {
+    "id": "v087",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "rythm",
+      "rhythem",
+      "rhythm",
+      "rhythym"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'rhythm'."
+  },
+  {
+    "id": "v088",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "shedule",
+      "scedule",
+      "schedual",
+      "schedule"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'schedule'."
+  },
+  {
+    "id": "v089",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "success",
+      "sucess",
+      "succes",
+      "succcess"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'success'."
+  },
+  {
+    "id": "v090",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "tommorow",
+      "tomorrow",
+      "tomorow",
+      "tommorrow"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'tomorrow'."
+  },
+  {
+    "id": "v091",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "unecessary",
+      "unnecesary",
+      "unnecessary",
+      "unneccessary"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'unnecessary'."
+  },
+  {
+    "id": "v092",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "vaccum",
+      "vacum",
+      "vacuume",
+      "vacuum"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'vacuum'."
+  },
+  {
+    "id": "v093",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "Wednesday",
+      "Wensday",
+      "Wednsday",
+      "Wedensday"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'Wednesday'."
+  },
+  {
+    "id": "v094",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "withold",
+      "withhold",
+      "withhould",
+      "withhod"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'withhold'."
+  },
+  {
+    "id": "v095",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "analize",
+      "analyce",
+      "analyse",
+      "anilyse"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'analyse'."
+  },
+  {
+    "id": "v096",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "catalouge",
+      "cattalogue",
+      "catalogeu",
+      "catalogue"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'catalogue'."
+  },
+  {
+    "id": "v097",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "programme",
+      "programm",
+      "progamme",
+      "prograame"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'programme'."
+  },
+  {
+    "id": "v098",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "cheq",
+      "cheque",
+      "chequ",
+      "cheuqe"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'cheque'."
+  },
+  {
+    "id": "v099",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "defance",
+      "deffence",
+      "defence",
+      "defennce"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'defence'."
+  },
+  {
+    "id": "v100",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "fulfel",
+      "fullfil",
+      "fulfyl",
+      "fulfil"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'fulfil'."
+  },
+  {
+    "id": "v101",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "grateful",
+      "greatful",
+      "gratful",
+      "gratefull"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'grateful'."
+  },
+  {
+    "id": "v102",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "harrass",
+      "harass",
+      "haras",
+      "harras"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'harass'."
+  },
+  {
+    "id": "v103",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "hieght",
+      "heigth",
+      "height",
+      "hight"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'height'."
+  },
+  {
+    "id": "v104",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "interupt",
+      "interrup",
+      "interuppt",
+      "interrupt"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'interrupt'."
+  },
+  {
+    "id": "v105",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "jewellery",
+      "jewellry",
+      "jewelery",
+      "jewelary"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'jewellery'."
+  },
+  {
+    "id": "v106",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "manuever",
+      "manoeuvre",
+      "maneuvre",
+      "manouvre"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'manoeuvre'."
+  },
+  {
+    "id": "v107",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "medeival",
+      "medievel",
+      "medieval",
+      "medival"
+    ],
+    "answer": 2,
+    "explain": "The correct spelling is 'medieval'."
+  },
+  {
+    "id": "v108",
+    "type": "spelling",
+    "difficulty": 3,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "nieghbour",
+      "neigbour",
+      "neighbur",
+      "neighbour"
+    ],
+    "answer": 3,
+    "explain": "The correct spelling is 'neighbour'."
+  },
+  {
+    "id": "v109",
+    "type": "spelling",
+    "difficulty": 1,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "pronunciation",
+      "pronounciation",
+      "pronunciaton",
+      "pronuniciation"
+    ],
+    "answer": 0,
+    "explain": "The correct spelling is 'pronunciation'."
+  },
+  {
+    "id": "v110",
+    "type": "spelling",
+    "difficulty": 2,
+    "prompt": "Which word is spelled correctly?",
+    "options": [
+      "refrence",
+      "reference",
+      "referance",
+      "referrence"
+    ],
+    "answer": 1,
+    "explain": "The correct spelling is 'reference'."
+  },
+  {
+    "id": "v111",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The company's profits rose last year.",
+      "The companys profits rose last year.",
+      "The company's profit's rose last year.",
+      "The companys' profits rose last year."
+    ],
+    "answer": 0,
+    "explain": "The possessive of the singular 'company' is 'company's'."
+  },
+  {
+    "id": "v112",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "We need paper pens, and folders.",
+      "We need paper, pens, and folders.",
+      "We need, paper, pens, and folders.",
+      "We need paper, pens, and, folders."
+    ],
+    "answer": 1,
+    "explain": "Items in a list are separated by commas, with none after 'need' or before the final item alone."
+  },
+  {
+    "id": "v113",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The report was late, the client was not pleased.",
+      "The report; was late, the client was not pleased.",
+      "The report was late; the client was not pleased.",
+      "The report was late; the, client was not pleased."
+    ],
+    "answer": 2,
+    "explain": "A semicolon joins two related independent clauses; a comma alone makes a comma splice."
+  },
+  {
+    "id": "v114",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "You will need: three things a pen, a ruler and a calculator.",
+      "You will need three things; a pen, a ruler and a calculator.",
+      "You will need three things, a pen: a ruler and a calculator.",
+      "You will need three things: a pen, a ruler and a calculator."
+    ],
+    "answer": 3,
+    "explain": "A colon introduces a list after a complete clause."
+  },
+  {
+    "id": "v115",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "On Monday, Dr Chen travelled to Melbourne.",
+      "On monday, Dr Chen travelled to Melbourne.",
+      "On Monday, Dr Chen travelled to melbourne.",
+      "On Monday, dr Chen travelled to Melbourne."
+    ],
+    "answer": 0,
+    "explain": "Days, titles and place names are capitalised."
+  },
+  {
+    "id": "v116",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Its clear that the team lost it's way.",
+      "It's clear that the team lost its way.",
+      "It's clear that the team lost it's way.",
+      "Its clear that the team lost its way."
+    ],
+    "answer": 1,
+    "explain": "'It's' means 'it is'; 'its' is the possessive."
+  },
+  {
+    "id": "v117",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "She said, \"I will call you tomorrow.",
+      "she said, \"I will call you tomorrow.\"",
+      "She said, \"I will call you tomorrow.\"",
+      "She said, \"I will call you\" tomorrow.\""
+    ],
+    "answer": 2,
+    "explain": "Direct speech needs opening and closing quotation marks and a capitalised sentence start."
+  },
+  {
+    "id": "v118",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Could you send me the file by Friday.",
+      "Could you, send me the file by Friday?",
+      "Could you send me, the file by Friday?",
+      "Could you send me the file by Friday?"
+    ],
+    "answer": 3,
+    "explain": "A direct question ends with a question mark and needs no stray commas."
+  },
+  {
+    "id": "v119",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "After the meeting ended, everyone went home.",
+      "After, the meeting ended everyone went home.",
+      "After the meeting, ended everyone went home.",
+      "After the meeting ended everyone, went home."
+    ],
+    "answer": 0,
+    "explain": "A comma follows the introductory clause."
+  },
+  {
+    "id": "v120",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The childrens' toys were scattered everywhere.",
+      "The children's toys were scattered everywhere.",
+      "The childrens toys were scattered everywhere.",
+      "The children's' toys were scattered everywhere."
+    ],
+    "answer": 1,
+    "explain": "'Children' is already plural, so the possessive is 'children's'."
+  },
+  {
+    "id": "v121",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Ms Patel the new director, starts on Monday.",
+      "Ms Patel, the new director starts on Monday.",
+      "Ms Patel, the new director, starts on Monday.",
+      "Ms, Patel the new director, starts on Monday."
+    ],
+    "answer": 2,
+    "explain": "An appositive phrase is set off by a pair of commas."
+  },
+  {
+    "id": "v122",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "It was a long tiring, journey.",
+      "It was, a long tiring journey.",
+      "It was a long; tiring journey.",
+      "It was a long, tiring journey."
+    ],
+    "answer": 3,
+    "explain": "A comma separates two adjectives of equal rank before a noun."
+  },
+  {
+    "id": "v123",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The team won; however, the margin was small.",
+      "The team won, however, the margin was small.",
+      "The team won; however the, margin was small.",
+      "The team won however; the margin was, small."
+    ],
+    "answer": 0,
+    "explain": "A semicolon precedes 'however' between independent clauses, with a comma after it."
+  },
+  {
+    "id": "v124",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Please bring the following, your passport: your visa and a photo.",
+      "Please bring the following: your passport, your visa and a photo.",
+      "Please: bring the following your passport, your visa and a photo.",
+      "Please bring the following; your passport, your visa and a photo."
+    ],
+    "answer": 1,
+    "explain": "A colon introduces a list after a complete clause."
+  },
+  {
+    "id": "v125",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Three employees laptops were stolen.",
+      "Three employee's laptops were stolen.",
+      "Three employees' laptops were stolen.",
+      "Three employees's laptops were stolen."
+    ],
+    "answer": 2,
+    "explain": "The plural possessive 'employees'' takes the apostrophe after the s."
+  },
+  {
+    "id": "v126",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Who's coat is this?",
+      "Whose coat is this.",
+      "Whose, coat is this?",
+      "Whose coat is this?"
+    ],
+    "answer": 3,
+    "explain": "'Whose' is the possessive and a question needs a question mark."
+  },
+  {
+    "id": "v127",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Rachel, who lives nearby, will drive us.",
+      "Rachel who lives nearby, will drive us.",
+      "Rachel, who lives nearby will drive us.",
+      "Rachel who, lives nearby, will drive us."
+    ],
+    "answer": 0,
+    "explain": "A non-essential clause is enclosed by a pair of commas."
+  },
+  {
+    "id": "v128",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "She asked; \"Are you ready?\"",
+      "She asked, \"Are you ready?\"",
+      "She asked, \"are you ready?\"",
+      "She asked, \"Are you ready.\""
+    ],
+    "answer": 1,
+    "explain": "The quoted question starts with a capital and ends with a question mark."
+  },
+  {
+    "id": "v129",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "We moved to Sydney Australia, in 2019.",
+      "We moved, to Sydney, Australia in 2019.",
+      "We moved to Sydney, Australia, in 2019.",
+      "We moved to, Sydney Australia, in 2019."
+    ],
+    "answer": 2,
+    "explain": "A city and country are separated by commas, with a comma after the country."
+  },
+  {
+    "id": "v130",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Because it rained the match, was cancelled.",
+      "Because, it rained the match was cancelled.",
+      "Because it rained; the match was cancelled.",
+      "Because it rained, the match was cancelled."
+    ],
+    "answer": 3,
+    "explain": "A comma follows the introductory dependent clause; a semicolon would not."
+  },
+  {
+    "id": "v131",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The women's team won the final.",
+      "The womens' team won the final.",
+      "The womens team won the final.",
+      "The women's' team won the final."
+    ],
+    "answer": 0,
+    "explain": "'Women' is already plural, so the possessive is 'women's'."
+  },
+  {
+    "id": "v132",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "I live in Perth, my sister lives in Hobart.",
+      "I live in Perth; my sister lives in Hobart.",
+      "I live in Perth; my sister, lives in Hobart.",
+      "I live in; Perth my sister lives in Hobart."
+    ],
+    "answer": 1,
+    "explain": "A semicolon joins two related independent clauses."
+  },
+  {
+    "id": "v133",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "It's tail wagging, the dog ran to the door.",
+      "Its tail wagging the dog ran, to the door.",
+      "Its tail wagging, the dog ran to the door.",
+      "Its tail, wagging the dog ran to the door."
+    ],
+    "answer": 2,
+    "explain": "'Its' is the possessive, and a comma follows the introductory phrase."
+  },
+  {
+    "id": "v134",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "What a wonderful result?",
+      "What a wonderful, result!",
+      "What a wonderful result;",
+      "What a wonderful result!"
+    ],
+    "answer": 3,
+    "explain": "An exclamation ends with an exclamation mark."
+  },
+  {
+    "id": "v135",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "She works for the Department of Health.",
+      "She works for the department of Health.",
+      "She works for the Department of health.",
+      "She Works for the Department of Health."
+    ],
+    "answer": 0,
+    "explain": "The full name of an organisation is capitalised."
+  },
+  {
+    "id": "v136",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The students results were published on Friday.",
+      "The students' results were published on Friday.",
+      "The students's results were published on Friday.",
+      "The student's' results were published on Friday."
+    ],
+    "answer": 1,
+    "explain": "The plural possessive 'students'' takes the apostrophe after the s."
+  },
+  {
+    "id": "v137",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Your late again.",
+      "You're, late again.",
+      "You're late again.",
+      "Youre late again."
+    ],
+    "answer": 2,
+    "explain": "'You're' is the contraction of 'you are'."
+  },
+  {
+    "id": "v138",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The manager Mr Singh, approved the budget.",
+      "The manager, Mr Singh approved the budget.",
+      "The manager; Mr Singh, approved the budget.",
+      "The manager, Mr Singh, approved the budget."
+    ],
+    "answer": 3,
+    "explain": "An appositive is enclosed by a pair of commas."
+  },
+  {
+    "id": "v139",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Pack your boots, your jacket, and your gloves.",
+      "Pack your boots your jacket, and your gloves.",
+      "Pack, your boots, your jacket, and your gloves.",
+      "Pack your boots, your jacket, and, your gloves."
+    ],
+    "answer": 0,
+    "explain": "Items in a list are separated by commas with none after the verb."
+  },
+  {
+    "id": "v140",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "That book is her's, not mine.",
+      "That book is hers, not mine.",
+      "That book is hers', not mine.",
+      "That book is hers not, mine."
+    ],
+    "answer": 1,
+    "explain": "'Hers' is a possessive pronoun and never takes an apostrophe."
+  },
+  {
+    "id": "v141",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Last year we visited, Paris, Rome, and Madrid.",
+      "Last year, we visited Paris Rome, and Madrid.",
+      "Last year, we visited Paris, Rome, and Madrid.",
+      "Last, year we visited Paris, Rome, and Madrid."
+    ],
+    "answer": 2,
+    "explain": "A comma follows the introductory phrase and separates the list items."
+  },
+  {
+    "id": "v142",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "\"Who wrote this.\" asked the teacher.",
+      "\"Who wrote this?\" Asked the teacher.",
+      "\"Who wrote this?\", asked the teacher.",
+      "\"Who wrote this?\" asked the teacher."
+    ],
+    "answer": 3,
+    "explain": "The question mark stays inside the quotes and the speech tag begins in lower case."
+  },
+  {
+    "id": "v143",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "\"I am leaving now,\" said Tom.",
+      "\"I am leaving now\" said Tom.",
+      "\"I am leaving now.\" said Tom.",
+      "\"I am leaving now,\" Said Tom."
+    ],
+    "answer": 0,
+    "explain": "A comma inside the closing quote introduces the speech tag, which stays in lower case."
+  },
+  {
+    "id": "v144",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The CEO is based in Auckland but, her team works from home.",
+      "The CEO is based in Auckland, but her team works from home.",
+      "The CEO, is based in Auckland but her team works from home.",
+      "The CEO is based in Auckland, but her, team works from home."
+    ],
+    "answer": 1,
+    "explain": "A comma precedes 'but' joining two independent clauses."
+  },
+  {
+    "id": "v145",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Weve finished the first phase; the second begins tomorrow.",
+      "We've finished the first phase; The second begins tomorrow.",
+      "We've finished the first phase; the second begins tomorrow.",
+      "We've finished, the first phase; the second begins tomorrow."
+    ],
+    "answer": 2,
+    "explain": "The contraction needs an apostrophe and a clause after a semicolon is not capitalised."
+  },
+  {
+    "id": "v146",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Dont forget your lunch.",
+      "Do'nt forget your lunch.",
+      "Don't forget you're lunch.",
+      "Don't forget your lunch."
+    ],
+    "answer": 3,
+    "explain": "The apostrophe in 'don't' replaces the omitted 'o', and 'your' is possessive."
+  },
+  {
+    "id": "v147",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "He bought a new car, which he loves.",
+      "He bought a new car which, he loves.",
+      "He bought, a new car which he loves.",
+      "He bought a new car; which he loves."
+    ],
+    "answer": 0,
+    "explain": "A non-essential 'which' clause is preceded by a comma."
+  },
+  {
+    "id": "v148",
+    "type": "punctuation",
+    "difficulty": 2,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "Everybodys talking about the merger.",
+      "Everybody's talking about the merger.",
+      "Everybody's' talking about the merger.",
+      "Everybodies talking about the merger."
+    ],
+    "answer": 1,
+    "explain": "'Everybody's' is the contraction of 'everybody is'."
+  },
+  {
+    "id": "v149",
+    "type": "punctuation",
+    "difficulty": 3,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The cat licked it's paws.",
+      "The cat licked its' paws.",
+      "The cat licked its paws.",
+      "The cat, licked its paws."
+    ],
+    "answer": 2,
+    "explain": "'Its' is the possessive and takes no apostrophe."
+  },
+  {
+    "id": "v150",
+    "type": "punctuation",
+    "difficulty": 1,
+    "prompt": "Which sentence is punctuated correctly?",
+    "options": [
+      "The Johnson's house is on the corner.",
+      "The Johnsons house is on the corner.",
+      "The Johnsons's house is on the corner.",
+      "The Johnsons' house is on the corner."
+    ],
+    "answer": 3,
+    "explain": "For the plural family name, the possessive is 'Johnsons''."
+  },
+  {
+    "id": "v151",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to MITIGATE?",
+    "options": [
+      "lessen",
+      "worsen",
+      "ignore",
+      "explain"
+    ],
+    "answer": 0,
+    "explain": "To mitigate is to make something less severe."
+  },
+  {
+    "id": "v152",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to SCARCE?",
+    "options": [
+      "rare",
+      "plentiful",
+      "tiny",
+      "costly"
+    ],
+    "answer": 1,
+    "explain": "Scarce means in short supply; plentiful is the opposite."
+  },
+  {
+    "id": "v153",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "In 'Her reply was terse.', terse most nearly means:",
+    "options": [
+      "lengthy",
+      "polite",
+      "brief and curt",
+      "angry"
+    ],
+    "answer": 2,
+    "explain": "Terse means short and abrupt."
+  },
+  {
+    "id": "v154",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to VERBOSE?",
+    "options": [
+      "quiet",
+      "honest",
+      "rude",
+      "wordy"
+    ],
+    "answer": 3,
+    "explain": "Verbose means using more words than needed."
+  },
+  {
+    "id": "v155",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to ANCIENT?",
+    "options": [
+      "modern",
+      "aged",
+      "historic",
+      "dusty"
+    ],
+    "answer": 0,
+    "explain": "Ancient means very old; modern is the opposite."
+  },
+  {
+    "id": "v156",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to CAUTIOUS?",
+    "options": [
+      "hasty",
+      "careful",
+      "bold",
+      "curious"
+    ],
+    "answer": 1,
+    "explain": "Cautious means taking care to avoid risk."
+  },
+  {
+    "id": "v157",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to BENEFICIAL?",
+    "options": [
+      "harmful",
+      "costly",
+      "helpful",
+      "hidden"
+    ],
+    "answer": 2,
+    "explain": "Beneficial means producing a good effect."
+  },
+  {
+    "id": "v158",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is closest in meaning to AMBIGUOUS?",
+    "options": [
+      "certain",
+      "obvious",
+      "hostile",
+      "unclear"
+    ],
+    "answer": 3,
+    "explain": "Ambiguous means open to more than one interpretation."
+  },
+  {
+    "id": "v159",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to DILIGENT?",
+    "options": [
+      "hardworking",
+      "careless",
+      "jealous",
+      "shy"
+    ],
+    "answer": 0,
+    "explain": "Diligent means showing steady, careful effort."
+  },
+  {
+    "id": "v160",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "In 'The company's finances were precarious.', precarious most nearly means:",
+    "options": [
+      "secure",
+      "unstable",
+      "generous",
+      "hidden"
+    ],
+    "answer": 1,
+    "explain": "Precarious means dangerously unsteady."
+  },
+  {
+    "id": "v161",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to EXPAND?",
+    "options": [
+      "grow",
+      "extend",
+      "shrink",
+      "stretch"
+    ],
+    "answer": 2,
+    "explain": "To expand is to grow larger; to shrink is the reverse."
+  },
+  {
+    "id": "v162",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to CONCISE?",
+    "options": [
+      "lengthy",
+      "confusing",
+      "forceful",
+      "brief and clear"
+    ],
+    "answer": 3,
+    "explain": "Concise means giving much information in few words."
+  },
+  {
+    "id": "v163",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is most nearly opposite in meaning to GENEROUS?",
+    "options": [
+      "stingy",
+      "kind",
+      "wealthy",
+      "lavish"
+    ],
+    "answer": 0,
+    "explain": "Generous means giving freely; stingy is the opposite."
+  },
+  {
+    "id": "v164",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "In 'He gave a candid answer.', candid most nearly means:",
+    "options": [
+      "evasive",
+      "honest",
+      "sweet",
+      "loud"
+    ],
+    "answer": 1,
+    "explain": "Candid means truthful and frank."
+  },
+  {
+    "id": "v165",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to OBSOLETE?",
+    "options": [
+      "modern",
+      "valuable",
+      "outdated",
+      "fragile"
+    ],
+    "answer": 2,
+    "explain": "Obsolete means no longer in use or needed."
+  },
+  {
+    "id": "v166",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to ABUNDANT?",
+    "options": [
+      "limited",
+      "hidden",
+      "ancient",
+      "plentiful"
+    ],
+    "answer": 3,
+    "explain": "Abundant means existing in large quantities."
+  },
+  {
+    "id": "v167",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to TEMPORARY?",
+    "options": [
+      "permanent",
+      "brief",
+      "shifting",
+      "urgent"
+    ],
+    "answer": 0,
+    "explain": "Temporary lasts a short time; permanent lasts indefinitely."
+  },
+  {
+    "id": "v168",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to REITERATE?",
+    "options": [
+      "cancel",
+      "repeat",
+      "delay",
+      "refuse"
+    ],
+    "answer": 1,
+    "explain": "To reiterate is to say again."
+  },
+  {
+    "id": "v169",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "In 'The manager was adamant that the deadline stay.', adamant most nearly means:",
+    "options": [
+      "hesitant",
+      "confused",
+      "unyielding",
+      "relieved"
+    ],
+    "answer": 2,
+    "explain": "Adamant means refusing to change one's mind."
+  },
+  {
+    "id": "v170",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to RELUCTANT?",
+    "options": [
+      "unsure",
+      "slow",
+      "tired",
+      "willing"
+    ],
+    "answer": 3,
+    "explain": "Reluctant means unwilling; willing is the opposite."
+  },
+  {
+    "id": "v171",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to PRUDENT?",
+    "options": [
+      "sensible",
+      "reckless",
+      "greedy",
+      "cheerful"
+    ],
+    "answer": 0,
+    "explain": "Prudent means acting with good judgment and care."
+  },
+  {
+    "id": "v172",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to FEASIBLE?",
+    "options": [
+      "expensive",
+      "possible",
+      "risky",
+      "unnecessary"
+    ],
+    "answer": 1,
+    "explain": "Feasible means able to be done."
+  },
+  {
+    "id": "v173",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "In 'Her demeanour was calm.', demeanour most nearly means:",
+    "options": [
+      "appearance",
+      "opinion",
+      "manner",
+      "voice"
+    ],
+    "answer": 2,
+    "explain": "Demeanour is a person's outward conduct or manner."
+  },
+  {
+    "id": "v174",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is most nearly opposite in meaning to ARTIFICIAL?",
+    "options": [
+      "false",
+      "costly",
+      "modern",
+      "natural"
+    ],
+    "answer": 3,
+    "explain": "Artificial means man-made; natural is the opposite."
+  },
+  {
+    "id": "v175",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to INEVITABLE?",
+    "options": [
+      "unavoidable",
+      "unlikely",
+      "welcome",
+      "unexpected"
+    ],
+    "answer": 0,
+    "explain": "Inevitable means certain to happen."
+  },
+  {
+    "id": "v176",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is closest in meaning to SCRUTINISE?",
+    "options": [
+      "ignore",
+      "examine closely",
+      "approve",
+      "skim"
+    ],
+    "answer": 1,
+    "explain": "To scrutinise is to inspect thoroughly."
+  },
+  {
+    "id": "v177",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is most nearly opposite in meaning to OPTIMISTIC?",
+    "options": [
+      "cheerful",
+      "realistic",
+      "pessimistic",
+      "careful"
+    ],
+    "answer": 2,
+    "explain": "Optimistic means hopeful; pessimistic expects the worst."
+  },
+  {
+    "id": "v178",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to AUTHENTIC?",
+    "options": [
+      "ancient",
+      "valuable",
+      "popular",
+      "genuine"
+    ],
+    "answer": 3,
+    "explain": "Authentic means real and not a copy."
+  },
+  {
+    "id": "v179",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "In 'The speech was eloquent.', eloquent most nearly means:",
+    "options": [
+      "fluent and persuasive",
+      "brief",
+      "boring",
+      "loud"
+    ],
+    "answer": 0,
+    "explain": "Eloquent means expressing ideas fluently and effectively."
+  },
+  {
+    "id": "v180",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to OBSTACLE?",
+    "options": [
+      "shortcut",
+      "barrier",
+      "reward",
+      "guide"
+    ],
+    "answer": 1,
+    "explain": "An obstacle is something that blocks progress."
+  },
+  {
+    "id": "v181",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is most nearly opposite in meaning to CONCEAL?",
+    "options": [
+      "hide",
+      "protect",
+      "reveal",
+      "bury"
+    ],
+    "answer": 2,
+    "explain": "To conceal is to hide; to reveal is to show."
+  },
+  {
+    "id": "v182",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is closest in meaning to REDUNDANT?",
+    "options": [
+      "essential",
+      "reliable",
+      "modest",
+      "unnecessary"
+    ],
+    "answer": 3,
+    "explain": "Redundant means not needed because it is surplus."
+  },
+  {
+    "id": "v183",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "In 'They reached a tentative agreement.', tentative most nearly means:",
+    "options": [
+      "provisional",
+      "final",
+      "secret",
+      "generous"
+    ],
+    "answer": 0,
+    "explain": "Tentative means not yet certain or final."
+  },
+  {
+    "id": "v184",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to SUBSEQUENT?",
+    "options": [
+      "earlier",
+      "following",
+      "minor",
+      "hidden"
+    ],
+    "answer": 1,
+    "explain": "Subsequent means coming after."
+  },
+  {
+    "id": "v185",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to ACCELERATE?",
+    "options": [
+      "speed up",
+      "continue",
+      "slow down",
+      "start"
+    ],
+    "answer": 2,
+    "explain": "To accelerate is to speed up; the opposite is to slow down."
+  },
+  {
+    "id": "v186",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to ARDUOUS?",
+    "options": [
+      "easy",
+      "dangerous",
+      "boring",
+      "difficult and tiring"
+    ],
+    "answer": 3,
+    "explain": "Arduous means demanding great effort."
+  },
+  {
+    "id": "v187",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to COMPLACENT?",
+    "options": [
+      "self-satisfied",
+      "worried",
+      "anxious",
+      "curious"
+    ],
+    "answer": 0,
+    "explain": "Complacent means smugly content and unconcerned."
+  },
+  {
+    "id": "v188",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to VAGUE?",
+    "options": [
+      "unclear",
+      "precise",
+      "brief",
+      "general"
+    ],
+    "answer": 1,
+    "explain": "Vague means imprecise; precise is the opposite."
+  },
+  {
+    "id": "v189",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "In 'The report contained several discrepancies.', discrepancies most nearly means:",
+    "options": [
+      "graphs",
+      "conclusions",
+      "inconsistencies",
+      "references"
+    ],
+    "answer": 2,
+    "explain": "A discrepancy is a lack of agreement between facts."
+  },
+  {
+    "id": "v190",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to PROFICIENT?",
+    "options": [
+      "careless",
+      "shy",
+      "eager",
+      "skilled"
+    ],
+    "answer": 3,
+    "explain": "Proficient means competent through training or practice."
+  },
+  {
+    "id": "v191",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to HOSTILE?",
+    "options": [
+      "friendly",
+      "angry",
+      "distant",
+      "cautious"
+    ],
+    "answer": 0,
+    "explain": "Hostile means unfriendly; friendly is the opposite."
+  },
+  {
+    "id": "v192",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to RESILIENT?",
+    "options": [
+      "fragile",
+      "able to recover quickly",
+      "quiet",
+      "wealthy"
+    ],
+    "answer": 1,
+    "explain": "Resilient means able to bounce back from difficulty."
+  },
+  {
+    "id": "v193",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "In 'His remarks were irrelevant to the discussion.', irrelevant most nearly means:",
+    "options": [
+      "hurtful",
+      "helpful",
+      "unrelated",
+      "lengthy"
+    ],
+    "answer": 2,
+    "explain": "Irrelevant means not connected to the matter at hand."
+  },
+  {
+    "id": "v194",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is closest in meaning to CURTAIL?",
+    "options": [
+      "lengthen",
+      "hide",
+      "repair",
+      "cut short"
+    ],
+    "answer": 3,
+    "explain": "To curtail is to reduce or restrict."
+  },
+  {
+    "id": "v195",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is most nearly opposite in meaning to PRAISE?",
+    "options": [
+      "criticise",
+      "admire",
+      "thank",
+      "ignore"
+    ],
+    "answer": 0,
+    "explain": "To praise is to commend; to criticise is the opposite."
+  },
+  {
+    "id": "v196",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "Which word is closest in meaning to DETRIMENTAL?",
+    "options": [
+      "helpful",
+      "harmful",
+      "minor",
+      "obvious"
+    ],
+    "answer": 1,
+    "explain": "Detrimental means causing harm."
+  },
+  {
+    "id": "v197",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is most nearly opposite in meaning to TRIVIAL?",
+    "options": [
+      "small",
+      "funny",
+      "important",
+      "simple"
+    ],
+    "answer": 2,
+    "explain": "Trivial means of little importance; important is the opposite."
+  },
+  {
+    "id": "v198",
+    "type": "meaning",
+    "difficulty": 3,
+    "prompt": "Which word is closest in meaning to MEAGRE?",
+    "options": [
+      "generous",
+      "tasty",
+      "noisy",
+      "scanty"
+    ],
+    "answer": 3,
+    "explain": "Meagre means lacking in quantity."
+  },
+  {
+    "id": "v199",
+    "type": "meaning",
+    "difficulty": 1,
+    "prompt": "In 'She was reticent about her plans.', reticent most nearly means:",
+    "options": [
+      "reluctant to speak",
+      "boastful",
+      "confused",
+      "eager"
+    ],
+    "answer": 0,
+    "explain": "Reticent means disinclined to share thoughts."
+  },
+  {
+    "id": "v200",
+    "type": "meaning",
+    "difficulty": 2,
+    "prompt": "Which word is closest in meaning to EMULATE?",
+    "options": [
+      "avoid",
+      "imitate",
+      "criticise",
+      "replace"
+    ],
+    "answer": 1,
+    "explain": "To emulate is to copy in order to equal or surpass."
+  }
+]

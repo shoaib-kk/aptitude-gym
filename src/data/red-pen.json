@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p001",
+    "topic": "Rostering",
+    "text": "Hi team, the roster for next month is now ready, and it has been posted on the staff noticeboard. Please check your shifts carefully, because there are a few changes to the weekend rotation. If you can't work a shift, tell your supervisor at least two days before it starts. Swaps are accepted only when both people have agreed in writing. The store's busiest period begins on the first Monday, so we need everyone to be on time. Let me know whether anything looks wrong."
+  },
+  {
+    "id": "p002",
+    "topic": "Parking policy",
+    "text": "Effective from the first of March, the staff car park will operate on a permit system. Each permit costs nothing, but there is a limit of one per employee. Visitors are asked to use the street parking in front of the building, which has a two hour limit. Vehicles without a valid permit will be given a warning, and then they may be towed. If you have any questions, the facilities team's staff are happy to help you."
+  },
+  {
+    "id": "p003",
+    "topic": "Server migration",
+    "text": "The database migration was completed on Saturday night, and all systems are running normally. There were two short outages during the move, but neither of them affected the customer's orders. The infrastructure team has checked every backup, and the results are in the shared report. Users who still see slow pages should clear their browser cache. If the problem is not fixed then, please lodge a ticket with the help desk."
+  },
+  {
+    "id": "p004",
+    "topic": "Customer complaint",
+    "text": "Thank you for contacting us about your damaged parcel. We are sorry that the item arrived in poor condition, and we have already arranged a replacement. The new parcel will be sent with extra packaging to protect the contents. You don't need to return the original, so please dispose of it safely. Our courier partners do take care, but sometimes accidents happen. We appreciate your patience while we resolve this matter."
+  },
+  {
+    "id": "p005",
+    "topic": "Warehouse safety",
+    "text": "All warehouse staff must wear high-visibility vests and safety boots while on the floor. Forklift drivers are required to complete their refresher course before the end of the quarter. Last month's audit found that several aisles were blocked by loose pallets. Anyone who sees a hazard, however small, should report it to the shift manager immediately. The safety committee will inspect each section, and then it will publish a list of the results."
+  },
+  {
+    "id": "p006",
+    "topic": "Budget review",
+    "text": "The finance team has completed the quarterly budget review, and the numbers are better than we expected. Revenue was 8 percent above forecast, while costs were close to the planned level. However, travel spending is still higher than it should be. Department heads are asked to review their claims and submit a short explanation by Friday. We will then decide whether to adjust next quarter's targets."
+  },
+  {
+    "id": "p007",
+    "topic": "New starter induction",
+    "text": "Our new starters are joining the company on Monday, and their induction program has been finalised. Each person will receive a laptop, a security pass and a welcome folder. The first morning is devoted to meeting the team and learning about our values. In the afternoon, a buddy will show them how to use the booking system. If you are free at lunchtime, please come and say hello. It's a small gesture, but it makes a real difference."
+  },
+  {
+    "id": "p008",
+    "topic": "Leave policy",
+    "text": "The updated leave policy takes effect next week, and every employee should read it. Annual leave requests must now be submitted at least fourteen days in advance. Sick leave does not require a certificate for absences of one day, except when it follows a public holiday. Managers have the right to decline a request if there is not enough cover. Staff who are unsure about their balance can check the payroll portal or ask the manager's assistant."
+  },
+  {
+    "id": "p009",
+    "topic": "Password reset rollout",
+    "text": "From Wednesday, the IT department will begin a new password reset process. Instead of calling the help desk, you will receive a code on your phone. The system is more secure than the old one, and it is also faster. Your existing password will work until the end of the month, then it will expire. Please don't share your code with anyone, including colleagues. Training sessions are being held in the main meeting room."
+  },
+  {
+    "id": "p010",
+    "topic": "Store opening hours",
+    "text": "Beginning this Saturday, our store will open at eight in the morning and close at nine at night. The extra hours are a response to customer feedback, and they should help during the festive season. Casual staff who want more shifts can speak to the store manager. The cafe, however, is keeping its current times. There are also new self-serve checkouts near the entrance. We hope they'll reduce the queues at busy times."
+  },
+  {
+    "id": "p011",
+    "topic": "Train timetable change",
+    "text": "Due to track maintenance, the evening trains on the northern line are running every twenty minutes. Passengers who need to travel after ten o'clock should check the timetable before leaving home. Replacement buses are operating between the two largest stations, but they are slower than the trains. The work was scheduled for the weekend, yet it has taken longer than planned. We apologise for the inconvenience and thank you for your understanding."
+  },
+  {
+    "id": "p012",
+    "topic": "Project status update",
+    "text": "The website project is on track, and the design phase was finished last Friday. The developers have started building the checkout page, which is the most complex part. There is a small risk with the payment provider, whose approval process is slow. Our project manager is following up with them each day. If the approval arrives on time, we'll launch before the end of the month."
+  },
+  {
+    "id": "p013",
+    "topic": "Library services",
+    "text": "The council library has extended its borrowing period from two weeks to four weeks. Members who have overdue items will no longer be charged a fine, but they must return the books within a month. The new study rooms are available for booking at the front desk. Children's story time is held every Tuesday morning, and it is free for all families. Please bring your membership card, because staff can't issue loans without it."
+  },
+  {
+    "id": "p014",
+    "topic": "Expense claims",
+    "text": "All expense claims must be lodged within thirty days of the purchase. Receipts are required for every item, except small amounts under twenty dollars. Claims that are missing a receipt will be returned to the employee. The finance team does process payments each Thursday, so late claims are paid in the following week. If your manager is away, then the manager's delegate may approve the claim. Please keep a copy of your submission for your own records."
+  },
+  {
+    "id": "p015",
+    "topic": "Cybersecurity awareness",
+    "text": "Phishing emails are becoming more convincing, and they affect every part of the business. Last week, three staff members were tricked into opening a fake invoice. Fortunately, the security team stopped the attack before any data was lost. If an email looks strange, don't click on the links. Instead, forward the message to the security inbox, where an analyst will review it. Your quick action is the best defence we have."
+  },
+  {
+    "id": "p016",
+    "topic": "Supplier delay",
+    "text": "Our main supplier has told us that the new stock will arrive a week later than planned. The delay was caused by a shortage of shipping containers at the port. Customers who ordered the product are being contacted, and they will be offered a small discount. The sales team has been given a script so that everyone explains the situation in the same way. We can't control the weather, but we can keep people informed. Updates will be sent each Monday."
+  },
+  {
+    "id": "p017",
+    "topic": "Meeting etiquette",
+    "text": "Our weekly meetings are running too long, so we are introducing a few simple rules. Each agenda item has a time limit, and the chairperson will keep to it. Phones should be silenced, and laptops are to be used only for taking notes. Anyone who is late must wait until the next break to join. The team's feedback was positive, and most people think the change is overdue. We will review the rules again in three months."
+  },
+  {
+    "id": "p018",
+    "topic": "Fire drill",
+    "text": "A fire drill will be held on Thursday at some time between ten and noon. When the alarm sounds, leave your desk and walk to the assembly point in the car park. Floor wardens are responsible for checking that their area is empty. Please don't use the lifts, and don't stop to collect your belongings. The drill is a legal requirement, and it also helps us find any problems. Visitors in the building will be guided by reception staff."
+  },
+  {
+    "id": "p019",
+    "topic": "Quarterly sales results",
+    "text": "The sales team has achieved its best quarter in three years. Total orders rose by 12 percent, and the average order value also increased. Most of the growth came from the online store, where customers are buying more accessories. The regional managers deserve credit for their hard work. There are still some weak areas, particularly in the southern stores. We'll discuss a plan for these locations at the next leadership meeting."
+  },
+  {
+    "id": "p020",
+    "topic": "Training workshop",
+    "text": "The communication workshop will run on two Tuesdays in May, and places are limited to twenty people. The facilitator has worked with many large companies, and her sessions are practical and lively. Participants will practise giving feedback, handling difficult conversations and writing clear emails. Lunch is provided, but you should tell us about any dietary needs. Your manager must approve your attendance before you register. We hope you'll join us."
+  },
+  {
+    "id": "p021",
+    "topic": "Recycling program",
+    "text": "The building now has new bins for paper, plastic and food waste. Each floor has a recycling station near the kitchen, and the colours match the bins in the car park. Contamination is a problem because many people place the wrong items in the wrong bin. The cleaning team's staff have said that they must throw out a full bag if it contains even one coffee cup. Please read the labels before you drop anything in. Together, we can reduce the amount of waste that goes to landfill."
+  },
+  {
+    "id": "p022",
+    "topic": "Customer loyalty program",
+    "text": "Our loyalty program has been redesigned, and members will now earn a point for every dollar spent. Points can be exchanged for vouchers, which are valid for twelve months. Existing members don't need to do anything, because their balances have been moved across automatically. The mobile app also has a new screen that shows your progress. Staff should not promise rewards that are not listed in the terms. If a customer has a question, please direct them to the help page."
+  },
+  {
+    "id": "p023",
+    "topic": "Equipment maintenance",
+    "text": "The packing line was shut down on Tuesday after a motor overheated. Engineers found that a worn belt was the cause, and they replaced it within a few hours. The machine has been tested twice, and it is now working well. In future, inspections will be done every month rather than every quarter. Operators who notice unusual noises should stop the line at once. A small delay is better than a major breakdown, and it's cheaper."
+  },
+  {
+    "id": "p024",
+    "topic": "Interview notice",
+    "text": "Thank you for applying for the position of customer service officer. We are pleased to invite you to an interview on Wednesday the tenth at two in the afternoon. The panel will include the team leader, a human resources adviser and a senior agent. Please bring photo identification and the names of two referees. If you are unable to attend, let us know as soon as possible so that we can offer the time to someone else. We're looking forward to meeting you."
+  },
+  {
+    "id": "p025",
+    "topic": "Event planning",
+    "text": "The annual staff dinner is being held at the harbour hotel on the fifth of December. The committee has booked a room for one hundred guests, and there is a choice of three main courses. Partners are welcome, but they must be registered by the end of next week. Tickets are free for employees, and there is a small charge for guests. Anyone with a food allergy should let the organisers know. We're hoping to see a great turnout this year."
+  },
+  {
+    "id": "p026",
+    "topic": "Public transport fares",
+    "text": "From the start of July, the cost of a standard bus fare will rise by twenty cents. The government says the increase is needed to cover higher fuel and wages. Concession card holders are exempt, and children still travel for free. Passengers who use the weekly cap will pay no more than they do now. The changes are explained on the department's website, where you can also find a fare calculator. Staff at the information centre are ready to answer your questions."
+  },
+  {
+    "id": "p027",
+    "topic": "Data backup",
+    "text": "A regular backup is the principle that protects every business from serious loss. Our systems copy all files to a secure site each night, and the copies are kept for ninety days. Last month, the team tested the restore process and found that it worked correctly. However, files saved on personal devices are not included. Staff who store work on a laptop must move it to the shared drive. Otherwise, there's a real risk that it will be lost."
+  },
+  {
+    "id": "p028",
+    "topic": "Returns policy",
+    "text": "Customers may return most items within thirty days of purchase, as long as they have the receipt. Goods must be unused and in their original packaging. Sale items are covered, except for clearance products, which are final. Staff are asked to be polite and helpful, even when a customer is upset. If you aren't sure whether a return is allowed, call a supervisor. A kind response often leads to a loyal customer."
+  },
+  {
+    "id": "p029",
+    "topic": "Remote work arrangements",
+    "text": "Employees may now work from home for up to two days each week. The arrangement is voluntary, and it needs the approval of your manager. Team leaders have been asked to make sure that each group has some days in the office together. Equipment such as monitors and chairs can be borrowed from the facilities store. You're responsible for a safe workspace, and a short checklist is provided. The policy will be reviewed after six months."
+  },
+  {
+    "id": "p030",
+    "topic": "Road maintenance",
+    "text": "The council will resurface Elm Street over the next three weeks. The crew's shifts are scheduled to start at seven each morning, and they will finish before the afternoon peak. Parking on both sides of the road is prohibited during this time. Residents who need access to their driveways should speak to the site supervisor. Delays are likely, so drivers are advised to use the bypass. We thank everyone for their cooperation while the work is done."
+  },
+  {
+    "id": "p031",
+    "topic": "Payroll change",
+    "text": "Payroll will move from a fortnightly cycle to a weekly cycle in the new year. The change is intended to help casual employees, whose hours often vary. Your pay will arrive on Thursday instead of every second Friday. Tax and super contributions will be calculated in the same way as before. There's no need to update your bank details, unless they have changed. A short guide is attached to this email."
+  },
+  {
+    "id": "p032",
+    "topic": "Product launch",
+    "text": "Next week, we are launching a new range of water bottles in five colours. The bottles are made from recycled steel, and they keep drinks cold for a full day. Marketing has prepared posters, social media posts and a short video. Store teams should place the display near the front counter, where it is easy to see. The launch is a major event for us, so please learn the product details. Your team's enthusiasm will help to make it a success."
+  },
+  {
+    "id": "p033",
+    "topic": "Building access",
+    "text": "From Monday, all staff must scan their pass at the main entrance and at each secure door. The new readers are faster than the old keys, and they record who has entered. If you lose your pass, report it to security immediately. A replacement costs ten dollars, but the fee is waived for a first loss. Visitors will be issued with a temporary card, and they must be escorted at all times. The system's working well in the pilot areas."
+  },
+  {
+    "id": "p034",
+    "topic": "Quality control",
+    "text": "Our inspectors found that three percent of last week's batch had faulty seals. The production team has stopped shipping that batch, and they are checking every box again. The cause is likely to be a change in the temperature of the machine. We do not want to lose the trust of our customers, so we will accept the cost of the delay. A full report is due on Friday. Everyone on the line has been asked to be extra careful."
+  },
+  {
+    "id": "p035",
+    "topic": "Helpdesk process",
+    "text": "The IT helpdesk now answers requests in the order that they are received, except for urgent faults. Each ticket has a number, and you can track its progress on the intranet. Simple issues, such as a forgotten login, are usually solved within an hour. More complex problems take longer, because there are several steps to follow. Please describe the problem clearly, and include a screenshot if you can, as it's a great help. Clear details help us to fix your issue quickly."
+  },
+  {
+    "id": "p036",
+    "topic": "Conference travel",
+    "text": "Staff who are attending the national conference in September should book their flights this week. Fares are cheaper than they will be later, and the seats are limited. The company will pay for two nights of accommodation at the conference hotel. Meals are covered, but alcohol is not. Please submit your travel request through the portal, and your manager will approve it. We're proud that so many of you were invited to speak."
+  },
+  {
+    "id": "p037",
+    "topic": "Shipping update",
+    "text": "Your order has left our warehouse and is on its way to the local depot. Delivery is expected within three business days, although the weather may cause some delays. You will receive a text message when the driver is close to your address. If nobody is home, the parcel will be left in a safe place. You can also choose to collect it from the post office. Thank you for shopping with us, and we hope you'll enjoy it."
+  },
+  {
+    "id": "p038",
+    "topic": "Hiring freeze",
+    "text": "The executive team has decided to pause all new hiring until the end of the year. Vacant roles that are essential may still be filled, but they need special approval. The decision is not a sign of trouble, because the company's results remain strong. It is a way to manage costs while we invest in new systems. Current employees will not be affected. We will share more news once the budget is settled."
+  },
+  {
+    "id": "p039",
+    "topic": "Software update",
+    "text": "The new version of the booking software is available from today. It includes a cleaner layout, faster search and a tool that warns you about double bookings. Everyone must install it by the end of the week, as the old version will stop working. The process takes about ten minutes, and your data is kept safe. If something goes wrong, then contact the helpdesk at once. We think you'll like the improvements."
+  },
+  {
+    "id": "p040",
+    "topic": "Community notice",
+    "text": "The local pool will close for repairs from the first of June until the middle of August. Swimming lessons are being moved to the recreation centre, which is a short walk from the station. Members will receive a credit for the weeks that they miss. Staff are working hard to complete the job, but delays are possible. Updates are posted on the council's website each Friday. We appreciate the patience of the community."
+  },
+  {
+    "id": "p041",
+    "topic": "Office relocation",
+    "text": "Our office is moving to the new tower on the waterfront in October. The new space is larger than our current one, and it has views of the city. Teams will sit in open areas, but there are also quiet rooms for focused work. Each person will receive a locker for their belongings. Moving boxes will be delivered next week, so please start packing early; it's a big job. A map of the new floor is available on the intranet."
+  },
+  {
+    "id": "p042",
+    "topic": "Invoice process",
+    "text": "All supplier invoices must include an order number, or they will not be paid. The accounts team's inbox receives hundreds of invoices each week, and missing details cause long delays. Suppliers who send invoices by post should switch to email. Payments are made within thirty days, provided that the invoice is correct. If there is a dispute, the buyer should contact the supplier directly. The principal aim is to pay everyone on time."
+  },
+  {
+    "id": "p043",
+    "topic": "Customer survey",
+    "text": "We are asking customers to complete a short survey about their recent experience. The survey takes five minutes, and it is anonymous. Results will help us to improve our service, our prices and the range of products. Those who finish it will go into a draw to win a gift card. Staff may hand out the survey cards at the counter, but they should not pressure anyone. Your feedback is valuable to all of us, and we're listening."
+  },
+  {
+    "id": "p044",
+    "topic": "Annual leave shutdown",
+    "text": "The office will close between Christmas and the new year. Employees who do not wish to take leave may work from home, though there will be little support from other teams. Please finish all urgent tasks before the last day, and set an out-of-office message. The phone line will be redirected to a message service. Emergency contacts are listed on the back of your pass. Enjoy a well-earned rest, because you've earned it."
+  },
+  {
+    "id": "p045",
+    "topic": "Inventory count",
+    "text": "The yearly stocktake is scheduled for the last weekend of June. Every item in the store must be counted, so we need a large number of volunteers. Staff who help will be paid overtime and receive a meal. The count is done twice, and a manager checks any differences. Shelves should be tidy, because untidy stock is hard to count. We're grateful for your hard work each year."
+  },
+  {
+    "id": "p046",
+    "topic": "Bridge inspection",
+    "text": "Engineers have inspected the old river bridge and found that the main beams are in good condition. Some rust was discovered on the railings, and it will be treated next month. The bridge remains open, but heavy trucks are limited to one at a time. Sensors have been installed to measure its movement. The data is sent to the control room, where analysts review it daily. The bridge's safety is the first priority for the department."
+  },
+  {
+    "id": "p047",
+    "topic": "Visitor policy",
+    "text": "All visitors must sign in at reception and wear a badge during their stay. Employees are responsible for their guests, and they must collect them from the lobby. Children are welcome, except in the laboratory and workshop areas. Visitors are not allowed to take photographs, as there is confidential material on some screens. Please remind your guests about these rules. Our security team's job is easier when everyone helps."
+  },
+  {
+    "id": "p048",
+    "topic": "Mentoring program",
+    "text": "The mentoring program will begin in February, and applications are open to all staff. Each mentor has volunteered their time, and they are matched with a mentee who shares similar goals. Pairs meet once a month for an hour, either in person or online. The program is not only for new employees, since experienced staff also benefit. Whether you want to learn or to teach, you are welcome. The form's short and takes five minutes."
+  },
+  {
+    "id": "p049",
+    "topic": "Ticketing system",
+    "text": "The new ticketing system has been installed at every station. Passengers can now tap their card on the reader, and the correct fare is taken automatically. Paper tickets are still sold at the counters, but they cost more than a card fare. Staff members have been trained to help people who are confused. If a gate does not open, speak to the attendant. The system's a big step forward for our network."
+  },
+  {
+    "id": "p050",
+    "topic": "Water usage",
+    "text": "The facilities team's report shows that the building uses far more water than it should. A leaking pipe in the basement was the main cause, and plumbers have repaired it. Taps in the kitchens are now fitted with flow regulators. The toilets will also be upgraded to modern models in the next few months. Staff can help, for example, by reporting dripping taps. These small actions have a large effect on our bills."
+  },
+  {
+    "id": "p051",
+    "topic": "Trade show",
+    "text": "We will have a stand at the trade show in Melbourne next month. The stand is located near the main entrance, and a lot of visitors are expected. Six staff members will attend, and they are preparing demonstrations of our newest products. Samples are being packed and will be sent on Monday. If you know of any clients who are going, please let us know. It's a wonderful chance to meet new customers."
+  },
+  {
+    "id": "p052",
+    "topic": "Overtime rules",
+    "text": "Overtime must be approved by a manager before it is worked. Employees who work extra hours without approval might not be paid for them. The rule exists to control costs and to protect staff from tiredness. Time in lieu is available instead of payment, if the employee prefers it. All hours should be entered in the timesheet by Friday. Your manager's decision is final, but you can always ask for a review."
+  },
+  {
+    "id": "p053",
+    "topic": "Delivery routes",
+    "text": "The logistics team has redesigned the delivery routes for the western suburbs. Drivers now begin from the new depot, which is closer to most customers. The changes have reduced the average trip by fifteen minutes, and they have saved on fuel. There are fewer left turns, so trucks spend less time waiting at lights. Drivers' opinions were collected before the plan's design was finished. We will monitor results for the next two months."
+  },
+  {
+    "id": "p054",
+    "topic": "Privacy training",
+    "text": "All employees are required to complete the online privacy course by the end of the month. The course explains how to handle customer information, and it takes about forty minutes. A short quiz follows, and a pass mark of eighty percent is needed. Staff who fail can try again, but they must wait a day. Managers will receive a list of who has finished. Protecting personal data is a legal duty, and it's also a matter of trust."
+  },
+  {
+    "id": "p055",
+    "topic": "Cafe menu change",
+    "text": "The staff cafe is introducing a new menu on Monday. There will be more vegetarian options, and the prices are lower than before. The coffee has come from a local roaster whose beans are grown by small farms. Staff who bring their own cup will receive a discount. The kitchen team has asked for feedback, so please fill in the comment cards. We hope that you'll enjoy the changes."
+  },
+  {
+    "id": "p056",
+    "topic": "Signal upgrade",
+    "text": "Rail crews are replacing the old signals along the eastern line. The new system is able to detect trains more accurately, and it allows services to run closer together. Work is done at night to avoid disruption, but some noise is unavoidable. Residents near the track have been notified by letter. Once the upgrade is complete, there will be fewer delays. Passengers will notice the effect within a few months, and they'll be grateful."
+  },
+  {
+    "id": "p057",
+    "topic": "Meeting room booking",
+    "text": "Please book meeting rooms through the calendar, rather than by asking colleagues. Rooms are released if nobody arrives within ten minutes, so be on time. If your meeting finishes early, cancel the rest of the booking. Large rooms are reserved for groups of eight or more. Catering must be ordered two days ahead, and the cost is charged to your team. A tidy room is a courtesy to the next team's members."
+  },
+  {
+    "id": "p058",
+    "topic": "Analytics dashboard",
+    "text": "The new analytics dashboard is now live, and everyone in the company has access. It shows sales, website visits and customer ratings in a single view. The data is updated every hour, so you do not need to request reports. Filters allow you to look at a region, a product or a time period. If a figure looks odd, check the notes before you raise an alarm. We're keen to hear which features you find useful."
+  },
+  {
+    "id": "p059",
+    "topic": "Contractor onboarding",
+    "text": "Contractors who are starting on site must complete a safety induction before they begin. The induction covers emergency exits, equipment rules and reporting procedures. Each contractor is given a card, and they should carry it at all times. Supervisors are accountable for making sure that the team has finished the course. Anyone who works without a card will be asked to leave. The rules apply to everyone, and there aren't any exceptions."
+  },
+  {
+    "id": "p060",
+    "topic": "Charity drive",
+    "text": "This year, our company is supporting the local food bank. Collection boxes have been placed in each foyer, and they will stay there until the end of the month. Tinned food, rice and pasta are especially welcome. The leadership team has promised to match every donation with a gift of equal value. Last year's drive raised enough to feed two hundred families. Thank you for your generosity."
+  }
+]

@@ -1,0 +1,133 @@
+import type { ComponentType } from 'react';
+
+export type GameId =
+  | 'token-tally'
+  | 'bubble-sums'
+  | 'turn-copy'
+  | 'pack-it'
+  | 'slide-path'
+  | 'red-pen'
+  | 'face-match'
+  | 'feeling-forecast'
+  | 'best-response'
+  | 'basics-40'
+  | 'basics-8';
+
+/** Score-report sections, mirroring the real report's sub-scores. */
+export type Section =
+  | 'numerical'
+  | 'problem'
+  | 'verbal'
+  | 'perceiving'
+  | 'understanding'
+  | 'managing'
+  | 'basic';
+
+export type Family = 'cognitive' | 'emotional' | 'basic';
+
+/**
+ * drill    – endless, adaptive level, feedback on
+ * timed    – one run with the real round count and timers, feedback on
+ * test     – one run inside a battery: real timers, no feedback for cognitive games
+ * tutorial – 2-3 untimed practice items with feedback
+ */
+export type Mode = 'drill' | 'timed' | 'test' | 'tutorial';
+
+export interface GameConfig {
+  /** Items per run. Ignored when openEnded (run ends on totalSeconds). */
+  rounds: number;
+  /** Per-item limit in seconds; an array is a per-round schedule. */
+  perRoundSeconds?: number | number[];
+  /** Whole-run limit in seconds. */
+  totalSeconds?: number;
+  /** Keep serving items until totalSeconds runs out ("as many puzzles as possible"). */
+  openEnded?: boolean;
+  maxLevel: number;
+}
+
+export interface Outcome {
+  points: number;
+  correct: boolean;
+  detail?: Record<string, unknown>;
+}
+
+export interface ViewProps<I, A> {
+  item: I;
+  /** Latest partial answer; scored if the timer runs out. */
+  report: (answer: A) => void;
+  /** Final answer for this item. */
+  submit: (answer: A) => void;
+  /** False once the item is answered or timed out: lock input. */
+  active: boolean;
+  /** Set after answering when feedback is allowed: the view may colour itself. */
+  reveal: Outcome | null;
+  /** Untimed tutorial item. */
+  practice: boolean;
+  /** Per-action feedback allowed while playing (off for cognitive games in Test mode). */
+  feedback: boolean;
+  /** The runner is paused on this answered item until "Next": show the explanation. */
+  review: boolean;
+}
+
+export interface ReviewProps<I, A> {
+  item: I;
+  answer: A | undefined;
+  outcome: Outcome;
+}
+
+export interface GameModule<I = any, A = any> {
+  id: GameId;
+  /** Our own name for the game. */
+  name: string;
+  section: Section;
+  family: Family;
+  /** One line: what you do. */
+  blurb: string;
+  /** Tutorial bullets. */
+  howTo: string[];
+  config: GameConfig;
+  generate(level: number, seed: number): I;
+  View: ComponentType<ViewProps<I, A>>;
+  score(item: I, answer: A | undefined, ms: number, timedOut: boolean): Outcome;
+  /** Short text for the item log. */
+  prompt(item: I): string;
+  answerText(item: I, answer: A | undefined): string;
+  /** Answer review after the run. Defaults to prompt / your answer / result. */
+  Review?: ComponentType<ReviewProps<I, A>>;
+  /** Extra points for a streak of correct answers (streak includes this item). */
+  bonus?(streak: number): number;
+  /** Level for round r of a timed or test run (difficulty rises through the run). */
+  testLevel?(round: number, rounds: number): number;
+  /** ms to show feedback before the next item. */
+  feedbackMs?: number;
+  /** Emotional games give live feedback even in Test mode. */
+  liveFeedbackInTest?: boolean;
+  /** In drill/tutorial, wait for "Next" after feedback (for games whose feedback is the lesson). */
+  explainAfter?: boolean;
+  /** Short note shown in the game's intro about how faithful the copy is. */
+  fidelityNote?: string;
+}
+
+export interface ItemRecord<I = unknown, A = unknown> {
+  round: number;
+  level: number;
+  seed: number;
+  item: I;
+  answer: A | undefined;
+  outcome: Outcome;
+  ms: number;
+  timedOut: boolean;
+}
+
+export interface RunResult {
+  runId: string;
+  gameId: GameId;
+  mode: Mode;
+  startedAt: number;
+  endedAt: number;
+  score: number;
+  items: ItemRecord[];
+  correct: number;
+  avgMs: number;
+  batteryId?: string;
+}

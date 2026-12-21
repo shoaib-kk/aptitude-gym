@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "a001",
+    "difficulty": 1,
+    "scenario": "Jasmine's team lead asks her to cover a colleague's shift at short notice, and she has already planned to see her cousin that evening. She feels torn and a bit resentful.",
+    "question": "What is the most effective thing for Jasmine to do?",
+    "options": [
+      "Agree to cover the shift and cancel her plans with her cousin without saying anything about it to her lead.",
+      "Say that she is ill so she doesn't have to explain her plans, and stay home to avoid being seen out.",
+      "Say she'd like to help but can't move her plans, and offer part of the shift or another day.",
+      "Tell her lead that it is unfair to ask people to cover shifts at such short notice and without any warning."
+    ],
+    "answer": 2,
+    "reason": "She is honest about her limit and offers a compromise. Quietly agreeing builds resentment, and a made-up illness risks her credibility."
+  },
+  {
+    "id": "a002",
+    "difficulty": 1,
+    "scenario": "Adam is stuck on a group assignment where nobody is replying to his messages, and the deadline is two days away. He feels his anxiety building.",
+    "question": "What is the most effective thing for Adam to do?",
+    "options": [
+      "Hope that someone will contact him soon and carry on with his other coursework in the meantime.",
+      "Acknowledge his anxiety, give the group a clear proposal and reply deadline, and tell the tutor if needed.",
+      "Keep sending angry messages in capital letters to the group until someone finally responds to his earlier ones.",
+      "Do the whole assignment himself over the next two days and stay silent about the lack of help from the others."
+    ],
+    "answer": 1,
+    "reason": "He manages the worry by taking clear steps and asking for the help that is needed. Doing everything alone solves the deadline but not the group problem."
+  },
+  {
+    "id": "a003",
+    "difficulty": 3,
+    "scenario": "Beatriz's team lead gives glowing feedback to everyone except her. Beatriz wonders if she is doing something wrong and feels anxious and a bit resentful.",
+    "question": "What is the most effective thing for Beatriz to do?",
+    "options": [
+      "Compare notes with her teammates to find out what they think of her work and what the lead said to them.",
+      "Ask her team lead for a short one-to-one to get feedback on her work, saying she'd like to know how she is doing.",
+      "Work harder and aim to impress her team lead more, without asking anything about how she is doing.",
+      "Assume that no feedback is a sign that she is doing fine, and carry on exactly as she is."
+    ],
+    "answer": 1,
+    "reason": "She turns an anxious guess into real information by asking directly. Comparing notes with teammates may help, but it gets second-hand views instead of her lead's."
+  },
+  {
+    "id": "a004",
+    "difficulty": 2,
+    "scenario": "Zara receives an email telling her that her visa application needs further documents within a week. She feels anxious and overwhelmed by the paperwork.",
+    "question": "What is the most effective thing for Zara to do?",
+    "options": [
+      "Worry about all the things that could go wrong and what it would mean for her studies if it fails.",
+      "Wait a few days to calm down before looking at the email in more detail, even though time is short.",
+      "Settle herself, list the documents needed with dates, and ask the international office for help.",
+      "Ask a friend to take over and do the paperwork for her, since she feels unable to cope with it."
+    ],
+    "answer": 2,
+    "reason": "She manages the anxiety by breaking it into steps and bringing in expert help. Waiting several days eats into a tight deadline."
+  },
+  {
+    "id": "a005",
+    "difficulty": 3,
+    "scenario": "Alana is leading a workshop and a participant starts challenging her points aggressively in front of the group. Her heart is pounding and the group is watching.",
+    "question": "What is the most effective thing for Alana to do?",
+    "options": [
+      "Stay steady, thank the participant, credit what has merit, and offer to continue afterwards.",
+      "Ask the participant to leave if they are going to be disruptive and spoil the workshop for the others.",
+      "Back down from her points to stop the confrontation and keep the rest of the group comfortable.",
+      "Answer each of the challenges in full and in detail, until the participant has no more objections left."
+    ],
+    "answer": 0,
+    "reason": "She stays composed, validates what she can, and protects the session for everyone. Defending each point at length turns the workshop into a debate with one person."
+  },
+  {
+    "id": "a006",
+    "difficulty": 3,
+    "scenario": "Ingrid lent her notes to a classmate, Paulo, who then shared them with others in a way she didn't agree to. She feels betrayed but isn't sure whether he meant harm.",
+    "question": "What is the most effective thing for Ingrid to do?",
+    "options": [
+      "Tell the class that Paulo can't be trusted with other people's work, so that others are warned.",
+      "Let it go this time, because the notes are not very important and she doesn't want to cause a fuss.",
+      "Tell Paulo she was upset the notes were shared, ask what happened, and say what she's okay with.",
+      "Stop sharing notes with anyone from now on and say nothing to Paulo about what happened."
+    ],
+    "answer": 2,
+    "reason": "She expresses the hurt, checks his intent, and sets a clear expectation. Letting it go would be easy, but leaves the same thing likely to happen again."
+  },
+  {
+    "id": "a007",
+    "difficulty": 2,
+    "scenario": "Michael is angry after a customer accused him of lying about a product's features, though he gave accurate information. He wants to prove it to the customer.",
+    "question": "What is the most effective thing for Michael to do?",
+    "options": [
+      "Pass the customer to his manager without explaining the situation, so that he doesn't have to deal with them.",
+      "Offer a discount straight away to end the complaint and get the customer off the phone as quickly as possible.",
+      "Calm down, tell the customer he is sorry for the misunderstanding, and calmly show where the information is documented.",
+      "Tell the customer firmly that he has been honest with them and that they should check their facts before accusing anyone."
+    ],
+    "answer": 2,
+    "reason": "He lowers his own heat, stays respectful, and still presents the facts. A discount settles it but ignores the accusation that bothered him."
+  },
+  {
+    "id": "a008",
+    "difficulty": 2,
+    "scenario": "Amara's colleague Greg has just been told he is being moved off a project he loved. He is pale and quiet at his desk and hasn't answered any messages.",
+    "question": "What is the most effective thing for Amara to do?",
+    "options": [
+      "Tell him straight away what she has heard through colleagues about why the decision was made and who was behind it.",
+      "Send a cheerful message saying that other projects will be even better and that he should look on the bright side.",
+      "Quietly check in with Greg, say she's sorry about the news, and ask if he wants to talk or needs help.",
+      "Leave him alone for the rest of the day, since he clearly doesn't want to be bothered by anyone at the moment."
+    ],
+    "answer": 2,
+    "reason": "Checking in privately shows she notices his feelings and gives him control over what happens next. Cheerful reassurance minimises a real loss."
+  },
+  {
+    "id": "a009",
+    "difficulty": 3,
+    "scenario": "Luca realises he made an error in a report that has already been sent to a client. He feels shame and a strong urge to hope no one notices.",
+    "question": "What is the most effective thing for Luca to do?",
+    "options": [
+      "Tell his manager about it and spend a long time apologising, promising repeatedly that it won't happen again.",
+      "Quietly correct the error in the master file and wait to see whether the client notices or mentions anything about it.",
+      "Send the client a corrected version of the report without telling anyone internally, so that the matter is closed quickly.",
+      "Admit the error to his manager right away, say he feels bad about it, and propose a corrected version and a note to the client."
+    ],
+    "answer": 3,
+    "reason": "Immediate disclosure with a fix limits the damage and builds trust. Sending a fix without telling anyone fixes the report but leaves his manager exposed to surprises."
+  },
+  {
+    "id": "a010",
+    "difficulty": 1,
+    "scenario": "Ryo's laptop is stolen from a cafe along with his unfinished dissertation draft. He feels sick with panic, and his cloud backup is a week old.",
+    "question": "What is the most effective thing for Ryo to do?",
+    "options": [
+      "Stay at home for a couple of days to avoid looking at the damage, and deal with it once he feels calmer.",
+      "Search the cafe and the surrounding streets for hours, convinced that he can find the thief and get his laptop back.",
+      "Tell himself the draft wasn't very good anyway and start writing again from scratch without telling anyone what happened.",
+      "Take a few slow breaths, report the theft, change his passwords, and email his supervisor to explain and ask about the deadline."
+    ],
+    "answer": 3,
+    "reason": "Calming down and acting on security and communication gives him the best chance of staying on track. Starting again silently leaves his supervisor in the dark about the delay."
+  },
+  {
+    "id": "a011",
+    "difficulty": 1,
+    "scenario": "Eva is told by her landlord that her flat will be sold, and she has two months to move out. She feels anxious and angry about the upheaval.",
+    "question": "What is the most effective thing for Eva to do?",
+    "options": [
+      "Acknowledge the stress, list her housing needs and budget, and start searching and asking friends for leads.",
+      "Complain to everyone she knows about how landlords treat tenants and how nobody respects renters in this city.",
+      "Try not to think about the move until a few weeks before she has to go, and leave the details until then.",
+      "Argue with the landlord about the unfairness of the short notice and demand that the sale be delayed."
+    ],
+    "answer": 0,
+    "reason": "She recognises the stress and turns it into a concrete plan with time to spare. Putting it off leaves the anxiety simmering and the options shrinking."
+  },
+  {
+    "id": "a012",
+    "difficulty": 3,
+    "scenario": "Hannah's flatmate Beth always sulks for days when Hannah goes out with other friends. Hannah feels guilty and also resentful at being made to feel responsible.",
+    "question": "What is the most effective thing for Hannah to do?",
+    "options": [
+      "Include Beth in every outing so that she doesn't feel left out, and arrange plans around what Beth is comfortable with.",
+      "Stop mentioning her plans to Beth in advance, so that she can avoid the sulking and the guilt that follows.",
+      "Tell Beth she cares about her, but needs to see other friends too, and invite her to talk about what's behind the sulking.",
+      "Tell Beth that her sulking is childish and manipulative, and that Hannah won't be made to feel guilty for seeing friends."
+    ],
+    "answer": 2,
+    "reason": "She holds her boundary while showing care and inviting a conversation. Including Beth every time reduces the conflict for now but leaves Hannah's resentment growing."
+  },
+  {
+    "id": "a013",
+    "difficulty": 3,
+    "scenario": "Hana's group project is due Friday and a teammate, Victor, has not contributed anything in two weeks. Hana is angry and tired of covering for him.",
+    "question": "What is the most effective thing for Hana to do?",
+    "options": [
+      "Finish Victor's section herself over the next few evenings so the group isn't hurt, and say nothing to anyone about it.",
+      "Tell the rest of the group that Victor is lazy and should be reported to the lecturer for not pulling his weight right away.",
+      "Message Victor privately, say she's frustrated about the imbalance, and ask him to commit to a specific section by Wednesday.",
+      "Ask Victor whether he is okay and offer to help with whatever is going on in his life, without mentioning the missing work."
+    ],
+    "answer": 2,
+    "reason": "Stating the feeling and making a specific request deals with the anger and the missing work in one step. Offering sympathy alone is kind, but it never makes the expectation clear."
+  },
+  {
+    "id": "a014",
+    "difficulty": 1,
+    "scenario": "Carlos has been working on a bug for four hours and the code still fails. He feels his frustration rising and is tempted to slam his laptop shut.",
+    "question": "What is the most effective thing for Carlos to do?",
+    "options": [
+      "Keep going without a break, because stopping now would waste the four hours of progress he has made on the bug.",
+      "Tell the team that the codebase is a mess and that the earlier developers wrote it badly and left no documentation.",
+      "Take a short walk to cool down, then return and explain the problem step by step to a teammate or notebook.",
+      "Close the laptop for the day and tell himself he'll deal with it some other time, when he feels fresher and calmer."
+    ],
+    "answer": 2,
+    "reason": "A short break reduces the frustration and talking the problem through can unlock it. Pushing on in a frustrated state tends to repeat the same mistakes."
+  },
+  {
+    "id": "a015",
+    "difficulty": 1,
+    "scenario": "Mei Ling's flatmates have forgotten to buy milk and toilet paper for the third week running. She is the one who always notices and is starting to feel taken for granted.",
+    "question": "What is the most effective thing for Mei Ling to do?",
+    "options": [
+      "Keep buying everything herself so that the flat doesn't run out, and quietly remind herself that it is not a big deal.",
+      "Say the shopping has been landing on her and she's feeling taken for granted, then suggest a shared list.",
+      "Stop buying anything and let the flat run out, so that her flatmates finally understand what she has been doing.",
+      "Send a message to the flat chat listing everything she has bought lately and asking who is going to pay her back."
+    ],
+    "answer": 1,
+    "reason": "She names the feeling and offers a simple system that spreads the load. Letting the flat run out shows her point, but through punishment rather than a conversation."
+  },
+  {
+    "id": "a016",
+    "difficulty": 2,
+    "scenario": "Owen is told by a customer on a call that his company's service is 'a total scam'. Owen's heart is pounding and he wants to defend the company.",
+    "question": "What is the most effective thing for Owen to do?",
+    "options": [
+      "Explain the company's policies in detail so that the customer sees for himself that it is not a scam.",
+      "Take a breath, tell the customer he can hear how upset they are, and ask what happened so he can look into it.",
+      "Warn the customer that abusive language is not acceptable and that the call may be ended if it continues.",
+      "Tell the customer he is very sorry and promise a full refund straight away, before knowing any of the details."
+    ],
+    "answer": 1,
+    "reason": "Acknowledging the upset and asking for facts lowers the temperature and leads to a real fix. Promising a refund immediately soothes but isn't based on understanding the problem."
+  },
+  {
+    "id": "a017",
+    "difficulty": 2,
+    "scenario": "Laura finds out that her housemates have been talking about her in the group chat she wasn't part of, complaining that she leaves her things in the hallway. She feels humiliated and angry.",
+    "question": "What is the most effective thing for Laura to do?",
+    "options": [
+      "Calm down first, then tell her housemates she'd prefer complaints directly and agree where her things go.",
+      "Start looking for a new place, since she can't live with people who talk behind her back like this.",
+      "Send an angry message in the group chat she has seen, pointing out what she has been irritated by from them too.",
+      "Move her things at once and act as though she hadn't seen the chat, so that nobody feels awkward."
+    ],
+    "answer": 0,
+    "reason": "Cooling down and asking for direct communication fixes the practical complaint and sets a better pattern. Pretending she hasn't seen the chat tidies the hallway but leaves the humiliation unspoken."
+  },
+  {
+    "id": "a018",
+    "difficulty": 1,
+    "scenario": "Grace's team has been told that the client has cancelled a project they worked on for two months. Her team is quiet and visibly dejected.",
+    "question": "What is the most effective thing for Grace, a team member, to do?",
+    "options": [
+      "Tell everyone that cancellations happen all the time in this business so there is no point in being upset about it at all.",
+      "Lead a conversation about whose decisions caused the client to cancel, so that the team can make sure it doesn't happen again.",
+      "Suggest that they all go straight back to their other tasks and not dwell on it, since being busy will help everyone move on.",
+      "Suggest the team take a moment to acknowledge the disappointment, then discuss what they learned and what work could be redirected."
+    ],
+    "answer": 3,
+    "reason": "Letting the team acknowledge the loss before moving on to learning keeps morale up and adds value. Skipping straight back to work leaves the disappointment unspoken."
+  },
+  {
+    "id": "a019",
+    "difficulty": 2,
+    "scenario": "Nadir has been told by a teammate, Holly, that she feels stressed because Nadir is slow to reply to messages. Nadir feels attacked but knows that he's been busy.",
+    "question": "What is the most effective thing for Nadir to do?",
+    "options": [
+      "Reply faster for a few days to show goodwill, and then slide back to his usual pace afterwards.",
+      "Tell Holly that he is busy too and that she should not expect instant replies from everyone on the team.",
+      "Say sorry and tell her that it won't happen again, without discussing what a reasonable reply time would be.",
+      "Thank Holly, apologise that the delays added to her stress, and agree how fast urgent replies are needed."
+    ],
+    "answer": 3,
+    "reason": "He accepts the feedback with grace and sets a workable standard together. A vague promise sounds good but doesn't give either of them something concrete."
+  },
+  {
+    "id": "a020",
+    "difficulty": 2,
+    "scenario": "Aaliyah has been invited to a networking event, but she feels shy and is considering skipping it. Several people from her field will be there.",
+    "question": "What is the most effective thing for Aaliyah to do?",
+    "options": [
+      "Skip the event and plan to network online instead, where she feels more comfortable talking to people she has not met.",
+      "Go but spend the evening near the food, speaking only to the people that she already knows from before.",
+      "Tell herself that she is not a shy person and walk straight into the biggest group in the room.",
+      "Admit she's nervous, set a small goal such as speaking to three people, and go with a friend or arrive early when it's quieter."
+    ],
+    "answer": 3,
+    "reason": "Naming the nerves and setting a small, doable goal gets her into the room. Networking online is fine in general, but here it dodges the very discomfort she can learn to handle."
+  },
+  {
+    "id": "a021",
+    "difficulty": 1,
+    "scenario": "Fiona has had a long day, and her partner comes home and starts complaining about household chores. Fiona feels her irritation build and snaps back.",
+    "question": "What is the most effective thing for Fiona to do?",
+    "options": [
+      "Tell him that she has been working hard too, and that he has no right to complain about the chores tonight.",
+      "Go to another room and say nothing for the rest of the evening to avoid making the argument any worse.",
+      "Take over all of the chores immediately and without comment, in order to stop the argument right away.",
+      "Pause, admit she's tired and snapped, and suggest they talk about the chores after dinner."
+    ],
+    "answer": 3,
+    "reason": "Owning her tiredness and rescheduling the conversation de-escalates and keeps the issue alive. Doing everything herself ends the argument but not the imbalance."
+  },
+  {
+    "id": "a022",
+    "difficulty": 2,
+    "scenario": "Eli's partner is upset because Eli spent the weekend studying and didn't have time for them. Eli feels both guilty and stressed about exams.",
+    "question": "What is the most effective thing for Eli to do?",
+    "options": [
+      "Tell his partner he misses them too, explain his exam pressure, then plan an evening together after exams.",
+      "Skip studying for part of the following weekend to make up for it, even though his exams are close.",
+      "Apologise and promise to spend the whole of next weekend with his partner, whatever happens with his revision.",
+      "Explain that exams are important and that his partner should try to be more understanding at a time like this."
+    ],
+    "answer": 0,
+    "reason": "He validates his partner's feelings, shares his own, and makes a concrete plan. Promising a whole weekend ignores his real deadlines and is likely to be broken."
+  },
+  {
+    "id": "a023",
+    "difficulty": 3,
+    "scenario": "Omari's friend has just failed a driving test for the third time and says he is 'useless at everything'. Omari wants to help but doesn't want to push him.",
+    "question": "What is the most effective thing for Omari to do?",
+    "options": [
+      "Take him out to cheer him up and avoid mentioning the driving test at all for the evening.",
+      "Tell him that plenty of people fail more than three times and that he shouldn't take it so seriously.",
+      "Tell him that he may just not be suited for driving, and that he could save money by stopping.",
+      "Say it sounds disheartening, then later suggest going over the examiner's notes and booking a lesson."
+    ],
+    "answer": 3,
+    "reason": "He validates the disappointment first and then helps build a plan. A night out is warm, but leaves the discouragement and the test unaddressed."
+  },
+  {
+    "id": "a024",
+    "difficulty": 3,
+    "scenario": "Lily's friend group chat is full of messages about a party she wasn't invited to. She feels excluded and wants to write something sharp.",
+    "question": "What is the most effective thing for Lily to do?",
+    "options": [
+      "Put the phone down, then tell one close friend she felt left out and ask if the invite was missed.",
+      "Post a message in the group saying that she hopes everyone had a lovely time without her at the party.",
+      "Pretend not to mind and comment on the photos as if nothing was wrong and she was happy for them.",
+      "Make a point of being busy the next time the group invites her somewhere, so they know how it feels."
+    ],
+    "answer": 0,
+    "reason": "She lets the sting pass and then tells one friend how she feels, which keeps things open. Acting as if it doesn't matter hides the hurt and doesn't resolve it."
+  },
+  {
+    "id": "a025",
+    "difficulty": 3,
+    "scenario": "Alice has been asked by her manager to present bad sales numbers to the executive team, and she is dreading it. She knows the decline wasn't her fault but feels anxious and exposed.",
+    "question": "What is the most effective thing for Alice to do?",
+    "options": [
+      "Prepare to emphasise that external factors, not her own team, caused the decline, so the executives don't blame her.",
+      "Admit to herself that she's anxious, prepare a clear summary with causes and next steps, and practise it with a colleague.",
+      "Focus on the better numbers in other areas to soften the message, and spend only a minute on the decline.",
+      "Ask her manager whether someone else on the team could present the numbers instead, since she would rather avoid it."
+    ],
+    "answer": 1,
+    "reason": "Acknowledging the anxiety and preparing a solution-focused presentation gives her confidence and credibility. Emphasising external causes feels protective, but sounds defensive to executives."
+  },
+  {
+    "id": "a026",
+    "difficulty": 2,
+    "scenario": "Aiko is leading a project meeting and one team member, Dev, keeps interrupting others. Aiko feels irritated and sees that others are shutting down.",
+    "question": "What is the most effective thing for Aiko to do?",
+    "options": [
+      "End the meeting early and finish the discussion by email, so that people aren't talked over any more.",
+      "Ignore the interruptions for now and hope that Dev will realise his behaviour and stop on his own.",
+      "Tell Dev in front of the group that his interruptions are rude and disruptive and that he needs to stop.",
+      "Thank Dev for his energy, ask him to hold points until others finish, and invite a quieter member in."
+    ],
+    "answer": 3,
+    "reason": "A friendly redirect protects the quieter members and handles the behaviour right away. Ignoring it lets the group's frustration keep growing."
+  },
+  {
+    "id": "a027",
+    "difficulty": 2,
+    "scenario": "Callum's younger sister Ruby has just failed her driving test and is angry, saying she will never try again. Callum has to give her a lift home.",
+    "question": "What is the most effective thing for Callum to do?",
+    "options": [
+      "Turn on the radio and keep the drive quiet, so that she has no pressure to talk about it at all.",
+      "Tell her at once that she should rebook for next week, so that the failure doesn't have time to sink in.",
+      "Let her vent on the way home, say it's a real disappointment, and later suggest they look at what the examiner noted.",
+      "Tell her on the drive that plenty of people fail the first time and that she is making too much of it."
+    ],
+    "answer": 2,
+    "reason": "He lets her feel the disappointment first and then helps her move toward a next step. Telling her she's overreacting dismisses the feeling and she is likely to shut down."
+  },
+  {
+    "id": "a028",
+    "difficulty": 3,
+    "scenario": "Yuki just received a 54 on an assignment she expected to score highly on. She feels a flash of humiliation, and her tutor's office hours end in ten minutes.",
+    "question": "What is the most effective thing for Yuki to do?",
+    "options": [
+      "Take a couple of slow breaths, then go to the office hours with specific questions about where she lost marks.",
+      "Go to the office hours and explain that the marking was unfair compared with her friends' results on the same assignment.",
+      "Skip the office hours to avoid reacting emotionally, and instead email the tutor with a polite request for a meeting in a few days.",
+      "Rush in and ask straight away what she needs to do to get the mark raised, before she has looked closely at the feedback."
+    ],
+    "answer": 0,
+    "reason": "Settling herself first and then asking pointed questions lets her use the time well. Emailing later is reasonable, but the delay lets the sting fade while the chance to learn is lost."
+  },
+  {
+    "id": "a029",
+    "difficulty": 3,
+    "scenario": "Sienna's manager has left a comment on her report in a shared document that reads, 'Needs a lot of work!!' Sienna feels annoyed by the tone and wants to reply in the comments.",
+    "question": "What is the most effective thing for Sienna to do?",
+    "options": [
+      "Reply with a joke in the comments to lighten the tone and show that she can take criticism.",
+      "Hold off replying in the comments and ask her manager for a quick chat about which sections need work.",
+      "Reply in the comments with a polite note that she'd appreciate more specific feedback on which parts need improving.",
+      "Rework the whole report to be on the safe side, and send it back with no remark about the comment."
+    ],
+    "answer": 1,
+    "reason": "A conversation gets the specifics without public friction. A polite comment is a decent step, but a shared document is a poor place for a delicate exchange."
+  },
+  {
+    "id": "a030",
+    "difficulty": 2,
+    "scenario": "Jin is annoyed because his housemate Callum leaves dirty dishes piled up for days. Jin has said nothing so far and has started to dread going into the kitchen.",
+    "question": "What is the most effective thing for Jin to do?",
+    "options": [
+      "Wash Callum's dishes quietly each time and say nothing about it, so the peace is kept and no one has an argument.",
+      "Leave a pointed note on the pile of dishes saying that some people clearly weren't taught how to clean up after themselves.",
+      "Pick a calm moment to tell Callum the dishes are bothering him and propose a simple washing rota.",
+      "Eat out most evenings and use his own room as much as possible, so that he barely has to see the kitchen at all."
+    ],
+    "answer": 2,
+    "reason": "Saying calmly how he feels and offering a workable arrangement fixes the irritation at its source. Quietly cleaning up keeps the peace today but lets resentment grow."
+  },
+  {
+    "id": "a031",
+    "difficulty": 2,
+    "scenario": "Santiago's older brother has criticised his decision to study art history, saying it's a waste of money. Santiago feels hurt and defensive during a family dinner.",
+    "question": "What is the most effective thing for Santiago to do?",
+    "options": [
+      "Change the subject and avoid talking to his brother for the rest of the dinner and the evening.",
+      "Say calmly that the comment hurt, explain why he values the subject, and ask about his brother's worries.",
+      "Agree that it might not be the most practical choice and leave it at that, to keep the peace.",
+      "List the successful art history graduates he knows and use them to prove his brother wrong at the table."
+    ],
+    "answer": 1,
+    "reason": "He shows the hurt without attacking and invites a real conversation. Changing the subject spares the dinner but leaves the sting and the misunderstanding."
+  },
+  {
+    "id": "a032",
+    "difficulty": 3,
+    "scenario": "Dina's manager has praised her work in front of the team but gave a colleague, Rob, the promotion she was hoping for. She feels happy about the praise and bitter about the decision.",
+    "question": "What is the most effective thing for Dina to do?",
+    "options": [
+      "Start looking for a new job at a company that will appreciate her more and give her the recognition she deserves.",
+      "Congratulate Rob sincerely, then ask her manager what drove the decision and what she needs to be promoted.",
+      "Ask her manager at once, in front of the team, why Rob was chosen over her for the promotion.",
+      "Accept the praise graciously and keep her bitterness to herself, since complaining about the decision would look petty."
+    ],
+    "answer": 1,
+    "reason": "She holds both feelings, shows grace, and gets the information she needs for the future. Looking elsewhere immediately may eventually be right, but skips a chance to learn what's possible here."
+  },
+  {
+    "id": "a033",
+    "difficulty": 1,
+    "scenario": "Luis's manager shouts at him in the corridor about a missing file. Luis feels his face go red and his mind goes blank.",
+    "question": "What is the most effective thing for Luis to do?",
+    "options": [
+      "Breathe, say he'll find the file now, and later ask for a calm word on avoiding it in future.",
+      "Apologise repeatedly and offer to stay late every night this week to make up for the missing file.",
+      "Shout back that it wasn't his fault and that the manager has no right to speak to him in that way.",
+      "Say nothing, walk off, and keep away from the manager for the rest of the day to avoid any more trouble."
+    ],
+    "answer": 0,
+    "reason": "Staying steady solves the immediate problem and leaves room for a calmer discussion afterwards. Over-apologising and offering to stay late signals panic rather than a solution."
+  },
+  {
+    "id": "a034",
+    "difficulty": 3,
+    "scenario": "Naomi's friends are planning a holiday she can't afford, and they have started choosing an expensive destination. She feels embarrassed and anxious about speaking up.",
+    "question": "What is the most effective thing for Naomi to do?",
+    "options": [
+      "Be honest with the group that her budget is tight, and suggest a couple of cheaper options she would love to join.",
+      "Make an excuse about work so that she doesn't have to talk about her finances in front of everyone.",
+      "Agree to go and put the cost on her credit card, to avoid the awkwardness of talking about money.",
+      "Tell them that she doesn't understand why they would choose somewhere so expensive when others are available."
+    ],
+    "answer": 0,
+    "reason": "She names the real constraint without shame and proposes a way to still be part of the trip. Making an excuse avoids the embarrassment but hides the real issue and may disappoint friends."
+  },
+  {
+    "id": "a035",
+    "difficulty": 1,
+    "scenario": "Sunita realises mid-presentation that one of her slides has a wrong figure, and she sees her manager frowning. Her chest tightens.",
+    "question": "What is the most effective thing for Sunita to do?",
+    "options": [
+      "Stay calm, correct the figure briefly out loud, and continue, then send a corrected slide afterwards.",
+      "Blame the data team who provided the numbers, and say that the figure was taken from their report.",
+      "Pretend not to have noticed the wrong figure and carry straight on, hoping that no one else has spotted it.",
+      "Stop the presentation and apologise at length for the mistake, explaining how it must have crept into the slide."
+    ],
+    "answer": 0,
+    "reason": "A short, calm correction keeps trust and the flow of the presentation. A long apology gives the error more weight than it deserves."
+  },
+  {
+    "id": "a036",
+    "difficulty": 3,
+    "scenario": "Talia has been asked by her best friend to be maid of honour, but the date clashes with a major professional exam. She feels guilty and torn.",
+    "question": "What is the most effective thing for Talia to do?",
+    "options": [
+      "Turn down the role by text message, saying that she can't make it because of her professional exam.",
+      "Tell her friend how honoured she is, explain the clash honestly, and look together for what's possible.",
+      "Postpone her exam without telling her friend why, so that she can keep both commitments and say nothing.",
+      "Say yes for now and sort out the clash with the exam later, so she doesn't disappoint her friend today."
+    ],
+    "answer": 1,
+    "reason": "She shows appreciation, shares the conflict, and works on solutions with her friend. Saying yes now delays the disappointment and makes it worse."
+  },
+  {
+    "id": "a037",
+    "difficulty": 2,
+    "scenario": "Idris has a fear of public speaking and has been asked to give a two-minute introduction at a company event next week. He is considering saying he is unwell.",
+    "question": "What is the most effective thing for Idris to do?",
+    "options": [
+      "Recognise that he is afraid, then practise the two minutes with a friendly colleague a few times before the event.",
+      "Say that he is unwell on the day of the event, since the fear is too strong for him to manage and he would rather not risk it.",
+      "Ask his manager to give the introduction on his behalf as a favour, and offer to do something else for the event instead.",
+      "Try not to think about the speech at all until he is standing up there, and trust that he will find the words then."
+    ],
+    "answer": 0,
+    "reason": "Accepting the fear and practising in a safe setting builds the confidence he needs. Avoiding the event removes the fear today but strengthens it for the next time."
+  },
+  {
+    "id": "a038",
+    "difficulty": 2,
+    "scenario": "Chen has been assigned to mentor a new hire, Priya, who is making a lot of errors and is clearly nervous. Chen feels frustrated at the extra work.",
+    "question": "What is the most effective thing for Chen to do?",
+    "options": [
+      "Remember how starting felt, tell Priya mistakes are expected, and set aside daily time to review her work.",
+      "Tell Priya that she needs to pay more attention to the details and that errors like these can't continue.",
+      "Fix her errors himself as they come in, so that the rest of the team isn't affected by her mistakes.",
+      "Mention to the manager that Priya may not be suited for the role and that it may be better to replace her."
+    ],
+    "answer": 0,
+    "reason": "He manages his own frustration with empathy and gives structure to support her learning. Fixing errors quietly saves time now but keeps both of them stuck."
+  },
+  {
+    "id": "a039",
+    "difficulty": 3,
+    "scenario": "Hugo gets an email from a professor saying his thesis proposal is 'unfocused and ambitious beyond his means'. Hugo feels crushed and half wants to switch topics.",
+    "question": "What is the most effective thing for Hugo to do?",
+    "options": [
+      "Start revising the entire proposal straight away through the night so that he doesn't have to feel the sting.",
+      "Drop the topic and propose something safer, so that he doesn't risk getting a similar response from the professor.",
+      "Take a day to absorb the disappointment, then book a meeting to ask what to keep and how to narrow the scope.",
+      "Reply immediately with a point-by-point defence of the proposal, explaining why each of the criticisms is mistaken."
+    ],
+    "answer": 2,
+    "reason": "Taking time to process followed by a targeted conversation uses the feedback without overreacting. Throwing himself into revisions immediately skips the processing and may lead to scattered changes."
+  },
+  {
+    "id": "a040",
+    "difficulty": 3,
+    "scenario": "Mohammed has a heated disagreement with his project partner Lena over how to split the final report. Voices rise, and Lena says 'forget it' and walks out.",
+    "question": "What is the most effective thing for Mohammed to do?",
+    "options": [
+      "Give Lena time, then say he's sorry it got tense and suggest meeting to find a split that works.",
+      "Wait for Lena to come back to him with an apology before he says anything else about the report.",
+      "Send Lena a message pointing out that she overreacted and left him alone with the whole problem.",
+      "Do the report in his own way and on his own, since Lena has already left and made her position clear."
+    ],
+    "answer": 0,
+    "reason": "He cools things down, repairs the connection, and returns to the real problem. Waiting for her to apologise first lets the standoff harden."
+  },
+  {
+    "id": "a041",
+    "difficulty": 3,
+    "scenario": "Camila hears that her friend's new partner has been saying unkind things about her. Camila feels hurt and wants to confront her friend about it.",
+    "question": "What is the most effective thing for Camila to do?",
+    "options": [
+      "Contact the partner directly and ask them to explain what they said about her and why they said it.",
+      "Keep her distance from both of them and let the friendship cool down without telling anyone the reason.",
+      "Calm down first, then tell her friend what she heard and how it felt, and ask for her view first.",
+      "Tell her friend that her partner is not a nice person and that she should seriously reconsider the relationship."
+    ],
+    "answer": 2,
+    "reason": "Raising it calmly with a friend she trusts and staying open to the facts protects both the friendship and fairness. Confronting the partner directly escalates a situation based on second-hand information."
+  },
+  {
+    "id": "a042",
+    "difficulty": 2,
+    "scenario": "Alice sees that her friend Jo, who is usually cheerful, has been withdrawn and short in replies for several days. Alice worries but doesn't want to intrude.",
+    "question": "What is the most effective thing for Alice to do?",
+    "options": [
+      "Message Jo to say she's noticed she's been quieter, ask if she wants to talk, and offer to meet for a walk.",
+      "Send Jo a funny video each day and hope that it lifts her mood without needing to mention anything.",
+      "Ask Jo straight out whether she is angry with her, since she has been so short in replying lately.",
+      "Give Jo some more time and assume that she'll tell her herself if something is really wrong with her."
+    ],
+    "answer": 0,
+    "reason": "A warm, open invitation shows concern without pressure. Waiting passively can leave Jo feeling that nobody noticed."
+  },
+  {
+    "id": "a043",
+    "difficulty": 3,
+    "scenario": "Stefan's team finishes a long project and the manager thanks only the two most senior members. Stefan feels his hours of work have gone unseen and is annoyed.",
+    "question": "What is the most effective thing for Stefan to do?",
+    "options": [
+      "Congratulate the senior members publicly while making a point of mentioning his own work to everyone nearby.",
+      "Tell his teammates over lunch that the senior members keep taking the credit while everyone else does the work.",
+      "Wait until his annoyance settles, then tell the manager what he contributed and ask how to get recognised.",
+      "Say nothing and carry on, hoping that his effort will be noticed by the right people eventually."
+    ],
+    "answer": 2,
+    "reason": "He lets the emotion settle and then makes his case calmly with a forward-looking request. Public mention of his work could feel competitive and pre-empts a private conversation."
+  },
+  {
+    "id": "a044",
+    "difficulty": 2,
+    "scenario": "Sam's flatmate Noor has gone quiet and tearful since her grandmother went into hospital. Noor says she has a lot of reading to catch up on and can't focus.",
+    "question": "What is the most effective thing for Sam to do?",
+    "options": [
+      "Spend the evening sitting with her and being sympathetic about her grandmother, without raising the coursework or the deadline at all.",
+      "Tell Noor he's sorry about her grandmother, ask what would help right now, and offer to share his lecture notes or cook dinner.",
+      "Tell her that worrying won't change anything for her grandmother and that she should focus on her course to stay on track.",
+      "Give her plenty of space and avoid the subject entirely, so that she doesn't feel pressured to talk about it or explain herself."
+    ],
+    "answer": 1,
+    "reason": "He acknowledges her worry and offers practical help with her real pressures. Pure comfort is warm, but it does not help with the reading that is adding to her stress."
+  },
+  {
+    "id": "a045",
+    "difficulty": 2,
+    "scenario": "Emmanuel's flatmate asks to borrow money again for rent, after he failed to pay back the last loan. Emmanuel feels anxious about refusing and resentful at being asked.",
+    "question": "What is the most effective thing for Emmanuel to do?",
+    "options": [
+      "Lend the money to avoid the conflict, and then avoid raising the topic of the unpaid loan in the future.",
+      "Say he wants to help but isn't comfortable lending more until the last loan is repaid, and propose a plan.",
+      "Tell his flatmate that it's irresponsible to keep asking for money and that he should learn to budget.",
+      "Say that he doesn't have any money to spare at the moment, and move the conversation on to something else."
+    ],
+    "answer": 1,
+    "reason": "He names his discomfort and offers an alternative so the relationship is not damaged. A fib about having no money avoids the conversation but leaves the pattern in place."
+  },
+  {
+    "id": "a046",
+    "difficulty": 2,
+    "scenario": "Sunil has been asked by his friend Marco to be a reference for a job at Sunil's company, but Sunil thinks that Marco is often late and unreliable. He feels anxious about disappointing him.",
+    "question": "What is the most effective thing for Sunil to do?",
+    "options": [
+      "Give a glowing reference to avoid upsetting Marco, and hope that the issues won't come up at the new job.",
+      "Tell Marco honestly that he can't give a strong reference yet, and explain what he'd need to see before he can.",
+      "Avoid answering Marco's message for a few days, hoping that he will find another person to ask.",
+      "Tell Marco that he is not allowed to give references for people outside the company, even though that is not true."
+    ],
+    "answer": 1,
+    "reason": "He is honest and kind and gives Marco a route to a better reference. A false excuse protects the friendship today but is easily found out and damages trust."
+  },
+  {
+    "id": "a047",
+    "difficulty": 1,
+    "scenario": "Pavel's group has just received a warning that their project is falling behind schedule. Everyone looks stressed and nobody is speaking.",
+    "question": "What is the most effective thing for Pavel to do?",
+    "options": [
+      "Say he can see everyone is worried, then suggest listing remaining tasks and dividing them by strengths.",
+      "Suggest that they each work alone from now on and report back to one another at the end of the week.",
+      "Tell the group that stressing won't help the situation at all and that they should simply focus and get on with it.",
+      "Ask who is to blame for the delay, so that the right person can be asked to make it up."
+    ],
+    "answer": 0,
+    "reason": "He names the shared worry and steers them into action together. Telling people to stop stressing dismisses a feeling that is already present."
+  },
+  {
+    "id": "a048",
+    "difficulty": 3,
+    "scenario": "Nikhil is waiting for the result of a job interview and promised himself that he wouldn't check his email. After five days, anxiety is keeping him awake.",
+    "question": "What is the most effective thing for Nikhil to do?",
+    "options": [
+      "Distract himself with hobbies and friends and do nothing about the job until the company gets in touch with him.",
+      "Tell himself that the interview probably went badly and begin preparing himself for the disappointment of a rejection.",
+      "Accept he's anxious, send the recruiter a polite note asking about timing, and keep applying elsewhere.",
+      "Check his email every hour until he hears something, to remove the tension of not knowing what the answer will be."
+    ],
+    "answer": 2,
+    "reason": "He deals with the uncertainty by asking for information while still looking for other options. Pure distraction is healthy but leaves the unanswered question and the missed chance to ask."
+  },
+  {
+    "id": "a049",
+    "difficulty": 2,
+    "scenario": "Rebecca's mentor cancels their monthly meeting for the second time, saying work is busy. Rebecca feels brushed off but values the mentorship.",
+    "question": "What is the most effective thing for Rebecca to do?",
+    "options": [
+      "Tell her mentor she understands they're busy, say the meetings matter, and ask for a fixed slot or shorter call.",
+      "Tell the mentor that she feels the mentorship is being treated as an afterthought and that it's not good enough.",
+      "Look for a different mentor and stop mentioning the sessions to this one, so that nobody feels awkward about it.",
+      "Wait for the mentor to reschedule on her own and avoid pushing, since she is clearly busy and under pressure."
+    ],
+    "answer": 0,
+    "reason": "She is understanding but also states what she needs, and suggests an easier format. Waiting passively leaves her unmet need unspoken."
+  },
+  {
+    "id": "a050",
+    "difficulty": 1,
+    "scenario": "Andre is waiting outside a room for his first graduate job interview and his mouth feels dry. He has twenty minutes to go and nothing to do but think.",
+    "question": "What is the most effective thing for Andre to do?",
+    "options": [
+      "Tell himself that nerves show he cares, breathe slowly, and review three key points he wants to make.",
+      "Tell himself that the job doesn't matter much to him so that there is less pressure on how he does.",
+      "Scroll through his phone and look at social media until the moment he is called in, to keep his mind off the interview.",
+      "Go over every possible question and answer in his head until he feels completely sure that he has covered everything."
+    ],
+    "answer": 0,
+    "reason": "Accepting the nerves and focusing on a few points channels the energy into preparation. Reducing the stakes by pretending he doesn't care only works until he is in the room."
+  },
+  {
+    "id": "a051",
+    "difficulty": 3,
+    "scenario": "Priyanka's manager has praised her teammate Josh in an email to the whole department for a project that Priyanka did most of the data work on. She feels angry and invisible.",
+    "question": "What is the most effective thing for Priyanka to do?",
+    "options": [
+      "Reply to the email to everyone with a summary of what each person contributed, so that the record is clear.",
+      "Ask Josh privately to tell the manager that she did the data work, so that the correction comes from him.",
+      "Let the anger settle, then ask her manager for a chat to describe her part and ask how the team's work is credited.",
+      "Congratulate Josh and say nothing, since she doesn't want to look like someone who cares more about credit than the work."
+    ],
+    "answer": 2,
+    "reason": "She calms down and raises it directly with the person who can fix the record. Asking Josh to correct it is a decent option, but it passes the issue through someone else and leaves the manager's view unchanged."
+  },
+  {
+    "id": "a052",
+    "difficulty": 2,
+    "scenario": "Imani sees her housemate Dylan quietly packing up his room, and he mentions he is thinking of dropping out because he is far behind. His voice is shaky.",
+    "question": "What is the most effective thing for Imani to do?",
+    "options": [
+      "Let him make his own decision and avoid saying anything about it, so she doesn't influence him either way.",
+      "Tell him that he'll regret it later and that he has to stay now that he has come this far in his degree.",
+      "Say that she's sure it will all be fine in the end, and then change the subject to something lighter.",
+      "Tell Dylan she's glad he said so, ask what's been hardest, and look together at support services."
+    ],
+    "answer": 3,
+    "reason": "She validates his honesty and moves toward concrete options. Reassuring him without engaging with the problem leaves him alone with the same pressure."
+  },
+  {
+    "id": "a053",
+    "difficulty": 1,
+    "scenario": "Mia's best friend Zoe cancels their plans for the third time in a month, saying she is too tired. Mia feels hurt and wonders whether Zoe wants to be friends.",
+    "question": "What is the most effective thing for Mia to do?",
+    "options": [
+      "Send a message saying that if Zoe can't make time for her, then Mia won't bother inviting her to anything again.",
+      "Tell Zoe she's felt a bit hurt by the cancellations, ask how she's really doing, and suggest a low-key plan.",
+      "Reply that it's absolutely fine and quietly stop inviting Zoe to things from now on, so that she isn't bothered again.",
+      "Tell mutual friends that Zoe has become flaky and unreliable lately, and see whether they've noticed the same thing about her."
+    ],
+    "answer": 1,
+    "reason": "Sharing the hurt gently and asking about Zoe's situation keeps the friendship open and gets real information. Saying it's fine hides the hurt and lets distance grow."
+  },
+  {
+    "id": "a054",
+    "difficulty": 1,
+    "scenario": "Danielle gets back her first university essay with a very low grade. She feels tears coming and worries that she doesn't belong on the course.",
+    "question": "What is the most effective thing for Danielle to do?",
+    "options": [
+      "Tell her friends that the marking was clearly harsher than it ever was at school and not a fair reflection.",
+      "Decide that the course is too hard for her and start looking at what other options might be available.",
+      "Put the essay in a drawer and avoid thinking about it, so that she can concentrate on her next assignment.",
+      "Let herself feel upset, then read the comments closely and ask a tutor or skills session about structure."
+    ],
+    "answer": 3,
+    "reason": "She accepts how she feels and uses the feedback and support available. Hiding the essay leaves the same weaknesses to appear in the next one."
+  },
+  {
+    "id": "a055",
+    "difficulty": 1,
+    "scenario": "Carter realises he forgot a friend's birthday and sees a hurt message from her. He feels guilty and a bit embarrassed.",
+    "question": "What is the most effective thing for Carter to do?",
+    "options": [
+      "Wait a few days and then send her a casual message wishing her a belated happy birthday and hoping she had fun.",
+      "Say nothing and hope that she will forget about it once she has had her celebration with other people.",
+      "Call or message her right away, apologise sincerely, and plan a small treat to make up for it.",
+      "Tell her that he has been so busy lately that he lost track of the date, and that she should understand."
+    ],
+    "answer": 2,
+    "reason": "A prompt, sincere apology shows he cares about her feelings. Pointing to being busy turns the apology into an excuse."
+  },
+  {
+    "id": "a056",
+    "difficulty": 2,
+    "scenario": "A client of Shira's startup sends a long email accusing the company of missing an agreed delivery date. Shira checks and finds that the delay was partly her team's fault.",
+    "question": "What is the most effective thing for Shira to do?",
+    "options": [
+      "Reply with a detailed timeline showing how the client also delayed their own sign-off on several occasions.",
+      "Ask her manager to reply to the email so that she is not the one who has to face the client about the delay.",
+      "Say she understands the frustration, own the team's share of the delay, and give a new date with safeguards.",
+      "Keep her reply brief and promise a quick update, without admitting that the company bears any responsibility."
+    ],
+    "answer": 2,
+    "reason": "Owning the company's share of the error and offering a new plan rebuilds trust. Counter-listing the client's delays turns the matter into a blame contest."
+  },
+  {
+    "id": "a057",
+    "difficulty": 1,
+    "scenario": "Lena is told by her roommate that the roommate's boyfriend will be staying over every night this week. Lena feels annoyed but doesn't want to seem unreasonable.",
+    "question": "What is the most effective thing for Lena to do?",
+    "options": [
+      "Tell her roommate that it's selfish to bring someone over for a whole week without even asking her first.",
+      "Say nothing for now and wait to see if the problem solves itself after the first couple of nights.",
+      "Agree to it and then quietly begin to spend more time out of the flat to avoid the situation.",
+      "Tell her roommate she's happy for her but has concerns about shared space, and suggest a few-night limit."
+    ],
+    "answer": 3,
+    "reason": "She respects her roommate's feelings while stating her own limit with a concrete suggestion. Agreeing and quietly leaving avoids the conversation and builds resentment."
+  },
+  {
+    "id": "a058",
+    "difficulty": 1,
+    "scenario": "Trevor's supervisor suggests changes to his work in front of a group, and Trevor feels exposed and embarrassed. He wants to defend himself on the spot.",
+    "question": "What is the most effective thing for Trevor to do?",
+    "options": [
+      "Say that the changes aren't needed and that the supervisor is mistaken about what the work requires.",
+      "Agree with everything the supervisor says and say nothing more, even though he feels deeply embarrassed.",
+      "Stay calm, say thanks and note down the suggestions, then ask for a quick follow-up chat if he needs details.",
+      "Defend each of his choices on the spot, so that the whole group knows his reasoning and why he did it."
+    ],
+    "answer": 2,
+    "reason": "He keeps his composure, takes the feedback and follows up when he's ready. Debating in front of the group turns feedback into a contest."
+  },
+  {
+    "id": "a059",
+    "difficulty": 2,
+    "scenario": "Maeve's manager has been scheduling meetings over her lunch break for weeks. Maeve feels resentful and has started skipping lunch.",
+    "question": "What is the most effective thing for Maeve to do?",
+    "options": [
+      "Complain to colleagues about the manager's lack of consideration, and see whether others have noticed the same thing.",
+      "Tell her manager that she needs a regular lunch break to work well, and ask whether the meetings can be moved by an hour.",
+      "Decline all meetings that fall at lunchtime without giving any explanation, and let her manager work out why.",
+      "Keep skipping lunch and tell herself that it's simply a sign of commitment and that everyone else is doing the same."
+    ],
+    "answer": 1,
+    "reason": "She voices her need in terms of her work and proposes a fix. Declining without explanation addresses the symptom but may be taken as a lack of cooperation."
+  },
+  {
+    "id": "a060",
+    "difficulty": 2,
+    "scenario": "Mark's colleague Sanjay has been taking credit for Mark's ideas in meetings. Mark feels angry and invisible.",
+    "question": "What is the most effective thing for Mark to do?",
+    "options": [
+      "Interrupt Sanjay in the next meeting to say that the idea was actually his, so that everyone can hear it.",
+      "Say nothing and decide to stop sharing ideas with the team, so that no one can take credit for them.",
+      "Tell Sanjay privately how it feels when ideas lose their credit, and share his ideas in writing beforehand.",
+      "Complain about Sanjay to other colleagues over lunch, to let them know what kind of person he is."
+    ],
+    "answer": 2,
+    "reason": "He states the impact directly and protects his credit in a practical way. Withholding ideas punishes himself more than Sanjay."
+  },
+  {
+    "id": "a061",
+    "difficulty": 2,
+    "scenario": "Hassan has to deliver bad news to his team that the bonus scheme has been cancelled. He expects them to be upset and dreads the meeting.",
+    "question": "What is the most effective thing for Hassan to do?",
+    "options": [
+      "Send the news by email so that people can react to it in private, without having to do so in a meeting.",
+      "Begin with some positive updates so that the bad news doesn't hit as hard when it finally comes.",
+      "Present it as a company decision he has no control over and move on swiftly to the next topic.",
+      "Give the news clearly and early, acknowledge their disappointment, and share what he knows about why."
+    ],
+    "answer": 3,
+    "reason": "He is direct and honours their reaction while offering the facts he has. Sending it by email avoids their reaction rather than helping them with it."
+  },
+  {
+    "id": "a062",
+    "difficulty": 1,
+    "scenario": "Penny's boss unexpectedly asks her to take notes at a high-level meeting, and she feels her nerves surge. She has never done it before.",
+    "question": "What is the most effective thing for Penny to do?",
+    "options": [
+      "Try to write down every word that is said in the meeting, so that nothing important can be missed.",
+      "Tell her boss that she doesn't feel ready and ask to be excused from taking the notes this time.",
+      "Take a deep breath, ask a colleague for a template or tips, and aim to capture just decisions and actions.",
+      "Tell herself firmly that she should know how to do this by now and that there is no reason to be nervous."
+    ],
+    "answer": 2,
+    "reason": "She calms down and gets practical help and a manageable focus. Trying to capture everything is a common route to panic."
+  },
+  {
+    "id": "a063",
+    "difficulty": 1,
+    "scenario": "Ahmed finds out that his coworkers organised a lunch and did not invite him. He feels a sharp sting of exclusion.",
+    "question": "What is the most effective thing for Ahmed to do?",
+    "options": [
+      "Pretend that he didn't notice, and stay at his desk working through the lunch hour while the others are out.",
+      "Mention sarcastically on their return that it was nice that they all get along so well without him there.",
+      "Notice the hurt, and invite one or two of them to lunch or coffee on another day.",
+      "Decide that his coworkers dislike him and stop talking to them beyond what is strictly needed for work."
+    ],
+    "answer": 2,
+    "reason": "Recognising the feeling and creating a chance to connect addresses both the hurt and the distance. Pretending not to notice keeps him on the outside."
+  },
+  {
+    "id": "a064",
+    "difficulty": 2,
+    "scenario": "Ola has been called out by a customer on social media for a delayed refund. She feels attacked and tempted to reply with her side of the story.",
+    "question": "What is the most effective thing for Ola to do?",
+    "options": [
+      "Delete the customer's comment from the company page and block them so the complaint no longer appears in public.",
+      "Reply publicly with an explanation that the delay was caused by the bank and not by the company, so people see the truth.",
+      "Ignore the post and hope that it gets buried under other comments before many more people see what the customer wrote.",
+      "Reply politely that she's sorry about the delay, and send a direct message offering to resolve the refund right away."
+    ],
+    "answer": 3,
+    "reason": "A short apology and a move to private resolution calms the customer and fixes the problem. Explaining the cause publicly defends the company, but it sounds like an excuse."
+  },
+  {
+    "id": "a065",
+    "difficulty": 3,
+    "scenario": "Leo's friend Mateo has repeatedly joked about Leo's stutter at parties. Leo laughed along at first but is now feeling hurt and increasingly angry.",
+    "question": "What is the most effective thing for Leo to do?",
+    "options": [
+      "Speak to Mateo privately, say that the jokes have been hurting him, and ask him to stop.",
+      "Take a break from Mateo and that friend group for a while and see whether things improve on their own.",
+      "Keep laughing along at parties and hope that the jokes fade over time, since making a fuss would be awkward for everyone.",
+      "Make a joke back at Mateo's expense in front of the same group, so that he understands exactly how it feels."
+    ],
+    "answer": 0,
+    "reason": "A private, honest statement of impact gives Mateo the chance to change. Distance may protect Leo temporarily, but without telling Mateo nothing changes."
+  },
+  {
+    "id": "a066",
+    "difficulty": 1,
+    "scenario": "Chiara is asked to share a bedroom with a cousin during a family event, but she can't sleep when others are in the room. She feels anxious about the nights ahead.",
+    "question": "What is the most effective thing for Chiara to do?",
+    "options": [
+      "Say yes to the arrangement and then lie awake each night, hoping that it will be over soon.",
+      "Tell her family she sleeps badly in shared rooms, and ask if a quiet corner or other arrangement exists.",
+      "Make an excuse and skip the family event altogether, so that she doesn't have to share a room.",
+      "Complain to the relatives that the arrangements have been badly organised and that she was not consulted."
+    ],
+    "answer": 1,
+    "reason": "She explains the need briefly and asks for a workable alternative. Skipping the event solves the sleep issue and loses the event."
+  },
+  {
+    "id": "a067",
+    "difficulty": 3,
+    "scenario": "Wen's brother Li has asked to move into Wen's one-bedroom flat for several months while he looks for work. Wen loves him but values his privacy and feels anxious.",
+    "question": "What is the most effective thing for Wen to do?",
+    "options": [
+      "Tell him that it's not possible and suggest that he ask other relatives or friends to take him in.",
+      "Agree to let him stay and sort out the details once he has arrived and settled into the flat.",
+      "Tell Li she wants to help but worries about space, then agree a time limit and house rules first.",
+      "Say yes and keep her worries to herself, so that she doesn't make him feel unwelcome in her home."
+    ],
+    "answer": 2,
+    "reason": "She welcomes him while stating her limits, so the arrangement can last. Agreeing silently will likely turn into resentment that damages the relationship."
+  },
+  {
+    "id": "a068",
+    "difficulty": 2,
+    "scenario": "Dana has been snapping at people all week since her manager moved a project deadline forward by three days. Her teammate Marcus notices she is skipping lunch and looks close to tears.",
+    "question": "What is the most effective thing for Marcus to do?",
+    "options": [
+      "Remind her that the new deadline is still doable if she plans well, and suggest she try to stay positive about the whole project.",
+      "Give her plenty of space and avoid her until the deadline has passed, so that he doesn't make her feel any more pressured.",
+      "Agree that the manager is being unreasonable and spend the lunch break complaining about how the company treats its staff.",
+      "Tell Dana he's noticed how much pressure she's under and ask which tasks he could take off her plate."
+    ],
+    "answer": 3,
+    "reason": "Acknowledging her stress and offering concrete help addresses both the feeling and the workload. Joining in the complaints feels supportive but leaves her with the same pile of work."
+  },
+  {
+    "id": "a069",
+    "difficulty": 1,
+    "scenario": "Maya is the only one in her group who did not get chosen to present at the final showcase. She feels hurt and overlooked.",
+    "question": "What is the most effective thing for Maya to do?",
+    "options": [
+      "Tell everyone in the group that she didn't want to present anyway, and that she's happy to leave it to others.",
+      "Allow herself to feel disappointed, then ask the group how she could contribute to the showcase in another role.",
+      "Complain to her tutor that the group picked favourites and ask whether the selection could be done over again.",
+      "Stay away from the showcase preparations altogether to avoid being reminded of the fact that she was not chosen."
+    ],
+    "answer": 1,
+    "reason": "She acknowledges the disappointment and finds a constructive way to stay involved. Pretending she didn't want it hides her feelings and pushes away the chance to contribute."
+  },
+  {
+    "id": "a070",
+    "difficulty": 1,
+    "scenario": "Chloe's brother has been playing music loudly at home, and she is trying to study for exams. She is getting more irritated every time the volume goes up.",
+    "question": "What is the most effective thing for Chloe to do?",
+    "options": [
+      "Put up with it and go to study at the library instead, without saying anything to her brother about the noise.",
+      "Tell her brother the noise is stressing her, and ask for quiet hours or headphones.",
+      "Turn her own music up even louder in her room so that her brother gets the point about how it feels.",
+      "Complain to their parents about the noise and ask them to deal with her brother so that she doesn't have to."
+    ],
+    "answer": 1,
+    "reason": "Saying how she feels and asking for a specific change solves the problem directly. Studying elsewhere solves tonight but leaves the same issue next time."
+  },
+  {
+    "id": "a071",
+    "difficulty": 3,
+    "scenario": "Chidi and his colleague Rhea disagree loudly in a team meeting about whose client should get priority. The room goes silent and Chidi's face feels hot with anger.",
+    "question": "What is the most effective thing for Chidi to do?",
+    "options": [
+      "Stay silent for the rest of the meeting and plan to talk to Rhea privately next week once he's had time to cool off.",
+      "Take a breath, say that the discussion has gotten heated, and propose they list both clients' deadlines to decide together.",
+      "Apologise to the room for raising his voice and drop his argument altogether to move things along and keep the peace.",
+      "Point out that Rhea's clients have been given priority every time in the past and that this pattern is unfair to everyone else."
+    ],
+    "answer": 1,
+    "reason": "Calming himself and reframing the dispute around shared criteria resolves the problem without losing his point. Conceding calms things but leaves the real disagreement unsettled."
+  },
+  {
+    "id": "a072",
+    "difficulty": 2,
+    "scenario": "Oscar's friend Tess tells him she feels left behind because everyone else in their friend group has found graduate jobs while she hasn't. She seems close to tears.",
+    "question": "What is the most effective thing for Oscar to do?",
+    "options": [
+      "Tell her that she shouldn't compare herself to others and that things will work out for her in the end.",
+      "Listen and tell her he can hear how discouraging it is, then offer to review her CV or practise interviews with her.",
+      "Share stories about how long it took him to find a job, without asking her anything about how she is doing.",
+      "Offer to take her out to cheer her up and avoid talking about work or applications for the whole evening."
+    ],
+    "answer": 1,
+    "reason": "Oscar validates her discouragement and links it to a concrete way to help. Telling her not to compare may be true, but it dismisses how she feels."
+  },
+  {
+    "id": "a073",
+    "difficulty": 2,
+    "scenario": "Pedro has just learned that his closest friend got into the graduate programme he applied for and was rejected from. He feels envy and then guilt about feeling it.",
+    "question": "What is the most effective thing for Pedro to do?",
+    "options": [
+      "Hide how he really feels and tell his friend he is thrilled for him, then steer clear of any conversation about careers.",
+      "Accept that envy and disappointment are normal, congratulate his friend sincerely, and plan his next application.",
+      "Keep away from his friend for a few weeks until the envy fades and he can be around him comfortably again.",
+      "Tell other people that his friend only got in because of family connections and not because of his own talent."
+    ],
+    "answer": 1,
+    "reason": "Allowing himself to feel envy without acting on it lets him be a good friend and still move forward. Hiding the feeling completely can leave him awkward and bitter."
+  },
+  {
+    "id": "a074",
+    "difficulty": 2,
+    "scenario": "Corinne's colleague has been telling jokes that Corinne finds inappropriate. She feels uneasy but doesn't want to cause trouble.",
+    "question": "What is the most effective thing for Corinne to do?",
+    "options": [
+      "Wait and see if anyone else raises the issue before she says anything herself about how it makes her feel.",
+      "Tell him directly that the jokes make her uncomfortable and ask him to stop, with a next step in mind.",
+      "Complain about his behaviour to other colleagues, so that word gets around and he is made to stop.",
+      "Laugh along with the jokes to avoid causing trouble, and avoid him whenever she can after that."
+    ],
+    "answer": 1,
+    "reason": "She names the discomfort clearly and keeps her options open for escalating. Laughing along signals that the jokes are acceptable."
+  },
+  {
+    "id": "a075",
+    "difficulty": 3,
+    "scenario": "Declan, an intern, receives an angry email from a senior manager in another department saying his data was wrong. Declan checks and finds that it is correct, but he is shaken.",
+    "question": "What is the most effective thing for Declan to do?",
+    "options": [
+      "Reply sharply that the manager has not understood the data and should check it more carefully before writing again.",
+      "Forward the email to his supervisor and let them handle it, since he is only an intern and not in a position to argue.",
+      "Apologise for any confusion and amend the data so that the issue is closed as quickly as possible.",
+      "Let his reaction pass, then reply politely with the data breakdown and offer to walk the manager through it."
+    ],
+    "answer": 3,
+    "reason": "He steadies himself and responds with facts and an offer to help, keeping his supervisor informed. Apologising and changing correct data creates a new error and avoids the conversation."
+  },
+  {
+    "id": "a076",
+    "difficulty": 3,
+    "scenario": "Astrid's manager has asked her to train a colleague who has just been hired at a higher grade than hers. Astrid feels resentful and a little undervalued.",
+    "question": "What is the most effective thing for Astrid to do?",
+    "options": [
+      "Tell her manager that she will not train someone who is paid more than she is for the same role.",
+      "Train the colleague well, and ask her manager to discuss her development and pay.",
+      "Do the training well and say nothing about her feelings, trusting that her effort will be noticed in time.",
+      "Do a minimal job on the training to match what she is being paid, and keep the rest of her effort back."
+    ],
+    "answer": 1,
+    "reason": "She puts her resentment to constructive use by asking for recognition. Waiting to be noticed is decent, but without asking, resentment tends to persist."
+  },
+  {
+    "id": "a077",
+    "difficulty": 1,
+    "scenario": "Isabel is about to take her driving test for the second time after failing last month. She notices her hands are trembling in the waiting room.",
+    "question": "What is the most effective thing for Isabel to do?",
+    "options": [
+      "Tell herself it's natural to be nervous, take slow breaths, and remind herself of what she practised.",
+      "Tell herself firmly that she definitely isn't nervous and that the test is easy, so there's nothing to worry about.",
+      "Think through every mistake she made last time in detail so that she won't repeat any of them today.",
+      "Ask the examiner if the test can be rescheduled to another day since she is feeling too shaky to start."
+    ],
+    "answer": 0,
+    "reason": "Accepting the nerves and settling the body lets her draw on her preparation. Replaying past mistakes feeds the anxiety rather than easing it."
+  },
+  {
+    "id": "a078",
+    "difficulty": 3,
+    "scenario": "Marta's close friend Jonas keeps asking to borrow money and has not repaid the last two loans. Marta feels used but is afraid of damaging the friendship.",
+    "question": "What is the most effective thing for Marta to do?",
+    "options": [
+      "Tell Jonas that he is taking advantage of her and that she is finished with helping him in any way.",
+      "Say that she has no spare money at the moment and steer the conversation away from loans altogether.",
+      "Tell Jonas she values the friendship but is uncomfortable about the unpaid loans, and ask for a repayment plan.",
+      "Lend him a little more money to avoid an uncomfortable conversation, and hope that he repays everything eventually."
+    ],
+    "answer": 2,
+    "reason": "She expresses both the friendship and the discomfort and sets a clear condition. Saying she has no money avoids the awkwardness but doesn't resolve the unpaid debts."
+  },
+  {
+    "id": "a079",
+    "difficulty": 2,
+    "scenario": "Dominic hears that his team lead has told another manager that Dominic is 'not ready' for client calls. Dominic feels a sharp mix of hurt and anger and wants to know why.",
+    "question": "What is the most effective thing for Dominic to do?",
+    "options": [
+      "Confront his lead straight away and ask why he is talking about him behind his back to other managers.",
+      "Wait until he has calmed down, then ask his lead for a chat about what would make him ready, and which skills to develop.",
+      "Tell his teammates what he has heard, so that they can tell him whether they think the lead is being fair.",
+      "Say nothing and set out to prove his lead wrong by quietly working on client skills on his own."
+    ],
+    "answer": 1,
+    "reason": "He gives himself time to calm down and turns a hurtful remark into concrete development goals. Quietly proving his lead wrong takes initiative, but without a conversation the lead never learns that he's listening."
+  },
+  {
+    "id": "a080",
+    "difficulty": 2,
+    "scenario": "Greg and his flatmate Tom disagree about whether to get a cleaner. Greg feels Tom is dismissing his concerns about cost and is getting increasingly frustrated.",
+    "question": "What is the most effective thing for Greg to do?",
+    "options": [
+      "Say that Tom doesn't listen to anything he says, and that every discussion in the flat ends in the same way.",
+      "Agree to the cleaner to end the argument and then keep a very close eye on the costs from now on.",
+      "Leave the discussion and let the matter drop for now, hoping that it will sort itself out later.",
+      "Tell Tom he feels unheard on cost, and ask what bothers Tom about cleaning to find a compromise."
+    ],
+    "answer": 3,
+    "reason": "He states how he feels and asks about Tom's side, which opens a route to a compromise. Agreeing just to stop the argument leaves his concern unresolved."
+  },
+  {
+    "id": "a081",
+    "difficulty": 1,
+    "scenario": "Elena finds out that a colleague who started after her has been given a pay rise she was never offered. She feels a hot rush of anger and unfairness.",
+    "question": "What is the most effective thing for Elena to do?",
+    "options": [
+      "Quietly start doing the bare minimum each day, so that the company only gets what it is actually paying her for.",
+      "Wait until she has calmed down, then ask her manager for a meeting to discuss her pay with evidence of her contributions.",
+      "Confront the colleague in the open office the same afternoon and demand to know why she earns more for the same work.",
+      "Say nothing to anyone and tell herself that pay really isn't that important to her compared with enjoying the job."
+    ],
+    "answer": 1,
+    "reason": "Letting the anger settle before raising a clear, evidence-based request addresses both the feeling and the cause. Withdrawing effort punishes no one but herself."
+  },
+  {
+    "id": "a082",
+    "difficulty": 3,
+    "scenario": "Sofia's team won a competition, but she was the only one who did not get named in the press release. She feels hurt, though the omission seems accidental.",
+    "question": "What is the most effective thing for Sofia to do?",
+    "options": [
+      "Tell the lead she felt left out, assume a mistake, and ask if the release or credit could be updated.",
+      "Mention to other colleagues that the team lead has a habit of overlooking her contributions and not crediting her work.",
+      "Congratulate the team warmly and let it go, since fussing over credit would seem petty and could spoil the celebration.",
+      "Politely ask her lead to confirm that every member of the team will be named in all future announcements and events."
+    ],
+    "answer": 0,
+    "reason": "She names the hurt, gives the benefit of the doubt, and asks for a fix. Letting it go may feel gracious, but it leaves an unspoken hurt and an uncorrected record."
+  },
+  {
+    "id": "a083",
+    "difficulty": 1,
+    "scenario": "Noah gets a message from his sister saying their dad has been admitted to hospital with chest pain. Noah is in the middle of a work shift and feels panicked.",
+    "question": "What is the most effective thing for Noah to do?",
+    "options": [
+      "Take a moment to breathe, tell his supervisor what has happened, and arrange to leave to find out more.",
+      "Spend the next hour texting relatives to ask what they think is going on and whether anyone has heard more.",
+      "Run out of the building without telling anyone where he is going, and turn off his phone so no one can reach him.",
+      "Carry on working so that he doesn't let his team down, and check his phone for news at lunchtime instead."
+    ],
+    "answer": 0,
+    "reason": "He steadies himself and communicates so he can act on the real concern. Hiding the panic and staying put leaves him unable to concentrate on either."
+  },
+  {
+    "id": "a084",
+    "difficulty": 3,
+    "scenario": "Nate's manager praises him for a design he made, but says that it came in two days late and a client was annoyed. Nate feels both proud and ashamed.",
+    "question": "What is the most effective thing for Nate to do?",
+    "options": [
+      "Thank the manager, accept the lateness feedback, and explain the cause and how he'll prevent it.",
+      "Focus on the praise and treat the lateness as a minor point that doesn't need much more discussion.",
+      "Explain that the client changed the requirements part-way through, and so the delay was beyond his control.",
+      "Apologise for the delay and say that he will work harder to meet deadlines from now on."
+    ],
+    "answer": 0,
+    "reason": "He receives both parts and takes a specific step on the lateness. Promising to work harder sounds right but does not identify what he will change."
+  },
+  {
+    "id": "a085",
+    "difficulty": 3,
+    "scenario": "Tomas presents his final-year project to a panel tomorrow at 10 a.m. His heart is racing, and he is tempted to rebuild his slides from scratch tonight.",
+    "question": "What is the most effective thing for Tomas to do?",
+    "options": [
+      "Email his supervisor tonight explaining that he doesn't feel ready and asking if the presentation could move to next week.",
+      "Do slow breathing and watch something relaxing all evening, deliberately leaving the slides and the talk untouched until the morning.",
+      "Tell himself firmly that he isn't nervous at all, skim his notes once in the morning, and trust that it will go fine.",
+      "Accept that nerves are normal, rehearse the talk aloud once with timing, fix only the weakest slide, then stop and sleep."
+    ],
+    "answer": 3,
+    "reason": "Calming himself and then doing one bounded piece of preparation handles both the nerves and the readiness. Relaxing with no rehearsal is decent, but it leaves the actual risk, an unpractised talk, in place."
+  },
+  {
+    "id": "a086",
+    "difficulty": 1,
+    "scenario": "Gabriela's grandfather has become forgetful, and when she visits he asks the same questions repeatedly. She feels sad and sometimes impatient.",
+    "question": "What is the most effective thing for Gabriela to do?",
+    "options": [
+      "Recognise her sadness, answer calmly each time, and talk to her family about getting him support and sharing visits.",
+      "Tell him firmly that he has already asked that question, to help him remember what he has been told already.",
+      "Hide her feelings from her family so that they won't be worried, and manage the visits by herself.",
+      "Visit less often, because it is too upsetting to see him like this and she doesn't know how to handle it."
+    ],
+    "answer": 0,
+    "reason": "She accepts her feelings, stays patient with him and shares the load with family. Cutting back on visits protects her feelings but leaves him and the family without support."
+  },
+  {
+    "id": "a087",
+    "difficulty": 2,
+    "scenario": "Hye-jin is angry with herself for missing a deadline on a small task and now her manager has had to cover for her. She keeps replaying the mistake.",
+    "question": "What is the most effective thing for Hye-jin to do?",
+    "options": [
+      "Avoid her manager for the next few days until things have blown over and everyone has forgotten about it.",
+      "Tell her manager that it was no big deal and that the task was only a minor one anyway.",
+      "Apologise to her manager, explain what she'll do differently, and set up reminders so it doesn't recur.",
+      "Keep beating herself up about the mistake for as long as it takes to be sure that she has learnt her lesson."
+    ],
+    "answer": 2,
+    "reason": "She takes responsibility and creates a safeguard, which channels the anger into change. Minimising the miss protects her pride but doesn't earn back trust."
+  },
+  {
+    "id": "a088",
+    "difficulty": 2,
+    "scenario": "Dimitri has been working on a presentation for a week when his supervisor suggests changing the entire structure two days before the deadline. Dimitri feels frustrated and drained.",
+    "question": "What is the most effective thing for Dimitri to do?",
+    "options": [
+      "Do the whole restructure overnight and say nothing about the pressure it puts on him, so as to seem capable.",
+      "Do a few quick tweaks to the order of the slides and hope that the supervisor will not notice.",
+      "Say the late change is stressful, ask which parts matter most to restructure, and agree a realistic scope.",
+      "Argue that the original structure was fine and that the change this late is unnecessary and counterproductive."
+    ],
+    "answer": 2,
+    "reason": "He voices the pressure and negotiates scope instead of absorbing the stress. A full overnight rework could be impressive, but leaves him exhausted with no one aware of the cost."
+  },
+  {
+    "id": "a089",
+    "difficulty": 3,
+    "scenario": "Natasha is the only woman on a project team, and a colleague, Brent, keeps talking over her in discussions. She is irritated, but the others don't seem to notice.",
+    "question": "What is the most effective thing for Natasha to do?",
+    "options": [
+      "Say 'I'd like to finish my point', then later tell Brent the interruptions bother her and ask for fair turns.",
+      "Wait for the project lead to notice what is happening and step in, rather than making an issue of it herself.",
+      "Raise her voice and talk over Brent whenever he interrupts, so that she gets heard just as he does.",
+      "Share her points by email instead of in the meetings, so that she avoids being interrupted altogether."
+    ],
+    "answer": 0,
+    "reason": "Holding the floor in the moment and following up privately deals with the habit directly. Switching to email avoids the conflict but gives up her place in the discussion."
+  },
+  {
+    "id": "a090",
+    "difficulty": 2,
+    "scenario": "Sasha has just been told that her internship will not be extended into a full-time role. She feels numb and then a wave of anger at the company.",
+    "question": "What is the most effective thing for Sasha to do?",
+    "options": [
+      "Let herself feel the anger, then ask for honest feedback and a reference, and look at other openings.",
+      "Write a long email to the whole team listing all the ways that the company mistreated its interns this year.",
+      "Take a month off from job hunting to recover before she lets herself think about what comes next.",
+      "Thank everyone cheerfully on her last day and keep her real feelings about the decision entirely to herself."
+    ],
+    "answer": 0,
+    "reason": "Admitting the anger and then securing feedback, a reference and next steps protects her future. Venting to the whole team may feel good but burns bridges she may need."
+  },
+  {
+    "id": "a091",
+    "difficulty": 2,
+    "scenario": "Kofi is leading a small team on a coding exercise, and halfway through the afternoon his teammate Ingrid says she is overwhelmed and cannot finish her part. Time is tight.",
+    "question": "What is the most effective thing for Kofi to do?",
+    "options": [
+      "Take her whole part over without discussing it, so that she doesn't have to think about it for the rest of the day.",
+      "Tell her that everyone on the team is under pressure at this point, and that she needs to just push through and finish it.",
+      "Acknowledge that she is feeling overwhelmed, ask which part is hardest, and split the remaining work so it's manageable.",
+      "Reassure her that it's completely fine and that she can take a long break while he thinks about what to do next."
+    ],
+    "answer": 2,
+    "reason": "He recognises her feeling and works with her to reduce the load. Taking over silently relieves her but doesn't build a shared plan, and leaves him overloaded."
+  },
+  {
+    "id": "a092",
+    "difficulty": 2,
+    "scenario": "Nadia's manager suddenly asks her to take over a client project from a colleague who has just left. She feels overwhelmed and worried about saying no.",
+    "question": "What is the most effective thing for Nadia to do?",
+    "options": [
+      "Tell her manager she wants to do it well, and ask which of her current tasks can be moved or delayed.",
+      "Take it on, but quietly let her less important tasks slip rather than raising the issue with her manager.",
+      "Accept the project and work late hours to handle both workloads without complaint, so as to show commitment.",
+      "Say that she's not ready for the project and ask that someone else takes it over from the start."
+    ],
+    "answer": 0,
+    "reason": "She voices her concern constructively and negotiates the workload. Accepting everything silently can lead to burnout and poor results on both."
+  },
+  {
+    "id": "a093",
+    "difficulty": 3,
+    "scenario": "Omar's manager sent him detailed critical feedback on his first client report, including a line saying it 'lacked rigour'. Omar feels embarrassed and defensive.",
+    "question": "What is the most effective thing for Omar to do?",
+    "options": [
+      "Reply by email with a firm defence of the choices he made, explaining that the client's data was unclear to begin with.",
+      "Acknowledge his embarrassment to himself, thank the manager, and ask for two or three specific examples to work from in the next draft.",
+      "Rewrite the whole report overnight, fixing everything the manager mentioned, and send it back the next morning without any discussion.",
+      "Accept the feedback with a smile, tell the manager that he's completely fine with all of it, and carry on as normal."
+    ],
+    "answer": 1,
+    "reason": "Owning his reaction and asking for specifics makes the feedback usable. Rewriting immediately is diligent, but without clarifying what 'rigour' means he may repeat the problem."
+  },
+  {
+    "id": "a094",
+    "difficulty": 1,
+    "scenario": "Kelly promised her team she would finish the data entry by Friday, but she's behind. She feels embarrassed to admit it.",
+    "question": "What is the most effective thing for Kelly to do?",
+    "options": [
+      "Hope that nobody checks the data until Monday, which would give her the weekend to catch up quietly.",
+      "Say that the data source was not available and so she wasn't able to do it by Friday.",
+      "Tell the team now that she's behind, give a realistic new time, and ask if anyone could help with a portion.",
+      "Stay up all night to finish the data entry and say nothing about how close it came to being late."
+    ],
+    "answer": 2,
+    "reason": "Early honesty gives the team time to adjust and shows reliability. Hoping nobody checks risks a bigger problem later."
+  },
+  {
+    "id": "a095",
+    "difficulty": 3,
+    "scenario": "Frida's housemate has asked her to remove a poster that Frida loves because it makes the housemate uncomfortable. Frida feels annoyed and a bit hurt.",
+    "question": "What is the most effective thing for Frida to do?",
+    "options": [
+      "Tell her housemate that it's just a poster and that she is overreacting to something so harmless.",
+      "Keep the poster up and wait for her housemate to stop mentioning it, hoping that she will let it go.",
+      "Remove the poster at once and say nothing to her housemate, to avoid any conflict about it.",
+      "Ask what bothers her housemate about the poster, then look for a compromise such as moving it."
+    ],
+    "answer": 3,
+    "reason": "She sets the annoyance aside long enough to understand the concern and look for a compromise. Removing it silently ends the argument but not the resentment."
+  },
+  {
+    "id": "a096",
+    "difficulty": 1,
+    "scenario": "Selin has an important exam tomorrow and notices that she is worrying about failing. She can't concentrate on her notes.",
+    "question": "What is the most effective thing for Selin to do?",
+    "options": [
+      "Message her friends to ask how much they have revised and how worried they are about the exam tomorrow.",
+      "Acknowledge the worry, write down her three main concerns, and make a short plan to review each one before bed.",
+      "Put away her notes and watch a series to take her mind off the exam until it is time for bed.",
+      "Tell herself that worrying is silly and force herself to keep reading her notes without letting herself stop."
+    ],
+    "answer": 1,
+    "reason": "Naming and planning around her worries turns vague anxiety into manageable tasks. Comparing herself with friends often raises the anxiety."
+  },
+  {
+    "id": "a097",
+    "difficulty": 1,
+    "scenario": "Brian is asked by a new colleague to explain the same process for the third time. He feels his patience running out.",
+    "question": "What is the most effective thing for Brian to do?",
+    "options": [
+      "Tell the colleague that he has already explained it twice and ask them to listen more carefully this time.",
+      "Take a breath, explain it once more, and offer to write a short step-by-step guide that the colleague can follow.",
+      "Tell the colleague to ask someone else next time, since he has his own deadlines to deal with.",
+      "Explain it quickly and in less detail to get back to his own work, hoping that it will be enough."
+    ],
+    "answer": 1,
+    "reason": "He manages his impatience and solves the underlying problem with a guide. Rushing the explanation likely leads to a fourth request."
+  },
+  {
+    "id": "a098",
+    "difficulty": 3,
+    "scenario": "Theo needs to tell his friend Ayesha that he can no longer share the cost of their rented studio because he is leaving for a job abroad. Ayesha has invested a lot of herself in the space, and Theo feels guilty.",
+    "question": "What is the most effective thing for Theo to do?",
+    "options": [
+      "Tell her that it is only a temporary move so that she doesn't worry about the studio too much.",
+      "Wait until his plans are certain, so that he doesn't upset her over something that might still change.",
+      "Send Ayesha a message with the news and give her time to take it in before they speak about it properly.",
+      "Tell Ayesha early and in person, acknowledge the loss for her, and help find someone to take his share."
+    ],
+    "answer": 3,
+    "reason": "Telling her early and face to face shows respect, and the offer of help limits the practical damage. A message is kinder than waiting but puts the hard part off for both of them."
+  },
+  {
+    "id": "a099",
+    "difficulty": 3,
+    "scenario": "Karim's housemate Seb has been bringing friends over late on weeknights, and Karim has an important placement starting next week. Karim feels tense and tired, but doesn't want to seem uptight.",
+    "question": "What is the most effective thing for Karim to do?",
+    "options": [
+      "Stay in a friend's spare room on weeknights until the placement starts, to avoid a difficult conversation.",
+      "Ask Seb in general if they could keep the noise down a bit, without saying why or how often it is happening.",
+      "Tell Seb that it's fine and then wear earplugs on the nights he has friends over, so he doesn't have to say anything.",
+      "Tell Seb he is tired and nervous about the placement, and ask for friends to leave by 10 p.m. on weeknights this month."
+    ],
+    "answer": 3,
+    "reason": "He explains how he feels and what he needs, with a specific and time-limited request. A vague request for quiet is easy to agree to and just as easy to forget."
+  },
+  {
+    "id": "a100",
+    "difficulty": 3,
+    "scenario": "Mehdi's group got a poor grade on their project, and Lena says in the group chat that it was all Mehdi's slides. Mehdi feels the blame is unfair and is typing an angry reply.",
+    "question": "What is the most effective thing for Mehdi to do?",
+    "options": [
+      "Pause first, then say he knows everyone is disappointed and suggest they review the feedback together.",
+      "Leave the group chat for now and plan to work on his own for the remaining assignments so he isn't blamed again.",
+      "Reply that Lena's section was the weakest part of the whole project, and cite the marks breakdown to prove it.",
+      "Send a short reply saying that he's sorry for his part and that he won't let anything like it happen again."
+    ],
+    "answer": 0,
+    "reason": "He lets the heat pass and redirects the group to shared learning. Taking blame he doesn't think he deserves ends the argument but doesn't fix the problem."
+  },
+  {
+    "id": "a101",
+    "difficulty": 2,
+    "scenario": "Imogen feels frustrated because her flatmate keeps borrowing her kitchen items without asking and returning them dirty. She has already been annoyed for weeks.",
+    "question": "What is the most effective thing for Imogen to do?",
+    "options": [
+      "Tell her flatmate it's frustrating to find things missing or dirty, and ask her to check first and wash up.",
+      "Lock her kitchen items in her room and say nothing about why, so that her flatmate can't use them.",
+      "Post in the house chat that some people clearly have no manners and need to learn how to respect others' things.",
+      "Buy cheaper kitchen items to lend out and stop caring about what happens to her own things."
+    ],
+    "answer": 0,
+    "reason": "She says what bothers her and asks for specific behaviour, which gives her flatmate a chance to change. Locking things away avoids the conflict but also avoids the fix."
+  },
+  {
+    "id": "a102",
+    "difficulty": 1,
+    "scenario": "Valentina's phone rings in the middle of a quiet exam, and she feels her face flush as everyone looks. The invigilator is walking toward her.",
+    "question": "What is the most effective thing for Valentina to do?",
+    "options": [
+      "Spend the rest of the exam worrying about what people must think of her, unable to focus on her paper.",
+      "Switch the phone off at once, quietly apologise to the invigilator, and return calmly to her paper.",
+      "Leave the exam hall in embarrassment and not return, rather than face the stares of everyone in the room.",
+      "Explain loudly to the room that it was a mistake and that she doesn't usually bring her phone to exams."
+    ],
+    "answer": 1,
+    "reason": "A quick, quiet fix and an apology let her put the embarrassment behind her and finish. Leaving the room loses the exam over a small slip."
+  },
+  {
+    "id": "a103",
+    "difficulty": 3,
+    "scenario": "Priscilla's flatmate Jonah has asked her to keep an eye on his dog while he is away, then extends the trip twice without asking. Priscilla feels used but doesn't want a fight.",
+    "question": "What is the most effective thing for Priscilla to do?",
+    "options": [
+      "Keep looking after the dog without a word and decide that she won't help Jonah out again after this.",
+      "Leave a note on the fridge saying that she is not a free kennel service and that he should plan better.",
+      "Call another friend to look after the dog and not tell Jonah why she has passed the dog on.",
+      "Tell Jonah she's glad to help but frustrated at the changing dates, and ask him to fix a return date."
+    ],
+    "answer": 3,
+    "reason": "She names the frustration while keeping a generous attitude and sets a clear boundary. Swallowing it and resolving to never help again lets resentment shape the relationship."
+  },
+  {
+    "id": "a104",
+    "difficulty": 3,
+    "scenario": "Peter's colleague Joy has started arriving late and missing small deadlines, and Peter has had to cover for her twice. He is irritated but also senses she may be struggling.",
+    "question": "What is the most effective thing for Peter to do?",
+    "options": [
+      "Keep covering for her quietly for as long as it takes until she sorts things out by herself.",
+      "Tell their manager about Joy's lateness and missed deadlines so that the problem is dealt with officially and fairly.",
+      "Ask Joy how she is doing and offer his support, without mentioning the extra work that he has been taking on for her.",
+      "Tell Joy privately she seems to be struggling and that covering is stressing him, then agree how to share the work."
+    ],
+    "answer": 3,
+    "reason": "He cares about her and states the impact on him, which keeps both needs on the table. Offering support alone is kind, but it lets the extra workload continue unspoken."
+  },
+  {
+    "id": "a105",
+    "difficulty": 3,
+    "scenario": "Sana is a new analyst, and in a meeting a senior colleague dismisses her suggestion with 'that's naive'. Sana feels stung and wants to respond.",
+    "question": "What is the most effective thing for Sana to do?",
+    "options": [
+      "Politely accept the dismissal and decide not to offer more ideas in meetings until she feels more established in the team.",
+      "Stay composed, say she'd like to understand the concern, and ask what the senior colleague would see as a stronger approach.",
+      "Respond right away that her idea was based on solid data and that the colleague clearly hadn't read the report.",
+      "Raise the comment afterwards with her manager and ask them to speak to the colleague about how he treats newer staff."
+    ],
+    "answer": 1,
+    "reason": "Curiosity keeps her composed and may expose a real flaw or the colleague's dismissiveness. Going straight to her manager may be justified, but skips a chance to deal with it directly."
+  },
+  {
+    "id": "a106",
+    "difficulty": 1,
+    "scenario": "Yusuf's friend yells at him for being late to meet her, even though the bus broke down. Yusuf feels attacked and wants to snap back.",
+    "question": "What is the most effective thing for Yusuf to do?",
+    "options": [
+      "Take a breath, say he understands she's annoyed at waiting, and explain calmly about the bus and apologise.",
+      "Stay quiet and walk next to her without saying a word, until she has finished being angry with him.",
+      "Tell her that she is being unreasonable to shout and that it's not his fault if public transport breaks down.",
+      "Tell her that it's fine and that he doesn't mind her shouting at him, since she must have had a bad day."
+    ],
+    "answer": 0,
+    "reason": "He keeps calm, validates her annoyance, and gives the explanation in a way she can hear. Counter-attacking makes the fight about tone rather than the bus."
+  },
+  {
+    "id": "a107",
+    "difficulty": 3,
+    "scenario": "Felix is a new manager, and his friend and former peer Orla is now on his team and misses a deadline. He feels torn between friendship and the need to hold her accountable.",
+    "question": "What is the most effective thing for Felix to do?",
+    "options": [
+      "Send a formal email to the whole team reminding everyone of the deadlines without singling anyone out.",
+      "Let this one slide since she's a friend and it's only the first time that a deadline has been missed.",
+      "Speak to Orla privately, admit the new roles are awkward, and agree clear expectations for deadlines.",
+      "Tell Orla that things are different now that he is her manager and that he expects better from her."
+    ],
+    "answer": 2,
+    "reason": "He names the awkwardness and sets clear expectations, which protects both the friendship and the work. A generic reminder avoids confrontation, but doesn't address Orla's miss."
+  },
+  {
+    "id": "a108",
+    "difficulty": 1,
+    "scenario": "Susan's mum calls to say she will not be able to come to Susan's graduation because of work. Susan feels hurt but doesn't want to start an argument.",
+    "question": "What is the most effective thing for Susan to do?",
+    "options": [
+      "Tell her mum that she has put work before family every time and that this is just the latest example.",
+      "Say that it's fine and that she doesn't mind at all, so that her mum doesn't feel bad about it.",
+      "Say she's sad her mum can't come, and ask about celebrating another day or joining by video.",
+      "Stop talking about the graduation with her mum, and make plans with other family and friends."
+    ],
+    "answer": 2,
+    "reason": "She is honest about her sadness without blaming, and proposes a way to connect. Saying it's fine leaves her hurt hidden and her mother unaware."
+  },
+  {
+    "id": "a109",
+    "difficulty": 2,
+    "scenario": "Zoe's colleague, Max, has told her that he is burnt out and considering quitting. Zoe depends on him for a shared project and is concerned for both of them.",
+    "question": "What is the most effective thing for Zoe to do?",
+    "options": [
+      "Agree that the company is a terrible place to work and that he should leave as soon as he can.",
+      "Tell him that everyone feels burnt out sometimes and that he should just push through until the project is finished.",
+      "Thank Max for being honest, ask what drains him most, and suggest they raise the workload with the manager.",
+      "Tell him the project needs him and that he can't walk away from the team at a time like this."
+    ],
+    "answer": 2,
+    "reason": "She values his honesty and looks for a practical way to relieve the pressure. Telling him everyone is burnt out lets him feel dismissed and gives no help."
+  },
+  {
+    "id": "a110",
+    "difficulty": 1,
+    "scenario": "Priya receives an email saying she was not shortlisted for a graduate role she spent weeks preparing for. She feels crushed and her first instinct is to stop applying altogether.",
+    "question": "What is the most effective thing for Priya to do?",
+    "options": [
+      "Post a bitter comment about the company's unfair hiring process online and decide to stop applying to similar firms altogether.",
+      "Delete the rejection email, tell herself it doesn't matter at all, and send the same applications out again tomorrow morning without changing anything.",
+      "Pause her job search for a few months so that she doesn't have to face the sting of another rejection any time soon.",
+      "Give herself an evening to feel disappointed, then ask the recruiter for feedback and use it to sharpen her next applications."
+    ],
+    "answer": 3,
+    "reason": "Naming the disappointment and then seeking feedback turns the rejection into information. Brushing it off feels efficient but leaves the same weaknesses in her next applications."
+  },
+  {
+    "id": "a111",
+    "difficulty": 2,
+    "scenario": "Bella's colleague Raj starts crying in a meeting after criticism from a client. The room is awkward, and Bella is sitting next to him.",
+    "question": "What is the most effective thing for Bella to do?",
+    "options": [
+      "Pretend not to notice and keep taking notes until the meeting ends, so that no attention is drawn to him.",
+      "Quietly offer a tissue and a short break, then check on him afterwards and offer help with the client feedback.",
+      "Tell Raj in front of everyone that the client was out of line and that no one should have to take that.",
+      "Tell the group to ignore it and move straight on to the next point on the agenda, so that Raj isn't embarrassed."
+    ],
+    "answer": 1,
+    "reason": "A low-key gesture protects his dignity, and the follow-up deals with the cause. Ignoring it avoids embarrassment but leaves him feeling alone."
+  },
+  {
+    "id": "a112",
+    "difficulty": 2,
+    "scenario": "Keisha's teammate Arjun snaps at her in front of others, saying her spreadsheet is 'useless'. Keisha feels her face burn and her chest tighten.",
+    "question": "What is the most effective thing for Keisha to do?",
+    "options": [
+      "Stay calm now, then tell Arjun privately the comment felt harsh and ask what he needs from the spreadsheet.",
+      "Fix the spreadsheet that evening to his standards without mentioning the comment, and send it over the next morning.",
+      "Smile and say nothing at all about the comment, then avoid sharing her work with Arjun in the future.",
+      "Respond immediately in front of the others that his own work has plenty of mistakes in it too, if they want to compare."
+    ],
+    "answer": 0,
+    "reason": "A private conversation addresses both the hurt and the underlying request. Fixing it silently solves the work issue but tells Arjun that public rudeness gets results."
+  },
+  {
+    "id": "a113",
+    "difficulty": 2,
+    "scenario": "Tobias gets a poor mark on a lab report that he thought was one of his best. He feels confused and quietly angry, and his friend says the marking is always random.",
+    "question": "What is the most effective thing for Tobias to do?",
+    "options": [
+      "Agree with his friend that the marking is a lottery and decide not to worry about it any more.",
+      "Send the marker an email arguing that the grade is unfair and demanding that the report is marked again.",
+      "Stop putting in extra effort on lab reports in future, since it doesn't seem to make any difference to his grade.",
+      "Acknowledge his disappointment, review the marker's comments, and book a short meeting to ask what he could improve."
+    ],
+    "answer": 3,
+    "reason": "Allowing the disappointment and then seeking specific feedback is the only route that helps him improve. Writing it off as random is comforting but teaches him nothing."
+  },
+  {
+    "id": "a114",
+    "difficulty": 3,
+    "scenario": "Ravi is told in a one-to-one that his performance is 'below expectations' in his probation review. He feels a mixture of fear and anger, and the manager asks for his thoughts.",
+    "question": "What is the most effective thing for Ravi to do?",
+    "options": [
+      "Explain that the objectives were not made clear to him, and list the occasions when he was not given any support.",
+      "Ask for time to think it over and reply by email later in the week, once he has calmed down properly.",
+      "Say that he understands completely and will do better, then leave the room without asking any further questions of his manager.",
+      "Say that the feedback is hard to hear, then ask which areas matter most and agree on specific goals and a check-in date."
+    ],
+    "answer": 3,
+    "reason": "Naming the emotional impact and moving to specific goals turns a threatening moment into a plan. Explaining the missing support may be valid, but at this point it makes the review about blame."
+  },
+  {
+    "id": "a115",
+    "difficulty": 2,
+    "scenario": "Marcus notices that his teammate Elin has been blamed in a meeting for a mistake that was actually caused by a vendor. Elin looks upset and says nothing.",
+    "question": "What is the most effective thing for Marcus to do?",
+    "options": [
+      "Raise the issue in the next meeting by pointing out that the manager was wrong to blame Elin for it.",
+      "Stay out of it since the situation is between Elin and the manager and nothing to do with him.",
+      "Tell her that it will blow over soon and that she should not take it personally in front of the others.",
+      "Check in with Elin, say he saw it was unfair, and help her put the vendor's role to the manager."
+    ],
+    "answer": 3,
+    "reason": "He recognises her hurt and offers concrete support to correct the record. Telling her not to take it personally minimises something that is a real injustice."
+  },
+  {
+    "id": "a116",
+    "difficulty": 2,
+    "scenario": "Tariq's manager has asked him to redo a report and says it is 'not what he wanted'. Tariq feels irritated because he followed the instructions he was given.",
+    "question": "What is the most effective thing for Tariq to do?",
+    "options": [
+      "Show his manager the original instructions he was given and point out that he followed them exactly as written.",
+      "Redo the report without any comment, though he is annoyed and privately thinks the manager is disorganised and unclear.",
+      "Say he wants to get it right, and ask the manager to clarify what's missing and show an example of what he expects.",
+      "Hand back the same report with a few small changes and hope that this is enough to satisfy what his manager wants."
+    ],
+    "answer": 2,
+    "reason": "Tariq keeps his irritation in check and asks for clarification, which solves the real problem. Showing the original instructions may be true but turns the conversation into a debate about fault."
+  },
+  {
+    "id": "a117",
+    "difficulty": 1,
+    "scenario": "Oliver's team has just lost a big pitch, and his boss starts criticising them in the meeting. Oliver feels his anger rise at how personal it sounds.",
+    "question": "What is the most effective thing for Oliver to do?",
+    "options": [
+      "Agree with each criticism and say that it was all the team's fault, so that the meeting ends quickly.",
+      "Hold his reaction in the meeting, then ask his boss privately what went wrong and how to improve.",
+      "Say nothing now and quietly decide to look for a new job somewhere that treats people better.",
+      "Stand up and tell the boss that he is being unfair, and that this kind of criticism demoralises the whole team."
+    ],
+    "answer": 1,
+    "reason": "Waiting to discuss it calmly separates the feeling from the problem and gets to the lessons. Taking all the blame submits to the anger rather than examining it."
+  },
+  {
+    "id": "a118",
+    "difficulty": 2,
+    "scenario": "Jamal receives a message from his team lead saying 'we need to talk' with no other context. He spends the afternoon worrying about what he did wrong.",
+    "question": "What is the most effective thing for Jamal to do?",
+    "options": [
+      "Prepare a long list of his recent achievements to present to his lead, in case he is going to be criticised.",
+      "Replay every recent conversation with the lead to work out what he might have done wrong, and wait to be told.",
+      "Assume that it's bad news and ask a colleague whether they have heard anything about it from the team.",
+      "Notice his anxiety, reply asking when would suit for the talk and whether there is anything he should prepare."
+    ],
+    "answer": 3,
+    "reason": "He manages the worry and takes a simple step to reduce uncertainty. Gathering information through gossip stirs up more anxiety."
+  },
+  {
+    "id": "a119",
+    "difficulty": 1,
+    "scenario": "Kwame is told by his supervisor that his presentation went poorly and that he should have prepared more. He feels his stomach drop with embarrassment.",
+    "question": "What is the most effective thing for Kwame to do?",
+    "options": [
+      "Decide that he is simply not good at presenting and avoid any future opportunities to speak in front of people.",
+      "Explain that he had very little time to prepare and that the schedule he was given wasn't fair to anyone.",
+      "Say that he's fine and has no feelings about it at all, then go straight back to his desk and carry on.",
+      "Admit he feels embarrassed, thank the supervisor, and ask what would make the next presentation stronger."
+    ],
+    "answer": 3,
+    "reason": "Owning the embarrassment and asking for guidance turns criticism into growth. Hiding the reaction and walking off means that the feedback is never used."
+  },
+  {
+    "id": "a120",
+    "difficulty": 3,
+    "scenario": "Ethan's parents are disappointed that he turned down a stable job offer to join a start-up. At dinner, his father says he's 'throwing away his future', and Ethan feels both guilty and defensive.",
+    "question": "What is the most effective thing for Ethan to do?",
+    "options": [
+      "Say that he knows they are worried because they care, then explain his reasons and the safety net he has planned.",
+      "Change the subject and avoid the topic during family meals from now on, so that nobody ends up arguing about it.",
+      "Agree to reconsider the job offer right there at dinner, to keep the peace and stop his father from being upset.",
+      "Tell them that it's his life, and that they simply don't understand how today's job market and start-ups really work."
+    ],
+    "answer": 0,
+    "reason": "He acknowledges their worry and reassures them with specifics while keeping his decision. Backing down to keep the peace ends the tension but costs him a choice he believes in."
+  },
+  {
+    "id": "a121",
+    "difficulty": 1,
+    "scenario": "Zainab discovers that her phone was stolen from her bag at the university library. She feels shocked, then furious, and her hands start to shake.",
+    "question": "What is the most effective thing for Zainab to do?",
+    "options": [
+      "Sit where she is and replay how she could have been more careful with her bag in the first place.",
+      "Take a moment to steady herself, then report it to library security and use a friend's phone to lock and track the device.",
+      "Tell herself it's only a phone and head home without reporting it, to avoid making a fuss over something replaceable.",
+      "Search the whole library angrily and accuse the nearest students of taking it before anyone else gets the chance to leave."
+    ],
+    "answer": 1,
+    "reason": "Settling herself lets her take the steps most likely to recover the phone. Blaming herself changes nothing and wastes the time that matters."
+  },
+  {
+    "id": "a122",
+    "difficulty": 2,
+    "scenario": "Ben's flatmate Callie tells him she feels he is rude because he doesn't say hello when he comes home. Ben is surprised and feels defensive.",
+    "question": "What is the most effective thing for Ben to do?",
+    "options": [
+      "Say he didn't realise it came across that way, thank her for telling him, and agree to try greeting her when he gets in.",
+      "Tell her that she is being overly sensitive and that he has meant no harm by coming in quietly.",
+      "Explain that he is often tired after work and that she shouldn't take it personally if he forgets to say hello.",
+      "Apologise, then keep out of the way when she is around, so that he doesn't offend her any further."
+    ],
+    "answer": 0,
+    "reason": "Taking in the feedback despite his defensiveness repairs the relationship. Explaining that he is tired may be true but doesn't acknowledge how she felt."
+  },
+  {
+    "id": "a123",
+    "difficulty": 3,
+    "scenario": "Beatrice is covering the front desk when a visitor becomes upset because the person they came to meet is unavailable. The visitor says 'this company is a joke' and Beatrice's cheeks burn.",
+    "question": "What is the most effective thing for Beatrice to do?",
+    "options": [
+      "Keep her voice level, say she can see how frustrating it is to wait, and offer to take a message or find someone who can help now.",
+      "Explain that the person is in meetings all day and that visitors normally book in advance.",
+      "Offer to take a message right away, and suggest that the visitor call back at a time that suits.",
+      "Apologise several times and offer the visitor a coffee and a seat, until they calm down on their own."
+    ],
+    "answer": 0,
+    "reason": "She acknowledges the frustration and offers a way forward at once. Offering to take a message is decent, but without acknowledging the feeling it can sound like she's brushing the visitor off."
+  },
+  {
+    "id": "a124",
+    "difficulty": 3,
+    "scenario": "Rosa is discussing a group project with Kai, who keeps making sarcastic remarks about her ideas. She feels hurt but also thinks he has a few useful points.",
+    "question": "What is the most effective thing for Rosa to do?",
+    "options": [
+      "Say that the sarcasm makes her feel dismissed, and ask him to share his concerns about her ideas directly so she can use them.",
+      "Ignore the sarcasm completely and respond only to the useful points that he makes, without commenting on how it feels.",
+      "Reply with her own sarcastic comments about his ideas, to show him what it is like on the other side.",
+      "Ask the tutor to change the group so that she doesn't have to work with Kai for the rest of the term."
+    ],
+    "answer": 0,
+    "reason": "She names the effect and asks for the content she needs, so the useful part of the feedback is preserved. Ignoring the sarcasm is reasonable, but leaves a pattern that continues."
+  },
+  {
+    "id": "a125",
+    "difficulty": 1,
+    "scenario": "Anna's flatmates throw a loud party the night before her exam. She feels furious as the noise continues past midnight.",
+    "question": "What is the most effective thing for Anna to do?",
+    "options": [
+      "Leave the flat and stay at a friend's house for the night without telling her flatmates why she has gone.",
+      "Bang on the wall and shout at everyone to shut up, so that they realise how inconsiderate it is to hold a party tonight.",
+      "Take a breath, go and tell them calmly that she has an exam in the morning, and ask them to turn it down.",
+      "Put in earplugs, say nothing to her flatmates, and hope that she is able to fall asleep despite the noise."
+    ],
+    "answer": 2,
+    "reason": "A calm request tells them what the problem is and gives them a chance to fix it. Silent endurance can cost her the sleep and builds resentment."
+  },
+  {
+    "id": "a126",
+    "difficulty": 3,
+    "scenario": "Camille's sister got married last week, and Camille has been feeling unexpectedly low and lonely since the wedding. She doesn't want to ruin her sister's happiness by talking about it.",
+    "question": "What is the most effective thing for Camille to do?",
+    "options": [
+      "Keep her feelings to herself so that her sister can enjoy her happiness without any worry about Camille.",
+      "Throw herself into work and social plans to stay busy, so that she has no time to feel lonely.",
+      "Accept that mixed feelings are normal, and talk it through with a friend or her sister at a quiet moment.",
+      "Tell her sister straight away that she feels left behind and needs much more of her attention."
+    ],
+    "answer": 2,
+    "reason": "Naming the mixed feelings and sharing them with someone at the right time keeps them from festering. Staying busy can help, but it doesn't deal with the loneliness itself."
+  },
+  {
+    "id": "a127",
+    "difficulty": 2,
+    "scenario": "Thandi's supervisor tells her in front of the lab group that she missed an important step in an experiment. Thandi feels her face flush and the group goes quiet.",
+    "question": "What is the most effective thing for Thandi to do?",
+    "options": [
+      "Say nothing and look at her notes until the group moves on, then avoid being at the lab when the supervisor is in.",
+      "Explain in front of the group why she thought the step wasn't needed, so that nobody thinks she was careless.",
+      "Say she'll fix it, then afterwards ask the supervisor to talk through what she missed and how to avoid it.",
+      "Laugh it off with a joke about her mistake and carry on, so that the group doesn't see that she is upset."
+    ],
+    "answer": 2,
+    "reason": "She stays composed in the moment and gets the learning in a private follow-up. Joking it off hides the sting and skips the chance to find out what went wrong."
+  },
+  {
+    "id": "a128",
+    "difficulty": 1,
+    "scenario": "Lucia is meeting her partner's parents for the first time this weekend and keeps imagining everything that could go wrong. She is feeling more anxious as the day approaches.",
+    "question": "What is the most effective thing for Lucia to do?",
+    "options": [
+      "Rehearse a long script of polished answers to every likely question, so that nothing at the meeting can catch her off guard.",
+      "Suggest to her partner that the visit be postponed until she feels more ready to meet his parents and make a good impression.",
+      "Tell herself firmly that there is nothing to be nervous about and avoid thinking about the meeting until the day itself arrives.",
+      "Admit to her partner that she's nervous and ask what to expect, then prepare a few easy topics to talk about."
+    ],
+    "answer": 3,
+    "reason": "Naming the nerves and getting practical information reduces the unknowns that fuel them. Pretending not to be nervous leaves the worry running in the background."
+  },
+  {
+    "id": "a129",
+    "difficulty": 1,
+    "scenario": "Raj's mother phones every evening to ask about his day. Raj has started to feel irritated and smothered while trying to settle into his first job.",
+    "question": "What is the most effective thing for Raj to do?",
+    "options": [
+      "Take every call and pretend that he is happy to talk for as long as she likes, to avoid upsetting her.",
+      "Tell his mum that he loves the calls but is tired after work, and suggest a regular slot such as Sunday afternoons.",
+      "Tell her that he needs space from her and that she is being controlling about how much she wants to talk.",
+      "Let the calls go to voicemail for a while and hope that his mother eventually gets the hint without him having to say anything."
+    ],
+    "answer": 1,
+    "reason": "He expresses affection and the need together and offers an arrangement that works for both. Ignoring the calls spares him an awkward talk but leaves her hurt and confused."
+  },
+  {
+    "id": "a130",
+    "difficulty": 2,
+    "scenario": "Fatima's manager praised a presentation in front of the team, but then added that she 'spoke too quickly'. Fatima feels deflated and keeps replaying the comment.",
+    "question": "What is the most effective thing for Fatima to do?",
+    "options": [
+      "Reply to the manager defending her speed and pointing out that most of the audience seemed to follow her without any trouble.",
+      "Decide that the manager is nitpicking, and stop volunteering to present at team meetings so that she isn't criticised again.",
+      "Focus only on the praise from the presentation and put the comment about speed out of her mind completely, since it was minor.",
+      "Notice that she's disappointed, ask a trusted colleague for honest feedback on pacing, and practise slowing down for next time."
+    ],
+    "answer": 3,
+    "reason": "She accepts the disappointment and turns the comment into a specific skill to practise. Ignoring the criticism protects her mood but wastes useful information."
+  },
+  {
+    "id": "a131",
+    "difficulty": 1,
+    "scenario": "A customer, Mr. Collins, phones the shop where Aisha works part-time because his online order arrived damaged. He is shouting that the company is useless.",
+    "question": "What is the most effective thing for Aisha to do?",
+    "options": [
+      "Tell him firmly that she will have to end the call if he keeps raising his voice and speaking to her that way.",
+      "Let him finish, say she understands how frustrating a damaged order is, and then offer a replacement or refund.",
+      "Quickly transfer him to a more senior colleague so that someone calmer and more experienced can deal with his complaint.",
+      "Explain politely but clearly that damage in transit is the courier's fault, not the shop's, so he should take it up with them."
+    ],
+    "answer": 1,
+    "reason": "Acknowledging his frustration lowers the heat and lets her move on to the fix he actually wants. Explaining whose fault it is may be accurate but leaves him feeling dismissed and still without a solution."
+  },
+  {
+    "id": "a132",
+    "difficulty": 2,
+    "scenario": "Victor leads a stand-up and notices that Amy, normally lively, has said nothing for two weeks and seems on edge. A project milestone is near.",
+    "question": "What is the most effective thing for Victor to do?",
+    "options": [
+      "Meet Amy one-to-one, say he's noticed she's seemed quiet, ask how she's coping, and see how the workload could be adjusted.",
+      "Keep to the plan for the milestone and assume that Amy will speak up if she has a problem with anything.",
+      "Tell her privately that the team needs her to be more engaged and energetic for the upcoming milestone.",
+      "Ask in front of the whole team at the next stand-up whether everything is okay with Amy, so that she knows people care."
+    ],
+    "answer": 0,
+    "reason": "A private check-in expresses care and opens the way to adjust the workload. Waiting for her to speak up leaves a quiet struggle unnoticed."
+  },
+  {
+    "id": "a133",
+    "difficulty": 1,
+    "scenario": "Joaquin's uncle makes a negative comment about Joaquin's career choice at a family lunch, and Joaquin feels his jaw clench. The rest of the family is listening.",
+    "question": "What is the most effective thing for Joaquin to do?",
+    "options": [
+      "Smile and nod and say nothing at all, then leave the lunch early and avoid his uncle at the next gathering.",
+      "Take a breath, say calmly that he's happy with his choice, and offer to tell his uncle about it later over coffee.",
+      "Explain in detail to the whole table why his choice is the right one and why his uncle has got it wrong.",
+      "Tell his uncle that his own career has not been so great and that he shouldn't give advice to others."
+    ],
+    "answer": 1,
+    "reason": "He stays calm, sets a boundary, and offers a private conversation instead of a public debate. Smiling and then leaving early only buries the irritation."
+  },
+  {
+    "id": "a134",
+    "difficulty": 1,
+    "scenario": "Joel's grandmother's funeral is next week, and he is trying to carry on with his usual work routine. He keeps snapping at coworkers over small things.",
+    "question": "What is the most effective thing for Joel to do?",
+    "options": [
+      "Tell the team that they should be more understanding about what he is going through at the moment.",
+      "Admit to himself and his manager that he is grieving, and ask for lighter duties or some time off this week.",
+      "Apologise to each coworker for snapping and promise to try harder to stay patient from now on.",
+      "Keep working at full speed so that he doesn't have time to think about the funeral or how he feels."
+    ],
+    "answer": 1,
+    "reason": "Acknowledging grief and asking for adjustments deals with the cause of the snapping. Pushing on at full speed tends to leak out as irritability."
+  },
+  {
+    "id": "a135",
+    "difficulty": 2,
+    "scenario": "Ben has applied for three internships and heard nothing back for a month. He is anxious and keeps refreshing his inbox every few minutes.",
+    "question": "What is the most effective thing for Ben to do?",
+    "options": [
+      "Keep refreshing his inbox every few minutes and assume that the long silence means he has already been rejected by all three.",
+      "Stop checking altogether, delete the email app from his phone, and assume that he will hear soon if anything is going to happen.",
+      "Message his friends repeatedly to ask if they think the silence is a bad sign and whether they'd heard anything from employers.",
+      "Recognise that waiting is stressful, send a short polite follow-up to each employer, and spend his time on new applications."
+    ],
+    "answer": 3,
+    "reason": "Accepting the anxiety and taking two useful actions gives him some control over an uncertain wait. Reassurance-seeking from friends only soothes him briefly and changes nothing."
+  },
+  {
+    "id": "a136",
+    "difficulty": 3,
+    "scenario": "Wei is giving a demo to an important client when the software crashes. His hands shake, and the client is looking at him in silence.",
+    "question": "What is the most effective thing for Wei to do?",
+    "options": [
+      "Stay silent and keep trying to restart the software until it works, without saying anything to the client in the meantime.",
+      "Take a breath, say calmly that there's a technical glitch, and move to his backup slides while he restarts the demo.",
+      "Apologise repeatedly to the client and explain that the system worked perfectly in every test he ran before the meeting.",
+      "Blame the venue's network and ask the client to wait patiently until the technical staff have fixed the connection."
+    ],
+    "answer": 1,
+    "reason": "Steadying himself and switching to a backup keeps the meeting moving and shows composure. Silent troubleshooting leaves the client waiting and his anxiety visible."
+  },
+  {
+    "id": "a137",
+    "difficulty": 1,
+    "scenario": "Daniel's computer breaks down two days before a big deadline, and he feels panic rising. He has backups, but only from last week.",
+    "question": "What is the most effective thing for Daniel to do?",
+    "options": [
+      "Complain loudly to everyone around him that the university's equipment is worthless and nobody ever fixes anything on time.",
+      "Assume that the deadline can't be met now and don't attempt to fix the problem or contact anyone about it.",
+      "Blame himself for not saving more often, and spend the whole evening worrying about everything he might have lost.",
+      "Take a few calming breaths, borrow a computer, restore the backup, and tell his supervisor about the situation."
+    ],
+    "answer": 3,
+    "reason": "Calming down, acting on the backup, and communicating covers the emotion and the practical problem. Self-blame feels natural but does nothing to save the work."
+  },
+  {
+    "id": "a138",
+    "difficulty": 1,
+    "scenario": "Henry has been told he must give a short speech at his sister's wedding, and he feels dread every time he thinks of it. The wedding is in four weeks.",
+    "question": "What is the most effective thing for Henry to do?",
+    "options": [
+      "Plan to improvise on the day, since scripts make speeches sound stiff and he works well on the spot.",
+      "Try to avoid thinking about the speech until the final week, and then write it all in one evening.",
+      "Accept that he's nervous, write the speech early, and practise it in front of a friend or the mirror a few times.",
+      "Tell his sister that he's not comfortable with speeches and ask whether someone else could be asked instead."
+    ],
+    "answer": 2,
+    "reason": "Accepting the nerves and rehearsing early builds confidence over time. Putting it off keeps the dread alive and leaves little time to prepare."
+  },
+  {
+    "id": "a139",
+    "difficulty": 2,
+    "scenario": "Rania's mentor says that she should be more assertive in meetings, but when she tries she is called 'aggressive' by a peer. Rania feels confused and discouraged.",
+    "question": "What is the most effective thing for Rania to do?",
+    "options": [
+      "Tell her mentor the feedback is confusing, ask for example phrasing that works here, and try it.",
+      "Go back to being quiet in meetings so that no one is upset by how she comes across.",
+      "Continue exactly as before and not worry about what others say about her behaviour in meetings.",
+      "Tell her peer that they are wrong to call her aggressive and that they should watch their own tone."
+    ],
+    "answer": 0,
+    "reason": "She names her confusion, seeks concrete guidance, and experiments. Retreating to silence resolves the discomfort but stops her from growing."
+  },
+  {
+    "id": "a140",
+    "difficulty": 1,
+    "scenario": "Nina has been feeling lonely since moving to a new city for her first job. She hasn't made friends yet and spends most evenings at home.",
+    "question": "What is the most effective thing for Nina to do?",
+    "options": [
+      "Tell herself that she prefers her own company and doesn't really need friends while she gets settled in the new city.",
+      "Wait for coworkers to invite her out, since she doesn't want to seem pushy or like she's trying too hard.",
+      "Call her old friends every night and avoid making an effort to meet anyone in the city where she now lives.",
+      "Admit to herself that she is lonely and sign up for a regular activity like a climbing club or a class."
+    ],
+    "answer": 3,
+    "reason": "Acknowledging the loneliness and creating regular opportunities to meet people addresses both the feeling and its cause. Phoning old friends comforts her, but doesn't build a local network."
+  },
+  {
+    "id": "a141",
+    "difficulty": 3,
+    "scenario": "Delia has been asked to take minutes at a meeting where her manager and a senior colleague are in open disagreement. The tension is high, and she feels uncomfortable and unsure what to write down.",
+    "question": "What is the most effective thing for Delia to do?",
+    "options": [
+      "Stay neutral, record the decisions and open questions, and afterwards ask her manager how to capture the disagreement fairly.",
+      "Write down everything each person says in detail, so that nobody can claim that she left out anything.",
+      "Leave out the disagreement and only record the final decisions, so that the minutes do not cause further trouble.",
+      "Ask both of them in the room to agree on what she should write down before she goes on."
+    ],
+    "answer": 0,
+    "reason": "She manages her discomfort by being neutral and checks with the right person afterwards. Leaving out the disagreement avoids trouble now but may mislead those who read the minutes later."
+  },
+  {
+    "id": "a142",
+    "difficulty": 3,
+    "scenario": "Joshua's team is sharing an office, and one colleague, Marnie, often takes long personal phone calls. Joshua is struggling to concentrate and is irritated but knows she is going through a difficult time.",
+    "question": "What is the most effective thing for Joshua to do?",
+    "options": [
+      "Make a point of sighing loudly during her calls so that she gets the message without him having to say it.",
+      "Put on headphones and try to ignore the calls, since she is dealing with a lot and he doesn't want to add to it.",
+      "Mention to the manager that the calls are disturbing the team's work and ask for something to be done.",
+      "Kindly tell Marnie he's sorry she's struggling, and ask if she could take calls in a meeting room."
+    ],
+    "answer": 3,
+    "reason": "He shows care for her situation and makes a clear, practical request. Headphones are a sensible workaround, but leave the problem in place and his irritation building."
+  },
+  {
+    "id": "a143",
+    "difficulty": 1,
+    "scenario": "Dev is walking to an interview when he realises that he's left his folder of printed documents on the train. He feels a wave of panic.",
+    "question": "What is the most effective thing for Dev to do?",
+    "options": [
+      "Rush back to the station to look for the folder, even if it means arriving late for the interview.",
+      "Cancel the interview and apologise to the employer for not being prepared, to avoid looking unprofessional.",
+      "Say nothing about it and try to answer every question without any documents, hoping that it won't matter.",
+      "Take a breath, remind himself he can still do well, and offer his documents digitally or explain calmly."
+    ],
+    "answer": 3,
+    "reason": "Calming down and being open about the problem protects his chance at the interview. Running back risks missing the interview altogether."
+  },
+  {
+    "id": "a144",
+    "difficulty": 3,
+    "scenario": "Yara's team is arguing in a meeting about which of two designs to adopt, and the discussion keeps looping. Yara feels frustrated and notices others are getting irritated too.",
+    "question": "What is the most effective thing for Yara to do?",
+    "options": [
+      "Argue strongly for the design she prefers and keep pushing the same points until the others finally give in.",
+      "Suggest that the manager makes the final decision to end the discussion, since the team clearly can't agree.",
+      "Say the group seems stuck and frustrated, and suggest agreeing three criteria to score each design.",
+      "Propose a short break and then move on to the next agenda item, leaving the design decision for another day."
+    ],
+    "answer": 2,
+    "reason": "She names the group's frustration and offers a way to break the loop. Passing the decision to the manager is quick but removes the team's say and doesn't resolve the underlying disagreement."
+  },
+  {
+    "id": "a145",
+    "difficulty": 1,
+    "scenario": "Ibrahim's friend Katya doesn't reply to his messages for a week after he posted a joke she found hurtful. He feels anxious about the silence.",
+    "question": "What is the most effective thing for Ibrahim to do?",
+    "options": [
+      "Send her a funny meme as if nothing has happened and hope that it breaks the ice between them.",
+      "Reach out to Katya, say he's noticed the quiet and wonders if the joke upset her, and apologise if it did.",
+      "Post another joke about the situation online to lighten the mood and show he doesn't take things too seriously.",
+      "Wait until Katya contacts him first, so that he doesn't seem desperate or make the situation more awkward."
+    ],
+    "answer": 1,
+    "reason": "Reaching out and owning a possible mistake repairs the relationship. Pretending nothing happened leaves the hurt unaddressed."
+  },
+  {
+    "id": "a146",
+    "difficulty": 3,
+    "scenario": "Rosie has just been named in a group email as having made an error that her team all contributed to. She feels humiliated and wants to respond to everyone.",
+    "question": "What is the most effective thing for Rosie to do?",
+    "options": [
+      "Wait before replying, then tell the sender privately she felt singled out and suggest a correction.",
+      "Reply-all with a defence of her own work and a list of what each of the others on the team contributed.",
+      "Reply to the sender only, to apologise and promise that she will be more careful in future.",
+      "Say nothing and absorb the embarrassment, as it is not worth making a fuss over a single email."
+    ],
+    "answer": 0,
+    "reason": "She calms herself and uses a private route to correct the record. Apologising for a shared error accepts blame that is not hers alone."
+  },
+  {
+    "id": "a147",
+    "difficulty": 1,
+    "scenario": "Hira has just found out that the friend she shares a flat with has been reading her messages while she was out. She feels violated and angry, and her flatmate is due home in an hour.",
+    "question": "What is the most effective thing for Hira to do?",
+    "options": [
+      "Calm down first, then tell her flatmate how violated she felt, ask why, and set clear rules about privacy.",
+      "Confront her flatmate at the door the moment she walks in and demand that she moves out.",
+      "Tell all of their mutual friends what her flatmate did, so that everyone knows who she really is.",
+      "Say nothing and start changing her passwords and locking her things, so that it doesn't happen again."
+    ],
+    "answer": 0,
+    "reason": "She waits until she can speak calmly, then states the impact and sets a boundary. Quietly locking everything down protects her but never tells her flatmate that the line was crossed."
+  },
+  {
+    "id": "a148",
+    "difficulty": 1,
+    "scenario": "Gareth's best friend is moving abroad next month. He feels sad, and notices himself being short with her when she talks about her plans.",
+    "question": "What is the most effective thing for Gareth to do?",
+    "options": [
+      "Tell her that she is making a mistake by leaving and that she should think again about moving abroad.",
+      "Be as cheerful as he can and say that he is happy for her, keeping his sadness out of their conversations.",
+      "Spend less time with her from now on, so that the goodbye will hurt less when the time comes.",
+      "Tell her he'll miss her and finds the move hard, then plan special things to do before she goes."
+    ],
+    "answer": 3,
+    "reason": "He shares the sadness honestly and uses the time left well. Distancing himself early saves him pain today and robs them of the time."
+  },
+  {
+    "id": "a149",
+    "difficulty": 1,
+    "scenario": "Esther is on a video call when a classmate shares her screen and says Esther's section of the group slides looks 'rushed'. Esther feels stung in front of the others.",
+    "question": "What is the most effective thing for Esther to do?",
+    "options": [
+      "Say nothing and mute herself for the rest of the call, so that she doesn't say something that she will regret.",
+      "Say she thinks that it looks fine, and that others have not had any problem with her slides in the past.",
+      "Take a breath, say she'd like to hear what specifically needs improving, and offer to revise it that day.",
+      "Reply that her section was rushed because others gave her the material late, and name who was late."
+    ],
+    "answer": 2,
+    "reason": "She stays composed and turns the comment into a specific request she can act on. Pointing at who was late might be true, but starts a blame exchange in front of everyone."
+  },
+  {
+    "id": "a150",
+    "difficulty": 3,
+    "scenario": "Gideon realises he has been avoiding a difficult conversation with a teammate for weeks, and the situation has begun to affect the project. He feels guilty and anxious about it.",
+    "question": "What is the most effective thing for Gideon to do?",
+    "options": [
+      "Wait for a natural moment to bring it up in passing, perhaps while they are making coffee.",
+      "Ask the manager to raise the issue instead, so that he doesn't have to deal with the awkwardness himself.",
+      "Send a detailed email setting out all the issues, so that there is a written record of what needs to change.",
+      "Admit the avoidance has made it harder, then ask the teammate for a short chat this week about the project."
+    ],
+    "answer": 3,
+    "reason": "He faces his own avoidance and schedules a direct, project-focused conversation. An email gives the issues in writing but misses the chance to talk and hear the other side."
+  }
+]

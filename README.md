@@ -1,0 +1,90 @@
+# Aptitude Gym
+
+A practice trainer for game-based pre-employment assessments: cognitive games, emotional-intelligence
+items and a basic-skills test, with an endless adaptive drill, a full exam-conditions test mode and
+per-game stats. Single-page app, no backend: everything is stored in the browser (IndexedDB).
+
+**Play it: https://shoaib-kk.github.io/aptitude-gym/**
+
+Unofficial practice tool, not affiliated with any test provider. It uses its own game names and
+art, and no real screenshots, logos or assets.
+
+## Run it
+
+```sh
+npm install
+npm run dev        # http://localhost:5173
+npm test           # unit tests for the generators and content banks
+npm run build      # typecheck + production build into dist/
+npm run preview    # serve the built app
+```
+
+Node 20 or later.
+
+## Deploy
+
+Every push to `main` runs the tests, builds the app and publishes it to GitHub Pages
+(`.github/workflows/pages.yml`). The build uses relative paths (`base: './'`) and a hash router, so
+`dist/` works from any sub-path or static host.
+
+Never commit face photos. Imported photos live only in the browser that imported them, and
+`.gitignore` blocks image files.
+
+## Games
+
+| Here | Trains | Section | Real-test format it mirrors |
+|---|---|---|---|
+| Token Tally | numerical comparison | Numerical | 35 rounds × 5 s, pick the bigger set or equal |
+| Bubble Sums | mental arithmetic | Numerical | 10 rounds × 20 s, pop every bubble equal to the target |
+| Turn & Copy | spatial memory + rotation | Problem solving | 9 rounds in about 3 min, copy a pattern turned 0–270° |
+| Pack It | spatial assembly | Problem solving | 3 min open-ended, fill the outline with pieces |
+| Slide Path | planning | Problem solving | 7 puzzles in 7 min, marbles slide until blocked |
+| Red Pen | proofreading | Verbal | 5 passages × 60 s, click each error |
+| Face Match | perceiving emotions | Perceiving | 30 items × 3 s, does the word match the face? |
+| Feeling Forecast | understanding emotions | Understanding | 20 items × 20 s, how will this person feel? |
+| Best Response | managing emotions | Managing | 15 items × 30 s, most effective response |
+| Basics 40 / 8-minute | maths, grammar, spelling, meaning | Basic skills | 40 questions in 20 min / 16 in 8 min |
+
+Every timer, round count and level ramp is a config value in that game's `index.tsx` (`config`,
+`testLevel`). Where the real format is not public, the game says so in its intro (`fidelityNote`).
+
+## Modes
+
+- **Drill**: endless and adaptive. Three right in a row raises the level; two wrong lowers it. Feedback after every item.
+- **Timed run**: one game with its real timers, plus feedback.
+- **Test mode**: pick a battery → landing page with an event ID → device check → for each game a
+  required tutorial, then one timed run. No pause, no score or right/wrong during the cognitive games.
+  Ends in a score report with section bars.
+
+## “vs your history”
+
+Percentiles compare a run with **your own** earlier timed runs and tests of the same game:
+`(runs below + half the ties) / runs`. A game needs 5 earlier runs before it gets one, and is marked
+an early estimate under 20. They are not norm-group percentiles, and the app never claims they are.
+
+## Layout
+
+```
+src/
+  lib/        rng (seeded mulberry32), db (Dexie), history, batteries, hooks, router
+  runner/     GameRunner (timers, adaptivity, logging), RunSummary
+  games/      one folder per game: gen.ts (pure generator), index.tsx (module + view)
+  data/       JSON banks: red-pen, feeling-forecast, best-response, verbal
+  pages/      Home, Drill, Test mode, Score report, Stats, Notes, Face photos
+  tests/      vitest: generators, banks, maths keys
+```
+
+Every item comes from `generate(level, seed)`, so any run can be replayed from its seed (“Replay a seed”
+on a game's page).
+
+## Content
+
+The passages, scenarios and verbal questions in `src/data` were written for this app. The EI items
+have one keyed answer each, with a one-line reason shown after you answer; they reflect common EI
+test logic, not any provider's scoring key.
+
+## Face photos
+
+Face Match draws its faces by default. To practise on real expressions, import labelled photos on the
+**Face photos** page (file names start with the emotion, e.g. `fear_012.jpg`). Most expression datasets
+are licensed for research or personal use only: keep them out of public repos and out of videos.

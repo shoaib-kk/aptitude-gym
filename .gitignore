@@ -1,0 +1,14 @@
+node_modules
+dist
+*.local
+.claude
+
+# Face photos must never be committed: most datasets forbid redistribution.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+
+# Stats backups exported from the app
+aptitude-gym-*.json

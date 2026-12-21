@@ -1,0 +1,2389 @@
+[
+  {
+    "id": "t001",
+    "difficulty": 1,
+    "scenario": "Maria's grandmother, who helped raise her, passed away this morning.",
+    "question": "How is Maria most likely to feel?",
+    "options": [
+      "Proud",
+      "Disgusted",
+      "Jealous",
+      "Amused",
+      "Sad"
+    ],
+    "answer": 4,
+    "reason": "The loss of a deeply valued person produces sadness."
+  },
+  {
+    "id": "t002",
+    "difficulty": 1,
+    "scenario": "Tom has asked his roommate three times not to eat his food, and today his roommate ate his lunch again on purpose.",
+    "question": "How is Tom most likely to feel?",
+    "options": [
+      "Angry",
+      "Sad",
+      "Relieved",
+      "Proud",
+      "Embarrassed",
+      "Curious"
+    ],
+    "answer": 0,
+    "reason": "Another person deliberately and unfairly blocking what he is entitled to produces anger."
+  },
+  {
+    "id": "t003",
+    "difficulty": 1,
+    "scenario": "Aisha hears quick footsteps behind her in an empty parking lot late at night.",
+    "question": "How is Aisha most likely to feel?",
+    "options": [
+      "Proud",
+      "Bored",
+      "Grateful",
+      "Afraid",
+      "Amused"
+    ],
+    "answer": 3,
+    "reason": "A possible threat of harm produces fear."
+  },
+  {
+    "id": "t004",
+    "difficulty": 1,
+    "scenario": "Jin expected a quiet evening at home, but when he opens the door a room full of friends shouts \"Happy birthday!\"",
+    "question": "What is Jin's very first reaction most likely to be?",
+    "options": [
+      "Disgusted",
+      "Surprised",
+      "Angry",
+      "Ashamed",
+      "Sad",
+      "Bored"
+    ],
+    "answer": 1,
+    "reason": "An unexpected event produces surprise before any other feeling."
+  },
+  {
+    "id": "t005",
+    "difficulty": 1,
+    "scenario": "Lena trained for eight months and has just crossed the finish line of her first marathon.",
+    "question": "How is Lena most likely to feel?",
+    "options": [
+      "Afraid",
+      "Contemptuous",
+      "Proud",
+      "Guilty",
+      "Disgusted"
+    ],
+    "answer": 2,
+    "reason": "Achieving a difficult goal through her own effort produces pride."
+  },
+  {
+    "id": "t006",
+    "difficulty": 1,
+    "scenario": "Carlos was sure he had failed his driving test, but the examiner just told him he passed.",
+    "question": "How is Carlos most likely to feel?",
+    "options": [
+      "Ashamed",
+      "Jealous",
+      "Disgusted",
+      "Sad",
+      "Angry",
+      "Relieved"
+    ],
+    "answer": 5,
+    "reason": "A feared outcome that does not happen removes the threat and produces relief."
+  },
+  {
+    "id": "t007",
+    "difficulty": 1,
+    "scenario": "Priya opens a lunch container that was forgotten in her bag for weeks and finds it full of mold with a rotten smell.",
+    "question": "How is Priya most likely to feel?",
+    "options": [
+      "Jealous",
+      "Proud",
+      "Guilty",
+      "Hopeful",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "Something contaminating or rotten produces disgust."
+  },
+  {
+    "id": "t008",
+    "difficulty": 1,
+    "scenario": "Sam snapped at his little sister for no good reason, and she started crying.",
+    "question": "How is Sam most likely to feel afterward?",
+    "options": [
+      "Guilty",
+      "Proud",
+      "Envious",
+      "Relieved",
+      "Surprised",
+      "Disgusted"
+    ],
+    "answer": 0,
+    "reason": "Having harmed someone through his own wrong action produces guilt."
+  },
+  {
+    "id": "t009",
+    "difficulty": 1,
+    "scenario": "Nina trips and spills her coffee across the table in the middle of a meeting with twenty colleagues.",
+    "question": "How is Nina most likely to feel?",
+    "options": [
+      "Proud",
+      "Jealous",
+      "Grateful",
+      "Embarrassed",
+      "Afraid"
+    ],
+    "answer": 3,
+    "reason": "A clumsy mistake seen by others produces embarrassment."
+  },
+  {
+    "id": "t010",
+    "difficulty": 1,
+    "scenario": "Omar's car broke down, and his friend lent him her own car for the whole weekend, even though it meant she had to take the bus.",
+    "question": "How is Omar most likely to feel toward his friend?",
+    "options": [
+      "Envious",
+      "Grateful",
+      "Contemptuous",
+      "Angry",
+      "Bored",
+      "Disgusted"
+    ],
+    "answer": 1,
+    "reason": "Help that costs the helper something produces gratitude."
+  },
+  {
+    "id": "t011",
+    "difficulty": 1,
+    "scenario": "Hannah has wanted a particular bike for years and cannot afford it. Today her friend turns up on exactly that bike.",
+    "question": "How is Hannah most likely to feel toward her friend's situation?",
+    "options": [
+      "Guilty",
+      "Disgusted",
+      "Relieved",
+      "Embarrassed",
+      "Frightened",
+      "Envious"
+    ],
+    "answer": 5,
+    "reason": "Another person having something she wants produces envy."
+  },
+  {
+    "id": "t012",
+    "difficulty": 1,
+    "scenario": "Elena's dog slipped out of the yard two weeks ago and has still not been found.",
+    "question": "How is Elena most likely to feel?",
+    "options": [
+      "Disgusted",
+      "Proud",
+      "Sad",
+      "Jealous",
+      "Amused"
+    ],
+    "answer": 2,
+    "reason": "The loss of something loved produces sadness."
+  },
+  {
+    "id": "t013",
+    "difficulty": 1,
+    "scenario": "Ben's team has just won the tournament he trained for all season, and everyone is cheering.",
+    "question": "How is Ben most likely to feel?",
+    "options": [
+      "Sad",
+      "Afraid",
+      "Disgusted",
+      "Angry",
+      "Ashamed",
+      "Happy"
+    ],
+    "answer": 5,
+    "reason": "Achieving a desired goal produces happiness."
+  },
+  {
+    "id": "t014",
+    "difficulty": 1,
+    "scenario": "Fatima had a medical test today, and the doctor said the results will arrive tomorrow. She does not know what they will show.",
+    "question": "How is Fatima most likely to feel tonight?",
+    "options": [
+      "Anxious",
+      "Proud",
+      "Amused",
+      "Disgusted",
+      "Content",
+      "Envious"
+    ],
+    "answer": 0,
+    "reason": "Uncertainty about possible harm produces anxiety."
+  },
+  {
+    "id": "t015",
+    "difficulty": 1,
+    "scenario": "A coworker keeps presenting Ravi's analysis to the boss as his own work.",
+    "question": "How is Ravi most likely to feel?",
+    "options": [
+      "Grateful",
+      "Surprised",
+      "Relieved",
+      "Proud",
+      "Angry",
+      "Amused"
+    ],
+    "answer": 4,
+    "reason": "Someone unfairly taking credit that belongs to him produces anger."
+  },
+  {
+    "id": "t016",
+    "difficulty": 1,
+    "scenario": "You are lost in an unfamiliar city, your phone battery is dead, and it is getting dark.",
+    "question": "How are you most likely to feel?",
+    "options": [
+      "Proud",
+      "Afraid",
+      "Amused",
+      "Envious",
+      "Disgusted",
+      "Content"
+    ],
+    "answer": 1,
+    "reason": "Being unable to find safety in an uncertain situation produces fear."
+  },
+  {
+    "id": "t017",
+    "difficulty": 1,
+    "scenario": "Yuki's usually quiet brother suddenly stands up at dinner and announces that he is moving abroad next month.",
+    "question": "How is Yuki most likely to feel at that moment?",
+    "options": [
+      "Bored",
+      "Guilty",
+      "Jealous",
+      "Surprised",
+      "Disgusted"
+    ],
+    "answer": 3,
+    "reason": "A sudden, unexpected announcement produces surprise."
+  },
+  {
+    "id": "t018",
+    "difficulty": 1,
+    "scenario": "Leah's flight was cancelled after a five-hour wait, and the airline staff refuse to follow their own written policy about rebooking.",
+    "question": "How is Leah most likely to feel toward the airline staff?",
+    "options": [
+      "Proud",
+      "Relieved",
+      "Angry",
+      "Ashamed",
+      "Amused",
+      "Hopeful"
+    ],
+    "answer": 2,
+    "reason": "Unfair treatment that blocks her goal produces anger."
+  },
+  {
+    "id": "t019",
+    "difficulty": 1,
+    "scenario": "Sofia's best friend is moving to another country tomorrow, and they will not see each other for a long time.",
+    "question": "How is Sofia most likely to feel?",
+    "options": [
+      "Angry",
+      "Proud",
+      "Disgusted",
+      "Surprised",
+      "Envious",
+      "Sad"
+    ],
+    "answer": 5,
+    "reason": "The loss of daily closeness with a valued person produces sadness."
+  },
+  {
+    "id": "t020",
+    "difficulty": 1,
+    "scenario": "Andre has never spoken in public before, and tomorrow he must give a talk to five hundred people.",
+    "question": "How is Andre most likely to feel tonight?",
+    "options": [
+      "Nervous",
+      "Bored",
+      "Guilty",
+      "Disgusted",
+      "Proud",
+      "Sad"
+    ],
+    "answer": 0,
+    "reason": "A coming event with uncertain outcome and possible failure produces nervousness."
+  },
+  {
+    "id": "t021",
+    "difficulty": 1,
+    "scenario": "Zoe waves cheerfully at someone across the street, then realizes the person is a stranger who was not waving at her.",
+    "question": "How is Zoe most likely to feel?",
+    "options": [
+      "Angry",
+      "Proud",
+      "Grateful",
+      "Disgusted",
+      "Embarrassed",
+      "Sad"
+    ],
+    "answer": 4,
+    "reason": "A small social slip noticed by others produces embarrassment."
+  },
+  {
+    "id": "t022",
+    "difficulty": 1,
+    "scenario": "Hugo's little brother gives him a card he made himself, with a drawing of the two of them together.",
+    "question": "How is Hugo most likely to feel?",
+    "options": [
+      "Disgusted",
+      "Happy",
+      "Afraid",
+      "Angry",
+      "Ashamed",
+      "Bored"
+    ],
+    "answer": 1,
+    "reason": "A warm gesture that confirms a valued bond produces happiness."
+  },
+  {
+    "id": "t023",
+    "difficulty": 1,
+    "scenario": "You finally paid off your student loan, using only money you earned and saved over the last six years.",
+    "question": "How are you most likely to feel?",
+    "options": [
+      "Guilty",
+      "Disgusted",
+      "Envious",
+      "Proud",
+      "Afraid",
+      "Embarrassed"
+    ],
+    "answer": 3,
+    "reason": "A long-term goal reached through your own effort produces pride."
+  },
+  {
+    "id": "t024",
+    "difficulty": 1,
+    "scenario": "Camila signed up for a school contest, and then the organizers made up a new rule that disqualified only her.",
+    "question": "How is Camila most likely to feel?",
+    "options": [
+      "Proud",
+      "Relieved",
+      "Angry",
+      "Amused",
+      "Grateful"
+    ],
+    "answer": 2,
+    "reason": "A goal being blocked by an unfair rule produces anger."
+  },
+  {
+    "id": "t025",
+    "difficulty": 1,
+    "scenario": "Kwame is about to eat his salad when a cockroach crawls out from under a lettuce leaf.",
+    "question": "How is Kwame most likely to feel?",
+    "options": [
+      "Proud",
+      "Guilty",
+      "Sad",
+      "Envious",
+      "Hopeful",
+      "Disgusted"
+    ],
+    "answer": 5,
+    "reason": "Contact with something contaminating produces disgust."
+  },
+  {
+    "id": "t026",
+    "difficulty": 1,
+    "scenario": "Hana's friend was on a flight with severe turbulence. A text has just arrived saying she landed safely.",
+    "question": "How is Hana most likely to feel?",
+    "options": [
+      "Relieved",
+      "Disgusted",
+      "Jealous",
+      "Guilty",
+      "Ashamed",
+      "Bored"
+    ],
+    "answer": 0,
+    "reason": "The threat to her friend's safety being removed produces relief."
+  },
+  {
+    "id": "t027",
+    "difficulty": 1,
+    "scenario": "Pavel's car begins to slide on ice toward a deep ditch.",
+    "question": "How is Pavel most likely to feel in that moment?",
+    "options": [
+      "Bored",
+      "Amused",
+      "Proud",
+      "Envious",
+      "Afraid"
+    ],
+    "answer": 4,
+    "reason": "Immediate danger produces fear."
+  },
+  {
+    "id": "t028",
+    "difficulty": 1,
+    "scenario": "Dmitri's local club has been dropped from the league after more than thirty years, and he has been a member since childhood.",
+    "question": "How is Dmitri most likely to feel?",
+    "options": [
+      "Proud",
+      "Sad",
+      "Disgusted",
+      "Surprised",
+      "Guilty",
+      "Envious"
+    ],
+    "answer": 1,
+    "reason": "Losing something long valued produces sadness."
+  },
+  {
+    "id": "t029",
+    "difficulty": 1,
+    "scenario": "Aaliyah borrowed her sister's favorite necklace without asking and lost it.",
+    "question": "How is Aaliyah most likely to feel?",
+    "options": [
+      "Proud",
+      "Envious",
+      "Amused",
+      "Guilty",
+      "Surprised",
+      "Relieved"
+    ],
+    "answer": 3,
+    "reason": "Her own action harmed her sister, which produces guilt."
+  },
+  {
+    "id": "t030",
+    "difficulty": 1,
+    "scenario": "Mateo's phone suddenly plays a loud, silly ringtone in the middle of a quiet moment at a library event.",
+    "question": "How is Mateo most likely to feel?",
+    "options": [
+      "Proud",
+      "Jealous",
+      "Embarrassed",
+      "Disgusted",
+      "Sad"
+    ],
+    "answer": 2,
+    "reason": "A minor mishap drawing everyone's attention produces embarrassment."
+  },
+  {
+    "id": "t031",
+    "difficulty": 1,
+    "scenario": "Tariq has always known his uncle as stern and serious. At a wedding, he sees his uncle dancing wildly and laughing.",
+    "question": "How is Tariq most likely to feel?",
+    "options": [
+      "Disgusted",
+      "Guilty",
+      "Envious",
+      "Afraid",
+      "Sad",
+      "Surprised"
+    ],
+    "answer": 5,
+    "reason": "Behavior that contradicts expectations produces surprise."
+  },
+  {
+    "id": "t032",
+    "difficulty": 1,
+    "scenario": "A neighbor gave up an entire Sunday to help Mei carry boxes into her new apartment, even though she was tired.",
+    "question": "How is Mei most likely to feel toward the neighbor?",
+    "options": [
+      "Grateful",
+      "Jealous",
+      "Angry",
+      "Disgusted",
+      "Contemptuous",
+      "Bored"
+    ],
+    "answer": 0,
+    "reason": "Help that costs the helper time and effort produces gratitude."
+  },
+  {
+    "id": "t033",
+    "difficulty": 1,
+    "scenario": "Oliver's colleague just got the promotion Oliver wanted, and now talks about her new office.",
+    "question": "How is Oliver most likely to feel toward his colleague?",
+    "options": [
+      "Grateful",
+      "Guilty",
+      "Relieved",
+      "Disgusted",
+      "Envious",
+      "Amused"
+    ],
+    "answer": 4,
+    "reason": "Another person having what you want produces envy."
+  },
+  {
+    "id": "t034",
+    "difficulty": 1,
+    "scenario": "Zara spent weeks teaching her little brother to read. Tonight he reads a whole page aloud to the family.",
+    "question": "How is Zara most likely to feel?",
+    "options": [
+      "Disgusted",
+      "Proud",
+      "Envious",
+      "Afraid",
+      "Ashamed",
+      "Angry"
+    ],
+    "answer": 1,
+    "reason": "A result she worked toward and helped create produces pride."
+  },
+  {
+    "id": "t035",
+    "difficulty": 1,
+    "scenario": "Lucia's ten-year-old is two hours late coming home from school and has not called.",
+    "question": "How is Lucia most likely to feel?",
+    "options": [
+      "Proud",
+      "Amused",
+      "Envious",
+      "Worried",
+      "Bored",
+      "Disgusted"
+    ],
+    "answer": 3,
+    "reason": "Uncertainty about possible harm to a loved one produces worry."
+  },
+  {
+    "id": "t036",
+    "difficulty": 1,
+    "scenario": "Noah has the right of way on his bike when a driver shouts insults and deliberately cuts him off.",
+    "question": "How is Noah most likely to feel toward the driver?",
+    "options": [
+      "Proud",
+      "Guilty",
+      "Angry",
+      "Relieved",
+      "Grateful",
+      "Bored"
+    ],
+    "answer": 2,
+    "reason": "A deliberate, unfair act against him produces anger."
+  },
+  {
+    "id": "t037",
+    "difficulty": 1,
+    "scenario": "Mohammed's family has sold the house he grew up in, and he walks through the empty rooms one last time.",
+    "question": "How is Mohammed most likely to feel?",
+    "options": [
+      "Disgusted",
+      "Proud",
+      "Envious",
+      "Amused",
+      "Angry",
+      "Sad"
+    ],
+    "answer": 5,
+    "reason": "Losing a place full of valued memories produces sadness."
+  },
+  {
+    "id": "t038",
+    "difficulty": 1,
+    "scenario": "Chen spends a sunny afternoon at the beach with close friends, laughing and eating together.",
+    "question": "How is Chen most likely to feel?",
+    "options": [
+      "Happy",
+      "Afraid",
+      "Ashamed",
+      "Disgusted",
+      "Angry",
+      "Guilty"
+    ],
+    "answer": 0,
+    "reason": "Pleasant time with valued people produces happiness."
+  },
+  {
+    "id": "t039",
+    "difficulty": 1,
+    "scenario": "Alma pours milk onto her cereal and smells that it has gone badly sour.",
+    "question": "How is Alma most likely to feel?",
+    "options": [
+      "Proud",
+      "Jealous",
+      "Sad",
+      "Guilty",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "A spoiled, contaminating substance produces disgust."
+  },
+  {
+    "id": "t040",
+    "difficulty": 1,
+    "scenario": "Petra's plane begins shaking violently and the cabin lights flicker.",
+    "question": "How is Petra most likely to feel?",
+    "options": [
+      "Bored",
+      "Afraid",
+      "Proud",
+      "Guilty",
+      "Envious",
+      "Amused"
+    ],
+    "answer": 1,
+    "reason": "Perceived danger to her safety produces fear."
+  },
+  {
+    "id": "t041",
+    "difficulty": 1,
+    "scenario": "Wendy sees a large dog growling and baring its teeth as it runs straight toward her.",
+    "question": "How is Wendy most likely to feel?",
+    "options": [
+      "Proud",
+      "Amused",
+      "Envious",
+      "Afraid",
+      "Guilty",
+      "Bored"
+    ],
+    "answer": 3,
+    "reason": "An immediate physical threat produces fear."
+  },
+  {
+    "id": "t042",
+    "difficulty": 1,
+    "scenario": "Tomas's grandfather, who taught him to fish, no longer recognizes him because of his illness.",
+    "question": "How is Tomas most likely to feel?",
+    "options": [
+      "Proud",
+      "Disgusted",
+      "Sad",
+      "Envious",
+      "Amused",
+      "Relieved"
+    ],
+    "answer": 2,
+    "reason": "The loss of a valued relationship as it used to be produces sadness."
+  },
+  {
+    "id": "t043",
+    "difficulty": 1,
+    "scenario": "Dana's bus is two minutes late and she shrugs it off. After twenty minutes, with no announcement and a job interview waiting, her feeling changes.",
+    "question": "After twenty minutes, what is Dana most likely to feel?",
+    "options": [
+      "Calm",
+      "Amused",
+      "Proud",
+      "Content",
+      "Sleepy",
+      "Worried"
+    ],
+    "answer": 5,
+    "reason": "As delay threatens an important goal, mild patience grows into worry."
+  },
+  {
+    "id": "t044",
+    "difficulty": 1,
+    "scenario": "Kenji's neighbor plays music a little too loudly at eight in the evening for about an hour.",
+    "question": "Which reaction best matches the size of the problem?",
+    "options": [
+      "Annoyed",
+      "Furious",
+      "Enraged",
+      "Devastated",
+      "Terrified",
+      "Delighted"
+    ],
+    "answer": 0,
+    "reason": "A small, brief intrusion calls for a low-intensity feeling such as annoyance."
+  },
+  {
+    "id": "t045",
+    "difficulty": 1,
+    "scenario": "Ola is waiting in a shop line when someone steps in front of her, costing her about thirty seconds.",
+    "question": "Which reaction best matches the size of the offense?",
+    "options": [
+      "Enraged",
+      "Heartbroken",
+      "Panicked",
+      "Overjoyed",
+      "Irritated",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "A tiny cost to her goals warrants mild irritation, not intense anger."
+  },
+  {
+    "id": "t046",
+    "difficulty": 1,
+    "scenario": "Rosa hears a faint creak in her house at night and thinks it is probably the wind.",
+    "question": "Which feeling best matches this small uncertain threat?",
+    "options": [
+      "Panicked",
+      "Uneasy",
+      "Terrified",
+      "Joyful",
+      "Ashamed",
+      "Furious"
+    ],
+    "answer": 1,
+    "reason": "A faint, low-probability threat produces mild unease, not terror."
+  },
+  {
+    "id": "t047",
+    "difficulty": 1,
+    "scenario": "Weeks after her cat died, Mei still thinks about him often, but she can now talk about him without crying.",
+    "question": "Which feeling is she most likely to have now?",
+    "options": [
+      "Devastated",
+      "Delighted",
+      "Furious",
+      "Wistful",
+      "Disgusted",
+      "Panicked"
+    ],
+    "answer": 3,
+    "reason": "Over time, acute loss softens from raw sadness into a gentler wistfulness."
+  },
+  {
+    "id": "t048",
+    "difficulty": 1,
+    "scenario": "Leila's team is one point behind with a minute to play. Then her team scores the winning goal at the buzzer.",
+    "question": "How do Leila's feelings most likely shift from tension to the moment after the goal?",
+    "options": [
+      "Tension turning to boredom",
+      "Tension turning to disgust",
+      "Tension turning to elation",
+      "Tension turning to shame",
+      "Tension turning to guilt"
+    ],
+    "answer": 2,
+    "reason": "A goal that was in doubt but then achieved shifts tension into elation."
+  },
+  {
+    "id": "t049",
+    "difficulty": 1,
+    "scenario": "Raj is startled when his manager suddenly offers him a raise. After a few minutes it sinks in.",
+    "question": "Which feeling is Raj most likely to have once the surprise fades?",
+    "options": [
+      "Disgusted",
+      "Ashamed",
+      "Afraid",
+      "Bored",
+      "Sad",
+      "Pleased"
+    ],
+    "answer": 5,
+    "reason": "A raise is a gain he values, so the initial surprise gives way to pleasure."
+  },
+  {
+    "id": "t050",
+    "difficulty": 1,
+    "scenario": "Kai is camping when he is told a storm may hit tonight. As the clouds darken, the wind picks up, and the trees begin thrashing.",
+    "question": "As the storm closes in, what is Kai's concern most likely to turn into?",
+    "options": [
+      "Fear",
+      "Boredom",
+      "Contentment",
+      "Pride",
+      "Disgust",
+      "Amusement"
+    ],
+    "answer": 0,
+    "reason": "As the likelihood and size of danger rise, concern grows into fear."
+  },
+  {
+    "id": "t051",
+    "difficulty": 2,
+    "scenario": "Wei has followed the same recipe exactly three times, and the cake sinks in the middle every time. No one else is involved.",
+    "question": "How is Wei most likely to feel?",
+    "options": [
+      "Angry at someone",
+      "Guilty",
+      "Sad",
+      "Proud",
+      "Frustrated",
+      "Embarrassed"
+    ],
+    "answer": 4,
+    "reason": "Repeated failure at a goal with no one to blame produces frustration rather than anger."
+  },
+  {
+    "id": "t052",
+    "difficulty": 2,
+    "scenario": "Alicia watches a classmate copy other students' answers, brag about it, and mock people who study. She thinks less of him as a person.",
+    "question": "Which feeling toward him is most likely?",
+    "options": [
+      "Fear",
+      "Contempt",
+      "Envy",
+      "Sadness",
+      "Gratitude",
+      "Embarrassment"
+    ],
+    "answer": 1,
+    "reason": "Seeing another person as beneath you morally produces contempt."
+  },
+  {
+    "id": "t053",
+    "difficulty": 2,
+    "scenario": "Noor's performance review is next week, and she has no idea how her manager thinks she is doing.",
+    "question": "How is Noor most likely to feel this week?",
+    "options": [
+      "Terrified",
+      "Sad",
+      "Ashamed",
+      "Anxious",
+      "Angry",
+      "Proud"
+    ],
+    "answer": 3,
+    "reason": "A future event with an uncertain, possibly negative outcome produces anxiety."
+  },
+  {
+    "id": "t054",
+    "difficulty": 2,
+    "scenario": "Fiona has a flat tire on a rainy road. A stranger stops, changes the tire in the rain for forty minutes, and refuses any payment.",
+    "question": "Which feeling toward the stranger is most likely?",
+    "options": [
+      "Envious",
+      "Embarrassed",
+      "Grateful",
+      "Proud",
+      "Guilty",
+      "Contemptuous"
+    ],
+    "answer": 2,
+    "reason": "Kindness at real cost to the helper produces gratitude."
+  },
+  {
+    "id": "t055",
+    "difficulty": 2,
+    "scenario": "Arjun has moved to a new city, knows nobody there, and eats dinner alone every night.",
+    "question": "Which feeling best fits his situation?",
+    "options": [
+      "Bored",
+      "Angry",
+      "Proud",
+      "Disgusted",
+      "Envious",
+      "Lonely"
+    ],
+    "answer": 5,
+    "reason": "A lack of social connection he wants produces loneliness."
+  },
+  {
+    "id": "t056",
+    "difficulty": 2,
+    "scenario": "Chloe has been doing the same data-entry task for six hours, and nothing about it is new or interesting.",
+    "question": "Which feeling is she most likely to have?",
+    "options": [
+      "Bored",
+      "Anxious",
+      "Guilty",
+      "Envious",
+      "Angry",
+      "Proud"
+    ],
+    "answer": 0,
+    "reason": "A low-stimulation, repetitive situation produces boredom."
+  },
+  {
+    "id": "t057",
+    "difficulty": 2,
+    "scenario": "Mateo's job interview went well, and the company said they will call within a week.",
+    "question": "While he waits, which feeling is most likely?",
+    "options": [
+      "Disgusted",
+      "Relieved",
+      "Guilty",
+      "Contemptuous",
+      "Hopeful",
+      "Ashamed"
+    ],
+    "answer": 4,
+    "reason": "A good chance of getting something wanted, with the outcome still open, produces hope."
+  },
+  {
+    "id": "t058",
+    "difficulty": 2,
+    "scenario": "Lucas lied to his teammate about the match time, so his teammate arrived too late to play.",
+    "question": "Which feeling is Lucas most likely to have afterward?",
+    "options": [
+      "Angry",
+      "Guilty",
+      "Proud",
+      "Surprised",
+      "Jealous",
+      "Disgusted"
+    ],
+    "answer": 1,
+    "reason": "His own deceit harmed another person, which produces guilt."
+  },
+  {
+    "id": "t059",
+    "difficulty": 2,
+    "scenario": "You see a coworker sitting quietly at her desk with tears in her eyes after receiving bad news from home.",
+    "question": "Which feeling toward her are you most likely to have?",
+    "options": [
+      "Amused",
+      "Envious",
+      "Contemptuous",
+      "Sympathetic",
+      "Disgusted",
+      "Proud"
+    ],
+    "answer": 3,
+    "reason": "Seeing another person suffer a loss prompts sympathy."
+  },
+  {
+    "id": "t060",
+    "difficulty": 2,
+    "scenario": "Ngozi regularly covers extra shifts so her coworkers can leave early. Nobody thanks her, and nobody ever offers to cover hers.",
+    "question": "Which feeling is most likely to build up in Ngozi?",
+    "options": [
+      "Grateful",
+      "Guilty",
+      "Resentful",
+      "Proud",
+      "Amused",
+      "Surprised"
+    ],
+    "answer": 2,
+    "reason": "Repeatedly giving more than she receives without recognition produces resentment."
+  },
+  {
+    "id": "t061",
+    "difficulty": 2,
+    "scenario": "Beatriz redid her painting eleven times, and it has just been selected for the school exhibition.",
+    "question": "Which feeling best fits her?",
+    "options": [
+      "Surprised",
+      "Relieved",
+      "Envious",
+      "Amused",
+      "Guilty",
+      "Proud"
+    ],
+    "answer": 5,
+    "reason": "A success earned through her own persistence produces pride."
+  },
+  {
+    "id": "t062",
+    "difficulty": 2,
+    "scenario": "Sven's landlord keeps his entire deposit even though the move-out inspection found the apartment spotless.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Angry",
+      "Sad",
+      "Ashamed",
+      "Afraid",
+      "Bored",
+      "Proud"
+    ],
+    "answer": 0,
+    "reason": "Being unfairly denied something he is owed produces anger."
+  },
+  {
+    "id": "t063",
+    "difficulty": 2,
+    "scenario": "A man shouts at Deepa at a bus stop and lunges toward her.",
+    "question": "What is Deepa most likely to feel in that moment?",
+    "options": [
+      "Anxious about the future",
+      "Embarrassed",
+      "Disgusted",
+      "Proud",
+      "Afraid",
+      "Amused"
+    ],
+    "answer": 4,
+    "reason": "An immediate physical threat produces fear."
+  },
+  {
+    "id": "t064",
+    "difficulty": 2,
+    "scenario": "Ewa notices that a restaurant cook licks his fingers and then handles her food bare-handed.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Contemptuous",
+      "Disgusted",
+      "Guilty",
+      "Envious",
+      "Sad",
+      "Proud"
+    ],
+    "answer": 1,
+    "reason": "Contamination of food produces disgust."
+  },
+  {
+    "id": "t065",
+    "difficulty": 2,
+    "scenario": "Takumi's toddler puts a cooking pot on his head, marches around the kitchen, and announces that he is a knight.",
+    "question": "How is Takumi most likely to feel?",
+    "options": [
+      "Embarrassed",
+      "Disgusted",
+      "Guilty",
+      "Amused",
+      "Afraid",
+      "Resentful"
+    ],
+    "answer": 3,
+    "reason": "A harmless, playful incongruity produces amusement."
+  },
+  {
+    "id": "t066",
+    "difficulty": 2,
+    "scenario": "Carla greets her new coworker by the wrong name, and the coworker gently corrects her.",
+    "question": "How is Carla most likely to feel?",
+    "options": [
+      "Afraid",
+      "Jealous",
+      "Embarrassed",
+      "Furious",
+      "Proud",
+      "Disgusted"
+    ],
+    "answer": 2,
+    "reason": "A small social slip noticed by someone else produces embarrassment."
+  },
+  {
+    "id": "t067",
+    "difficulty": 2,
+    "scenario": "Tobias has three deadlines tomorrow, a sick child at home, and a laptop that just stopped working.",
+    "question": "Which feeling best fits his situation?",
+    "options": [
+      "Bored",
+      "Proud",
+      "Amused",
+      "Envious",
+      "Disgusted",
+      "Overwhelmed"
+    ],
+    "answer": 5,
+    "reason": "Demands that exceed his capacity to cope produce a feeling of being overwhelmed."
+  },
+  {
+    "id": "t068",
+    "difficulty": 2,
+    "scenario": "Lina has finished her work for the day and sits in her garden with a cup of tea. Nothing is pressing.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Content",
+      "Anxious",
+      "Jealous",
+      "Disgusted",
+      "Guilty",
+      "Furious"
+    ],
+    "answer": 0,
+    "reason": "A situation with no unmet needs and no threats produces calm contentment."
+  },
+  {
+    "id": "t069",
+    "difficulty": 2,
+    "scenario": "Jamal overhears his friends planning a party and saying that he would \"ruin the mood,\" so they will not invite him.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Amused",
+      "Proud",
+      "Relieved",
+      "Disgusted",
+      "Hurt",
+      "Guilty"
+    ],
+    "answer": 4,
+    "reason": "Being rejected by people he values produces hurt."
+  },
+  {
+    "id": "t070",
+    "difficulty": 2,
+    "scenario": "Ines finds her old school yearbook and flips through photos of friends from years ago, smiling at the memories.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Disgusted",
+      "Nostalgic",
+      "Afraid",
+      "Angry",
+      "Guilty",
+      "Envious"
+    ],
+    "answer": 1,
+    "reason": "Fondly recalling a valued past produces nostalgia."
+  },
+  {
+    "id": "t071",
+    "difficulty": 2,
+    "scenario": "On deadline day, Hyun keeps getting an error message when he submits an online form, and he has tried everything.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Guilty",
+      "Sad",
+      "Proud",
+      "Frustrated",
+      "Envious",
+      "Disgusted"
+    ],
+    "answer": 3,
+    "reason": "A goal blocked by an obstacle rather than a person produces frustration."
+  },
+  {
+    "id": "t072",
+    "difficulty": 2,
+    "scenario": "A balloon pops loudly right behind Rhea at a party.",
+    "question": "What is Rhea most likely to feel in the first second?",
+    "options": [
+      "Proud",
+      "Envious",
+      "Startled",
+      "Disgusted",
+      "Sad",
+      "Guilty"
+    ],
+    "answer": 2,
+    "reason": "A sudden, unexpected noise produces a startle or surprise."
+  },
+  {
+    "id": "t073",
+    "difficulty": 2,
+    "scenario": "Zainab's brother borrowed her laptop without asking, dropped it, and shrugged when she saw the broken screen.",
+    "question": "How is Zainab most likely to feel toward him?",
+    "options": [
+      "Sad",
+      "Guilty",
+      "Afraid",
+      "Surprised",
+      "Proud",
+      "Angry"
+    ],
+    "answer": 5,
+    "reason": "A careless harm to her property, treated as unimportant, produces anger."
+  },
+  {
+    "id": "t074",
+    "difficulty": 2,
+    "scenario": "Luka is about to ask a person he likes to dance. He does not know what the answer will be.",
+    "question": "How is Luka most likely to feel?",
+    "options": [
+      "Nervous",
+      "Bored",
+      "Disgusted",
+      "Proud",
+      "Contemptuous",
+      "Guilty"
+    ],
+    "answer": 0,
+    "reason": "An uncertain social outcome with possible rejection produces nervousness."
+  },
+  {
+    "id": "t075",
+    "difficulty": 2,
+    "scenario": "Esther has studied all term, practiced past papers, and walks into the exam knowing the material well.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Terrified",
+      "Guilty",
+      "Bored",
+      "Envious",
+      "Confident",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "A realistic expectation of success produces confidence."
+  },
+  {
+    "id": "t076",
+    "difficulty": 2,
+    "scenario": "In his first week in another country, Pedro misses his family, his food, and the sounds of his home town.",
+    "question": "Which feeling best fits?",
+    "options": [
+      "Bored",
+      "Homesick",
+      "Disgusted",
+      "Proud",
+      "Guilty",
+      "Contemptuous"
+    ],
+    "answer": 1,
+    "reason": "Missing a valued, familiar place and people produces homesickness."
+  },
+  {
+    "id": "t077",
+    "difficulty": 2,
+    "scenario": "Anika is not applying to any university this year. Her best friend just got into her dream school.",
+    "question": "How is Anika most likely to feel about her friend's news?",
+    "options": [
+      "Envious",
+      "Contemptuous",
+      "Guilty",
+      "Happy for her",
+      "Disgusted",
+      "Afraid"
+    ],
+    "answer": 3,
+    "reason": "A valued friend's success, with no competing wish, produces shared joy."
+  },
+  {
+    "id": "t078",
+    "difficulty": 2,
+    "scenario": "At a family dinner, a guest tells Pablo that his cooking is \"not bad, for an amateur.\"",
+    "question": "How is Pablo most likely to feel?",
+    "options": [
+      "Grateful",
+      "Afraid",
+      "Insulted",
+      "Proud",
+      "Relieved",
+      "Guilty"
+    ],
+    "answer": 2,
+    "reason": "A backhanded remark about his skill signals disrespect and produces offense."
+  },
+  {
+    "id": "t079",
+    "difficulty": 2,
+    "scenario": "Sana sees the Milky Way clearly for the first time, in a very dark sky far from the city.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Fear",
+      "Disgust",
+      "Envy",
+      "Guilt",
+      "Boredom",
+      "Awe"
+    ],
+    "answer": 5,
+    "reason": "Encountering something vast that exceeds ordinary experience produces awe."
+  },
+  {
+    "id": "t080",
+    "difficulty": 2,
+    "scenario": "Walt never saved money. Now his friends are going on a trip that he cannot afford.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Regretful",
+      "Proud",
+      "Disgusted",
+      "Amused",
+      "Afraid",
+      "Grateful"
+    ],
+    "answer": 0,
+    "reason": "Seeing that his own earlier choices led to a worse outcome produces regret."
+  },
+  {
+    "id": "t081",
+    "difficulty": 2,
+    "scenario": "Meera learns that colleagues doing the same job as hers are paid more.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Guilty",
+      "Proud",
+      "Amused",
+      "Relieved",
+      "Angry",
+      "Bored"
+    ],
+    "answer": 4,
+    "reason": "A perceived unfair treatment produces anger."
+  },
+  {
+    "id": "t082",
+    "difficulty": 2,
+    "scenario": "Kofi's holiday begins tomorrow, after a full year of planning.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Guilty",
+      "Excited",
+      "Disgusted",
+      "Resentful",
+      "Ashamed",
+      "Bored"
+    ],
+    "answer": 1,
+    "reason": "Anticipating a desired event soon to come produces excitement."
+  },
+  {
+    "id": "t083",
+    "difficulty": 2,
+    "scenario": "Gabe shares a house with someone who has left dishes in the sink for a week. Gabe thinks it is just thoughtlessness.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Furious",
+      "Devastated",
+      "Terrified",
+      "Irritated",
+      "Proud",
+      "Grateful"
+    ],
+    "answer": 3,
+    "reason": "A small, ongoing nuisance calls for mild irritation."
+  },
+  {
+    "id": "t084",
+    "difficulty": 2,
+    "scenario": "Gemma loses her phone on a trip. A kind passerby finds it and brings it to the hotel, and Gemma now has it back.",
+    "question": "Which feeling is most likely right now?",
+    "options": [
+      "Envious",
+      "Contemptuous",
+      "Relieved",
+      "Ashamed",
+      "Disgusted",
+      "Bored"
+    ],
+    "answer": 2,
+    "reason": "The loss she feared being reversed produces relief."
+  },
+  {
+    "id": "t085",
+    "difficulty": 2,
+    "scenario": "Claire learns that a shop owner has been overcharging elderly customers who do not check their receipts.",
+    "question": "How is Claire most likely to feel toward the shop owner?",
+    "options": [
+      "Guilty",
+      "Envious",
+      "Embarrassed",
+      "Proud",
+      "Sad",
+      "Indignant"
+    ],
+    "answer": 5,
+    "reason": "Seeing others treated unfairly by someone's deliberate wrongdoing produces indignation."
+  },
+  {
+    "id": "t086",
+    "difficulty": 2,
+    "scenario": "Sunil coached his students for months, and all of them have just received top marks.",
+    "question": "How is Sunil most likely to feel?",
+    "options": [
+      "Proud",
+      "Envious",
+      "Guilty",
+      "Disgusted",
+      "Afraid",
+      "Bored"
+    ],
+    "answer": 0,
+    "reason": "A good result that his own effort helped produce brings pride."
+  },
+  {
+    "id": "t087",
+    "difficulty": 2,
+    "scenario": "Nia has a dentist appointment this afternoon, and she dislikes needles. She keeps thinking about what could go wrong.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Proud",
+      "Amused",
+      "Guilty",
+      "Envious",
+      "Anxious",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "Anticipating something unpleasant that has not yet happened produces anxiety."
+  },
+  {
+    "id": "t088",
+    "difficulty": 2,
+    "scenario": "Jon had no idea that anyone had noticed his hard work, and a coworker leaves flowers and a thank-you note on his desk.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Disgusted",
+      "Pleasantly surprised",
+      "Guilty",
+      "Afraid",
+      "Contemptuous",
+      "Bored"
+    ],
+    "answer": 1,
+    "reason": "An unexpected positive event produces pleasant surprise."
+  },
+  {
+    "id": "t089",
+    "difficulty": 2,
+    "scenario": "Alex's manager tells him to finish the report today, and then the team lead tells him to drop everything for a different task. Neither explains how to reconcile the two.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Proud",
+      "Guilty",
+      "Envious",
+      "Confused",
+      "Disgusted",
+      "Amused"
+    ],
+    "answer": 3,
+    "reason": "Contradictory information that he cannot resolve produces confusion."
+  },
+  {
+    "id": "t090",
+    "difficulty": 2,
+    "scenario": "Paolo watched a video and then fixed his leaking sink on his own. The leak has stopped.",
+    "question": "Which feeling is most likely?",
+    "options": [
+      "Anxious",
+      "Envious",
+      "Satisfied",
+      "Disgusted",
+      "Guilty",
+      "Ashamed"
+    ],
+    "answer": 2,
+    "reason": "A small goal met through his own work produces satisfaction."
+  },
+  {
+    "id": "t091",
+    "difficulty": 2,
+    "scenario": "Ana's train is delayed. At first it is just frustrating. Then she learns the delay is because a colleague forgot to submit a required form.",
+    "question": "If the delay continues and turns out to be a colleague's fault, Ana's frustration is most likely to become...",
+    "options": [
+      "Sadness",
+      "Relief",
+      "Guilt",
+      "Embarrassment",
+      "Pride",
+      "Anger"
+    ],
+    "answer": 5,
+    "reason": "When a blocked goal is traced to another person's fault, frustration shifts to anger."
+  },
+  {
+    "id": "t092",
+    "difficulty": 2,
+    "scenario": "Tess works in an office building when a smoke alarm goes off. She first thinks it is a drill. Then she smells smoke. Then she sees flames under a door.",
+    "question": "By the last stage, which feeling is Tess most likely to have?",
+    "options": [
+      "Panic",
+      "Unease",
+      "Mild worry",
+      "Curiosity",
+      "Boredom",
+      "Annoyance"
+    ],
+    "answer": 0,
+    "reason": "As a threat becomes real and immediate, unease grows to worry and then to panic."
+  },
+  {
+    "id": "t093",
+    "difficulty": 2,
+    "scenario": "Hector's joy at winning a small prize lasts a few hours. Two weeks later he looks at the prize on the shelf.",
+    "question": "Which feeling is Hector most likely to have two weeks later?",
+    "options": [
+      "Intense elation",
+      "Jealousy",
+      "Disgust",
+      "Panic",
+      "Quiet satisfaction",
+      "Fury"
+    ],
+    "answer": 4,
+    "reason": "Strong emotions fade over time into milder lasting satisfaction."
+  },
+  {
+    "id": "t094",
+    "difficulty": 2,
+    "scenario": "Mina's coffee order comes out slightly wrong. She mentions it politely, and the barista quickly fixes it.",
+    "question": "Which reaction is most proportionate?",
+    "options": [
+      "Rage",
+      "Mild annoyance",
+      "Despair",
+      "Terror",
+      "Shame",
+      "Contempt"
+    ],
+    "answer": 1,
+    "reason": "A small, quickly fixed error calls for a very low-intensity feeling."
+  },
+  {
+    "id": "t095",
+    "difficulty": 2,
+    "scenario": "Ayesha was furious after reading an insulting message. Her sister explains that it was an autocorrect error and apologizes sincerely.",
+    "question": "After the explanation, Ayesha's anger is most likely to turn into...",
+    "options": [
+      "Contempt",
+      "Jealousy",
+      "Fear",
+      "Calm",
+      "Disgust",
+      "Pride"
+    ],
+    "answer": 3,
+    "reason": "Learning that the offense was unintended removes the appraisal of unfairness, so anger subsides."
+  },
+  {
+    "id": "t096",
+    "difficulty": 2,
+    "scenario": "Ugo is nervous for weeks about his exam results. This morning he opens the email and sees that he passed with a high grade.",
+    "question": "How are Ugo's feelings most likely to change when he reads the result?",
+    "options": [
+      "Nervousness turns into disgust",
+      "Nervousness turns into shame",
+      "Nervousness turns into relief",
+      "Nervousness turns into anger",
+      "Nervousness turns into boredom"
+    ],
+    "answer": 2,
+    "reason": "A feared outcome not occurring converts anticipatory tension into relief."
+  },
+  {
+    "id": "t097",
+    "difficulty": 2,
+    "scenario": "Yara's cat has been missing for three days. She searches the neighborhood daily and finds no sign of it.",
+    "question": "As the days go on with no sign, Yara's worry is most likely to deepen into...",
+    "options": [
+      "Amusement",
+      "Pride",
+      "Contempt",
+      "Boredom",
+      "Envy",
+      "Sadness"
+    ],
+    "answer": 5,
+    "reason": "As hope of keeping a loved pet fades, worry turns into sadness over the likely loss."
+  },
+  {
+    "id": "t098",
+    "difficulty": 2,
+    "scenario": "Beth feels a little nervous before announcing her engagement to a large family gathering. Everyone cheers and hugs her.",
+    "question": "Right after the cheering, Beth's nervousness is most likely to turn into...",
+    "options": [
+      "Joy",
+      "Shame",
+      "Disgust",
+      "Guilt",
+      "Boredom",
+      "Anger"
+    ],
+    "answer": 0,
+    "reason": "A feared negative reaction not happening, and a warm one instead, converts nervousness into joy."
+  },
+  {
+    "id": "t099",
+    "difficulty": 2,
+    "scenario": "Leo's mild embarrassment about spilling soup at a dinner is still with him the next morning.",
+    "question": "A few days later, he is most likely to look back on it with...",
+    "options": [
+      "Rage",
+      "Terror",
+      "Hatred",
+      "Despair",
+      "Amusement",
+      "Envy"
+    ],
+    "answer": 4,
+    "reason": "As the social threat fades, an embarrassing event often becomes a funny story."
+  },
+  {
+    "id": "t100",
+    "difficulty": 2,
+    "scenario": "Bo's toddler runs into the road, and a driver brakes just in time. Bo's heart is pounding. The driver then steps out holding a phone.",
+    "question": "Once the fear passes and Bo sees the phone, his feeling is most likely to shift from relief to...",
+    "options": [
+      "Guilt",
+      "Anger",
+      "Boredom",
+      "Pride",
+      "Envy",
+      "Amusement"
+    ],
+    "answer": 1,
+    "reason": "Realizing the driver was careless and endangered his child shifts relief into anger."
+  },
+  {
+    "id": "t101",
+    "difficulty": 3,
+    "scenario": "Kavya promised to pick up her roommate from the airport but fell asleep. Her roommate waited two hours in the cold.",
+    "question": "Which feeling is Kavya most likely to feel about what she did?",
+    "options": [
+      "Ashamed of who she is",
+      "Embarrassed",
+      "Envious",
+      "Guilty",
+      "Sad",
+      "Afraid"
+    ],
+    "answer": 3,
+    "reason": "Her specific act harmed another person, which produces guilt rather than global shame."
+  },
+  {
+    "id": "t102",
+    "difficulty": 3,
+    "scenario": "Eli is called out in front of the whole team for being unable to read a basic spreadsheet. He feels that it shows he is simply not good enough for the job.",
+    "question": "Which feeling is Eli most likely to feel?",
+    "options": [
+      "Guilty",
+      "Angry",
+      "Ashamed",
+      "Envious",
+      "Surprised",
+      "Sad"
+    ],
+    "answer": 2,
+    "reason": "A flaw about himself exposed to others, and taken as global, produces shame."
+  },
+  {
+    "id": "t103",
+    "difficulty": 3,
+    "scenario": "Dara's skirt rips slightly as she walks to the board, and a few classmates chuckle. She shrugs, blushes, and carries on.",
+    "question": "Which feeling is Dara most likely to have?",
+    "options": [
+      "Deeply ashamed",
+      "Guilty",
+      "Furious",
+      "Proud",
+      "Disgusted",
+      "Embarrassed"
+    ],
+    "answer": 5,
+    "reason": "A minor, quickly passing public mishap produces embarrassment, not deep shame."
+  },
+  {
+    "id": "t104",
+    "difficulty": 3,
+    "scenario": "Marta's best friend has started spending every evening with a new friend, and Marta fears she is being replaced.",
+    "question": "Which feeling toward the situation is Marta most likely to feel?",
+    "options": [
+      "Jealous",
+      "Envious",
+      "Guilty",
+      "Disgusted",
+      "Contemptuous",
+      "Bored"
+    ],
+    "answer": 0,
+    "reason": "Fearing the loss of a valued relationship to a rival produces jealousy."
+  },
+  {
+    "id": "t105",
+    "difficulty": 3,
+    "scenario": "Tyrone sees that a colleague has earned a certification that Tyrone has wanted for years, and he wishes he had it too.",
+    "question": "Which feeling toward his colleague is Tyrone most likely to feel?",
+    "options": [
+      "Jealous",
+      "Guilty",
+      "Ashamed",
+      "Relieved",
+      "Envious",
+      "Disgusted"
+    ],
+    "answer": 4,
+    "reason": "Someone else having something he wants, with no relationship at risk, produces envy."
+  },
+  {
+    "id": "t106",
+    "difficulty": 3,
+    "scenario": "Selin paid a lot for a concert ticket and expected a memorable show. The band played a short, flat set and left.",
+    "question": "Which feeling is Selin most likely to feel?",
+    "options": [
+      "Devastated",
+      "Disappointed",
+      "Furious",
+      "Afraid",
+      "Ashamed",
+      "Disgusted"
+    ],
+    "answer": 1,
+    "reason": "An expected positive outcome failing to happen produces disappointment, not deep sadness."
+  },
+  {
+    "id": "t107",
+    "difficulty": 3,
+    "scenario": "Rafael's long relationship has ended, and he knows it is over for good. He sits in the apartment where they lived together.",
+    "question": "Which feeling is most likely to dominate?",
+    "options": [
+      "Disappointed",
+      "Embarrassed",
+      "Envious",
+      "Sad",
+      "Annoyed",
+      "Surprised"
+    ],
+    "answer": 3,
+    "reason": "The permanent loss of something deeply valued produces sadness beyond mere disappointment."
+  },
+  {
+    "id": "t108",
+    "difficulty": 3,
+    "scenario": "Joy feared for weeks that her loan application would be refused. Today the bank approves it.",
+    "question": "Which feeling is most likely to dominate?",
+    "options": [
+      "Proud",
+      "Surprised",
+      "Relieved",
+      "Grateful",
+      "Envious",
+      "Guilty"
+    ],
+    "answer": 2,
+    "reason": "A feared outcome being averted produces relief."
+  },
+  {
+    "id": "t109",
+    "difficulty": 3,
+    "scenario": "Imani had hoped for a position at a company she admires, with no great worry about failing. Today she receives the offer.",
+    "question": "Which feeling is most likely to dominate?",
+    "options": [
+      "Relieved",
+      "Guilty",
+      "Surprised",
+      "Anxious",
+      "Ashamed",
+      "Happy"
+    ],
+    "answer": 5,
+    "reason": "Gaining a wished-for outcome without a prior threat produces happiness more than relief."
+  },
+  {
+    "id": "t110",
+    "difficulty": 3,
+    "scenario": "Hasan was ill, and a colleague stayed late three nights in a row to finish part of his report, which he did not have to do.",
+    "question": "Which feeling toward the colleague is Hasan most likely to have?",
+    "options": [
+      "Grateful",
+      "Relieved",
+      "Happy",
+      "Proud",
+      "Envious",
+      "Embarrassed"
+    ],
+    "answer": 0,
+    "reason": "Help that costs the helper time and effort produces gratitude."
+  },
+  {
+    "id": "t111",
+    "difficulty": 3,
+    "scenario": "Ming sees her manager lie about the numbers and take credit for others' work. She no longer respects him and thinks he is pathetic.",
+    "question": "Which feeling toward her manager is most likely?",
+    "options": [
+      "Anger",
+      "Fear",
+      "Envy",
+      "Sadness",
+      "Contempt",
+      "Guilt"
+    ],
+    "answer": 4,
+    "reason": "Viewing another person as lacking worth or integrity produces contempt."
+  },
+  {
+    "id": "t112",
+    "difficulty": 3,
+    "scenario": "Priyanka sees a man dip his bare hands in the shared salsa bowl and then lick his fingers.",
+    "question": "Which feeling is most likely to dominate?",
+    "options": [
+      "Contempt",
+      "Disgust",
+      "Envy",
+      "Guilt",
+      "Fear",
+      "Sadness"
+    ],
+    "answer": 1,
+    "reason": "Contamination of shared food produces disgust."
+  },
+  {
+    "id": "t113",
+    "difficulty": 3,
+    "scenario": "A friend lent Anna a large amount of money to avoid eviction. Anna is thankful, but she is also embarrassed to have needed the help.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Grateful and proud",
+      "Relieved and angry",
+      "Envious and sad",
+      "Grateful and embarrassed",
+      "Guilty and amused",
+      "Disgusted and bored"
+    ],
+    "answer": 3,
+    "reason": "Help that costs the helper brings gratitude, and needing help exposes a weakness, which brings embarrassment."
+  },
+  {
+    "id": "t114",
+    "difficulty": 3,
+    "scenario": "Joon dreaded his cousin's wedding. When his flight is cancelled and he cannot go, he feels freed, but he knows his cousin will be hurt.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Proud and amused",
+      "Angry and envious",
+      "Relieved and guilty",
+      "Sad and disgusted",
+      "Surprised and ashamed",
+      "Jealous and afraid"
+    ],
+    "answer": 2,
+    "reason": "Escaping something dreaded brings relief, and knowing it will hurt someone else brings guilt."
+  },
+  {
+    "id": "t115",
+    "difficulty": 3,
+    "scenario": "Olu's daughter has just graduated with honors and will move abroad next week for her first job.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Angry and bored",
+      "Envious and disgusted",
+      "Guilty and relieved",
+      "Afraid and amused",
+      "Ashamed and surprised",
+      "Proud and sad"
+    ],
+    "answer": 5,
+    "reason": "Her achievement brings pride, while the coming separation brings sadness."
+  },
+  {
+    "id": "t116",
+    "difficulty": 3,
+    "scenario": "Luka has been waiting for his first date with someone he likes. The date is tonight.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Excited and nervous",
+      "Angry and bored",
+      "Guilty and disgusted",
+      "Sad and proud",
+      "Envious and relieved",
+      "Ashamed and amused"
+    ],
+    "answer": 0,
+    "reason": "A desired but uncertain event brings excitement and nervousness together."
+  },
+  {
+    "id": "t117",
+    "difficulty": 3,
+    "scenario": "Nora's best friend told other people a private secret that Nora had trusted her with.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Proud and relieved",
+      "Guilty and sad",
+      "Amused and bored",
+      "Envious and afraid",
+      "Hurt and angry",
+      "Disgusted and surprised"
+    ],
+    "answer": 4,
+    "reason": "Betrayal by a trusted friend produces hurt, and the unfairness of it produces anger."
+  },
+  {
+    "id": "t118",
+    "difficulty": 3,
+    "scenario": "A six-year-old Ruben vanished in a crowded mall for ten minutes. His mother has just found him laughing at a toy store.",
+    "question": "Which combination of feelings is his mother most likely to have?",
+    "options": [
+      "Guilty and proud",
+      "Relieved and happy",
+      "Angry and bored",
+      "Envious and sad",
+      "Disgusted and amused",
+      "Ashamed and surprised"
+    ],
+    "answer": 1,
+    "reason": "The threat to her child is removed, and seeing him safe brings happiness."
+  },
+  {
+    "id": "t119",
+    "difficulty": 3,
+    "scenario": "Greta prepared for her sister's surprise party for weeks. When her sister walked in, she broke into tears of joy and hugged everyone.",
+    "question": "Which combination of feelings is Greta most likely to have?",
+    "options": [
+      "Guilty and angry",
+      "Envious and bored",
+      "Afraid and disgusted",
+      "Proud and happy",
+      "Ashamed and relieved",
+      "Sad and amused"
+    ],
+    "answer": 3,
+    "reason": "A plan achieved through her own effort brings pride, and her sister's joy brings happiness."
+  },
+  {
+    "id": "t120",
+    "difficulty": 3,
+    "scenario": "Pia's third job application in a row has been rejected. She had been quietly hoping this one would work out.",
+    "question": "Which feeling is Pia most likely to feel right now?",
+    "options": [
+      "Furious",
+      "Disgusted",
+      "Disappointed",
+      "Guilty",
+      "Envious",
+      "Terrified"
+    ],
+    "answer": 2,
+    "reason": "A hoped-for outcome not occurring produces disappointment."
+  },
+  {
+    "id": "t121",
+    "difficulty": 3,
+    "scenario": "Cedric realizes at home that he forgot to lock the shop. Nothing is known to be wrong yet, but he cannot get back there until morning.",
+    "question": "Which feeling is Cedric most likely to have tonight?",
+    "options": [
+      "Guilty",
+      "Proud",
+      "Envious",
+      "Disgusted",
+      "Amused",
+      "Anxious"
+    ],
+    "answer": 5,
+    "reason": "Uncertainty about a possible harm not yet occurred produces anxiety, whereas guilt needs harm already done."
+  },
+  {
+    "id": "t122",
+    "difficulty": 3,
+    "scenario": "Fatou realizes that a friend borrowed the notes she wrote but handed them in as her own, getting a better grade than Fatou.",
+    "question": "Which feeling is most likely to dominate?",
+    "options": [
+      "Angry",
+      "Envious",
+      "Embarrassed",
+      "Guilty",
+      "Proud",
+      "Relieved"
+    ],
+    "answer": 0,
+    "reason": "Another person unfairly taking credit for her work produces anger, not envy."
+  },
+  {
+    "id": "t123",
+    "difficulty": 3,
+    "scenario": "Yusuf overhears that his partner has been messaging a coworker and canceling plans with him. The coworker is charming and always at her side.",
+    "question": "Which feeling toward the coworker is most likely?",
+    "options": [
+      "Envious",
+      "Disgusted",
+      "Proud",
+      "Embarrassed",
+      "Jealous",
+      "Surprised"
+    ],
+    "answer": 4,
+    "reason": "A rival threatening a valued relationship produces jealousy."
+  },
+  {
+    "id": "t124",
+    "difficulty": 3,
+    "scenario": "Sarah was cruel to a new colleague at the start of the job. She later learns that the colleague had been going through a hard time. Nobody else knows about her cruelty.",
+    "question": "Which feeling is Sarah most likely to feel?",
+    "options": [
+      "Embarrassed",
+      "Guilty",
+      "Envious",
+      "Proud",
+      "Afraid",
+      "Disgusted"
+    ],
+    "answer": 1,
+    "reason": "Her own wrongdoing that hurt another person produces guilt, even though no one else knows."
+  },
+  {
+    "id": "t125",
+    "difficulty": 3,
+    "scenario": "While giving a speech, Ivo realizes that his fly is open, and the whole room can see.",
+    "question": "Which feeling is Ivo most likely to feel?",
+    "options": [
+      "Guilty",
+      "Sad",
+      "Envious",
+      "Embarrassed",
+      "Disgusted",
+      "Angry"
+    ],
+    "answer": 3,
+    "reason": "An exposed minor flaw in front of an audience produces embarrassment."
+  },
+  {
+    "id": "t126",
+    "difficulty": 3,
+    "scenario": "Daria worked hard on a design and was publicly told by her boss that it \"shows she does not belong in this field.\" She believes him.",
+    "question": "Which feeling is Daria most likely to feel?",
+    "options": [
+      "Guilty",
+      "Annoyed",
+      "Ashamed",
+      "Amused",
+      "Envious",
+      "Surprised"
+    ],
+    "answer": 2,
+    "reason": "A public message that she is fundamentally inadequate, which she accepts, produces shame."
+  },
+  {
+    "id": "t127",
+    "difficulty": 3,
+    "scenario": "A smooth-talking stranger convinces Niall's elderly aunt to hand over savings. Niall watches the stranger smile and pat her hand.",
+    "question": "Which feeling toward the stranger is most likely?",
+    "options": [
+      "Envy",
+      "Relief",
+      "Pride",
+      "Embarrassment",
+      "Sadness",
+      "Contempt"
+    ],
+    "answer": 5,
+    "reason": "Seeing someone exploit a vulnerable person and regarding them as beneath respect produces contempt."
+  },
+  {
+    "id": "t128",
+    "difficulty": 3,
+    "scenario": "Maya has been dreading a difficult talk with her landlord for a week. The landlord calls and, to her surprise, immediately agrees to everything she wanted.",
+    "question": "Which feeling is Maya most likely to feel?",
+    "options": [
+      "Relieved",
+      "Proud",
+      "Guilty",
+      "Envious",
+      "Disgusted",
+      "Ashamed"
+    ],
+    "answer": 0,
+    "reason": "The dreaded confrontation not happening removes the threat and produces relief."
+  },
+  {
+    "id": "t129",
+    "difficulty": 3,
+    "scenario": "Thandi's friend tells her she has been invited to a gala. Thandi is excited for her friend, but she also wishes she were invited.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Angry and guilty",
+      "Disgusted and proud",
+      "Bored and afraid",
+      "Relieved and jealous",
+      "Happy for her and a little envious",
+      "Ashamed and amused"
+    ],
+    "answer": 4,
+    "reason": "Sharing in a friend's good news mixes with envy for what she herself wants."
+  },
+  {
+    "id": "t130",
+    "difficulty": 3,
+    "scenario": "Kenta forgot his daughter's recital because of work. He arrives after the final song and finds her sitting alone.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Proud and amused",
+      "Guilty and sad",
+      "Angry and bored",
+      "Envious and relieved",
+      "Disgusted and surprised",
+      "Jealous and afraid"
+    ],
+    "answer": 1,
+    "reason": "His own failure harmed someone he loves, which produces guilt and sadness together."
+  },
+  {
+    "id": "t131",
+    "difficulty": 3,
+    "scenario": "Wanjiru's manager criticizes her work in a team meeting. The criticism is accurate, but she feels it was unfair to do it in public.",
+    "question": "Which combination of feelings is most likely?",
+    "options": [
+      "Proud and relieved",
+      "Guilty and amused",
+      "Envious and bored",
+      "Embarrassed and angry",
+      "Afraid and grateful",
+      "Sad and disgusted"
+    ],
+    "answer": 3,
+    "reason": "Public exposure of her flaw brings embarrassment, and the perceived unfair handling brings anger."
+  },
+  {
+    "id": "t132",
+    "difficulty": 3,
+    "scenario": "Diego worries for weeks about rumors of layoffs. His manager then confirms that his department will close, and there is no way to change that. Diego decides the decision is fair and unavoidable.",
+    "question": "Once the layoff is final and Diego accepts it, his anxiety is most likely to give way to...",
+    "options": [
+      "Anger",
+      "Amusement",
+      "Sadness",
+      "Pride",
+      "Envy",
+      "Disgust"
+    ],
+    "answer": 2,
+    "reason": "Once the loss is certain and not unfair, uncertainty about the threat turns into sadness over what is lost."
+  },
+  {
+    "id": "t133",
+    "difficulty": 3,
+    "scenario": "Maya felt panic in the minutes before a major presentation. The talk went very well, and she received praise.",
+    "question": "In the hour after the talk, Maya's feelings are most likely to move from panic to...",
+    "options": [
+      "Guilt and then envy",
+      "Sadness and then disgust",
+      "Anger and then boredom",
+      "Shame and then amusement",
+      "Contempt and then fear",
+      "Relief and then pride"
+    ],
+    "answer": 5,
+    "reason": "The threat ending brings relief, and a success she earned then brings pride."
+  },
+  {
+    "id": "t134",
+    "difficulty": 3,
+    "scenario": "Ken lied to a friend about why he missed her party, and he felt guilty. He then confessed, apologized, and she forgave him.",
+    "question": "After he is forgiven, Ken's guilt is most likely to turn into...",
+    "options": [
+      "Relief",
+      "Pride in the lie",
+      "Contempt",
+      "Envy",
+      "Disgust",
+      "Surprise"
+    ],
+    "answer": 0,
+    "reason": "A repaired relationship removes the burden of unresolved wrongdoing, which brings relief."
+  },
+  {
+    "id": "t135",
+    "difficulty": 3,
+    "scenario": "Hector's neighbor has ignored polite requests to turn down loud music for three months, and the landlord ignores his complaints as well.",
+    "question": "Over the next months, Hector's annoyance is most likely to grow into...",
+    "options": [
+      "Amusement",
+      "Envy",
+      "Guilt",
+      "Relief",
+      "Angry resentment",
+      "Nostalgia"
+    ],
+    "answer": 4,
+    "reason": "Repeated unfair blocking, with no remedy, escalates mild annoyance into anger and resentment."
+  },
+  {
+    "id": "t136",
+    "difficulty": 3,
+    "scenario": "Imre notices a little water on his basement floor and feels uneasy. Soon it is ankle-deep, and then it is rising fast while the stairs are blocked.",
+    "question": "Which sequence best matches how his feelings are likely to intensify?",
+    "options": [
+      "Panic, worry, unease",
+      "Unease, worry, panic",
+      "Boredom, joy, pride",
+      "Worry, amusement, relief",
+      "Envy, guilt, shame",
+      "Anger, disgust, sadness"
+    ],
+    "answer": 1,
+    "reason": "As the threat grows more certain and imminent, feelings escalate from unease to worry to panic."
+  },
+  {
+    "id": "t137",
+    "difficulty": 3,
+    "scenario": "Joel is humiliated in front of the department, and his boss then cuts his pay for something that was not his fault.",
+    "question": "Which feeling best matches the size of this offense?",
+    "options": [
+      "Mildly annoyed",
+      "Slightly irritated",
+      "A bit bothered",
+      "Furious",
+      "Faintly puzzled",
+      "Amused"
+    ],
+    "answer": 3,
+    "reason": "A severe, deliberate and unfair harm warrants high-intensity anger."
+  },
+  {
+    "id": "t138",
+    "difficulty": 3,
+    "scenario": "Lila watches a man shout at a waiter over a small mistake. She is shocked. The next week she watches him do the same thing again, and again the week after.",
+    "question": "After repeated episodes, her shock is most likely to harden into...",
+    "options": [
+      "Envy",
+      "Guilt",
+      "Contempt",
+      "Relief",
+      "Pride",
+      "Sadness"
+    ],
+    "answer": 2,
+    "reason": "Seeing the same low conduct again and again leads to a settled lower regard for him, which is contempt."
+  },
+  {
+    "id": "t139",
+    "difficulty": 3,
+    "scenario": "Kira feels a little uneasy when her partner texts a coworker late at night. Later she finds out that her partner lied about a dinner with that coworker.",
+    "question": "Which feeling is Kira's unease most likely to become?",
+    "options": [
+      "Pride",
+      "Amusement",
+      "Gratitude",
+      "Envy of the coworker",
+      "Boredom",
+      "Jealous suspicion"
+    ],
+    "answer": 5,
+    "reason": "Evidence that a rival may threaten her relationship turns unease into jealousy."
+  },
+  {
+    "id": "t140",
+    "difficulty": 3,
+    "scenario": "Bo's toddler runs into the road and a driver stops just in time. Bo's heart pounds.",
+    "question": "Moments after the car stops, what is Bo most likely to feel first?",
+    "options": [
+      "Relief",
+      "Pride",
+      "Envy",
+      "Contempt",
+      "Amusement",
+      "Embarrassment"
+    ],
+    "answer": 0,
+    "reason": "The danger to his child ending produces relief."
+  },
+  {
+    "id": "t141",
+    "difficulty": 3,
+    "scenario": "Sean's embarrassment at tripping on stage is intense right after it happens. He rests, talks with friends, and a year later someone mentions it.",
+    "question": "A year later, Sean is most likely to feel...",
+    "options": [
+      "Fury",
+      "Panic",
+      "Despair",
+      "Envy",
+      "Amusement",
+      "Disgust"
+    ],
+    "answer": 4,
+    "reason": "With time, the threat to social standing fades, and the event becomes a funny story."
+  },
+  {
+    "id": "t142",
+    "difficulty": 3,
+    "scenario": "Mirela hears a faint creak at night and feels uneasy. Then she hears a door handle turn slowly, though she lives alone.",
+    "question": "Which intensity step is most likely now?",
+    "options": [
+      "From unease to amusement",
+      "From unease to terror",
+      "From unease to boredom",
+      "From unease to pride",
+      "From unease to calm",
+      "From unease to guilt"
+    ],
+    "answer": 1,
+    "reason": "A real, immediate threat turns mild unease into fear."
+  },
+  {
+    "id": "t143",
+    "difficulty": 3,
+    "scenario": "At first Ibrahim is only disappointed that his friend canceled their trip. Then he learns the friend canceled to go on a different trip with other people without telling him.",
+    "question": "Ibrahim's disappointment is most likely to turn into...",
+    "options": [
+      "Joy",
+      "Gratitude",
+      "Relief",
+      "Hurt and anger",
+      "Pride",
+      "Amusement"
+    ],
+    "answer": 3,
+    "reason": "Learning that he was deliberately passed over by someone he values adds hurt and anger."
+  },
+  {
+    "id": "t144",
+    "difficulty": 3,
+    "scenario": "Chiara's sadness after her grandfather's death was intense for the first weeks. Six months later, she looks at his photo.",
+    "question": "Which feeling is most likely now?",
+    "options": [
+      "Hysterical grief",
+      "Fury",
+      "Tender sadness mixed with warmth",
+      "Disgust",
+      "Envy",
+      "Contempt"
+    ],
+    "answer": 2,
+    "reason": "Over time, acute grief softens and blends with positive memories."
+  },
+  {
+    "id": "t145",
+    "difficulty": 3,
+    "scenario": "Nikhil expects his promotion to be announced on Friday. His hope is high on Thursday. On Friday, his manager tells him that someone else was chosen.",
+    "question": "Which feeling is most likely to follow the news?",
+    "options": [
+      "Relief",
+      "Pride",
+      "Amusement",
+      "Gratitude",
+      "Disgust",
+      "Disappointment"
+    ],
+    "answer": 5,
+    "reason": "A strongly hoped-for outcome failing to occur produces disappointment."
+  },
+  {
+    "id": "t146",
+    "difficulty": 3,
+    "scenario": "Alba spills a drink on a stranger's jacket. She is embarrassed. The stranger says, smiling, that it was an old jacket and that it happens to everyone.",
+    "question": "After the stranger's reaction, Alba's embarrassment is most likely to turn into...",
+    "options": [
+      "Relief and gratitude",
+      "Anger and contempt",
+      "Envy and guilt",
+      "Disgust and fear",
+      "Pride and boredom",
+      "Sadness and shame"
+    ],
+    "answer": 0,
+    "reason": "The feared social penalty not happening brings relief, and the stranger's kindness brings gratitude."
+  },
+  {
+    "id": "t147",
+    "difficulty": 3,
+    "scenario": "Sora is angry that her friend borrowed and never returned her book. Months later the friend returns it with an apology and a gift.",
+    "question": "After the apology and gift, Sora's anger is most likely to...",
+    "options": [
+      "Grow into rage",
+      "Turn into envy",
+      "Turn into disgust",
+      "Turn into panic",
+      "Fade into forgiveness",
+      "Turn into boredom"
+    ],
+    "answer": 4,
+    "reason": "An apology that repairs the unfairness removes the grounds for anger."
+  },
+  {
+    "id": "t148",
+    "difficulty": 3,
+    "scenario": "A rumor of a possible storm makes Sunita mildly concerned. A warning arrives, then the sirens sound, and the sky turns green.",
+    "question": "Which sequence best describes how Sunita's feelings are likely to intensify?",
+    "options": [
+      "Terror, fear, concern",
+      "Concern, fear, terror",
+      "Amusement, pride, joy",
+      "Envy, guilt, sadness",
+      "Boredom, contempt, relief",
+      "Relief, concern, calm"
+    ],
+    "answer": 1,
+    "reason": "As the threat becomes more likely and more imminent, concern intensifies to fear and then terror."
+  },
+  {
+    "id": "t149",
+    "difficulty": 3,
+    "scenario": "Mario gets a flat tire on the way to an important meeting. He is annoyed. Then he realizes the spare is also flat and his phone is dead.",
+    "question": "Mario's annoyance is most likely to become...",
+    "options": [
+      "Pride and joy",
+      "Envy and guilt",
+      "Amusement and relief",
+      "Frustration and worry",
+      "Disgust and shame",
+      "Contentment and calm"
+    ],
+    "answer": 3,
+    "reason": "A goal blocked more severely, with no solution in sight, adds worry to the frustration."
+  },
+  {
+    "id": "t150",
+    "difficulty": 3,
+    "scenario": "Ellie stands in line at a pharmacy. She waits one minute, then ten, then thirty, while the clerk chats with a friend and ignores the line.",
+    "question": "Which sequence best describes how her feelings are likely to escalate?",
+    "options": [
+      "Anger, irritation, impatience",
+      "Joy, pride, relief",
+      "Impatience, irritation, anger",
+      "Guilt, shame, sadness",
+      "Envy, contempt, boredom",
+      "Fear, disgust, surprise"
+    ],
+    "answer": 2,
+    "reason": "As the delay grows and is judged to be unfair, feelings escalate from impatience to irritation to anger."
+  }
+]
