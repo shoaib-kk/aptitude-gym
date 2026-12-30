@@ -1,6 +1,9 @@
-import { makeRng, type Rng } from '../../lib/rng';
+import { makeRng } from '../../lib/rng';
 
-export const PLATFORM_MAX_LEVEL = 20;
+/** Levels run from 1 to 100, as reported for the real games. */
+export const PLATFORM_MAX_LEVEL = 100;
+/** Difficulty steps 1-20 spread over the first 80 or so levels; few people get past 50. */
+export const tier = (level: number) => Math.min(20, 1 + Math.floor((level - 1) / 4));
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
 /* ---------- Number Pick: choose the tiles that make the target ---------- */
@@ -8,53 +11,55 @@ const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 export type Op = '+' | '−' | '×' | '÷';
 export interface PickItem {
   op: Op;
-  slots: number;
   tiles: number[];
   target: number;
-  /** One known solution (tile indexes in order). Any tiles that work are accepted. */
+  /** One known solution (tile indexes). Any tiles that work are accepted. */
   solution: number[];
 }
 
+/** For − and ÷ the biggest number goes first, so the order you tap them in never matters. */
 export function combine(op: Op, xs: number[]): number {
   if (!xs.length) return NaN;
-  return xs.slice(1).reduce((a, b) => (op === '+' ? a + b : op === '−' ? a - b : op === '×' ? a * b : a / b), xs[0]);
+  const v = op === '−' || op === '÷' ? xs.slice().sort((a, b) => b - a) : xs;
+  return v.slice(1).reduce((a, b) => (op === '+' ? a + b : op === '−' ? a - b : op === '×' ? a * b : a / b), v[0]);
 }
 
 export function generatePick(level: number, seed: number): PickItem {
   const rng = makeRng(seed);
-  const ops: Op[] = level <= 2 ? ['+'] : level <= 4 ? ['+', '−'] : level <= 6 ? ['+', '−', '×'] : ['+', '−', '×', '÷'];
-  const op = level <= 7 && rng.chance(0.5) ? ops[ops.length - 1] : rng.pick(ops);
-  const slots = level >= 9 && (op === '+' || (op === '×' && level >= 13)) && rng.chance(0.65) ? 3 : 2;
-  const count = Math.min(9, 4 + Math.floor(level / 3));
+  const t = tier(level);
+  const ops: Op[] = t <= 1 ? ['+'] : t <= 2 ? ['+', '−'] : t <= 4 ? ['+', '−', '×'] : ['+', '−', '×', '÷'];
+  const op = t <= 5 && rng.chance(0.45) ? ops[ops.length - 1] : rng.pick(ops);
+  const n = t >= 6 && (op === '+' || (op === '×' && t >= 10)) && rng.chance(0.6) ? 3 : 2;
+  const count = Math.min(9, 6 + Math.floor(t / 5));
   let sol: number[];
   if (op === '+') {
-    const hi = level <= 2 ? 9 : 6 + level * 3;
-    sol = range(slots).map(() => rng.int(level <= 2 ? 1 : 3, hi));
+    const hi = t <= 1 ? 9 : 6 + t * 4;
+    sol = range(n).map(() => rng.int(t <= 1 ? 1 : 3, hi));
   } else if (op === '−') {
-    const b = rng.int(2, 6 + level * 2);
-    sol = [b + rng.int(2, 8 + level * 3), b];
+    const b = rng.int(2, 6 + t * 3);
+    sol = [b + rng.int(2, 8 + t * 4), b];
   } else if (op === '×') {
-    const hi = level <= 8 ? 9 : 12 + Math.floor((level - 8) / 2);
-    sol = slots === 3 ? range(3).map(() => rng.int(2, 7)) : [rng.int(2, 12), rng.int(3, hi)];
+    const hi = t <= 6 ? 9 : 12 + Math.floor((t - 6) / 2);
+    sol = n === 3 ? range(3).map(() => rng.int(2, 7)) : [rng.int(2, 12), rng.int(3, hi)];
   } else {
-    const b = rng.int(2, level <= 10 ? 9 : 14);
-    sol = [b * rng.int(2, level <= 10 ? 10 : 15), b];
+    const b = rng.int(2, t <= 8 ? 9 : 14);
+    sol = [b * rng.int(2, t <= 8 ? 10 : 15), b];
   }
   const target = combine(op, sol);
   const lo = Math.max(1, Math.min(...sol) - 6);
   const hi = Math.max(...sol) + 8;
   const all = sol.slice();
-  for (let guard = 0; all.length < count && guard < 400; guard++) {
+  for (let guard = 0; all.length < count && guard < 600; guard++) {
     // Decoys sit near the real tiles, so size alone does not give the answer away.
     const v = rng.chance(0.7) ? rng.pick(sol) + rng.int(-5, 5) : rng.int(lo, hi);
-    if (v >= 1 && !all.includes(v)) all.push(v);
+    if (v >= 1 && v !== target && !all.includes(v)) all.push(v);
   }
   const order = rng.shuffle(range(all.length));
-  return { op, slots, tiles: order.map((i) => all[i]), target, solution: sol.map((_, i) => order.indexOf(i)) };
+  return { op, tiles: order.map((i) => all[i]), target, solution: sol.map((_, i) => order.indexOf(i)) };
 }
 
 export function pickIsRight(item: PickItem, a: number[] | undefined): boolean {
-  if (!a || a.length !== item.slots || new Set(a).size !== a.length) return false;
+  if (!a || a.length < 2 || new Set(a).size !== a.length) return false;
   return Math.abs(combine(item.op, a.map((i) => item.tiles[i])) - item.target) < 1e-9;
 }
 
@@ -63,18 +68,19 @@ export function pickIsRight(item: PickItem, a: number[] | undefined): boolean {
 export interface Mark {
   /** Cell 0-8 in a 3×3 card. */
   c: number;
+  /** 0 circle, 1 square, 2 triangle. Each shape keeps one colour. */
   shape: number;
-  color: number;
 }
 export interface Card {
   marks: Mark[];
-  /** Quarter turns applied to the pattern itself. */
+  /** Degrees the whole card is turned. */
   angle: number;
+  /** Keeps turning: 1 clockwise, -1 the other way, 0 still. */
+  spin: number;
 }
 export interface SpinItem {
   cards: Card[];
   matches: number[];
-  spinning: boolean;
 }
 
 const turnCell = (c: number) => {
@@ -84,7 +90,7 @@ const turnCell = (c: number) => {
 };
 const flat = (m: Mark[]) =>
   m
-    .map((x) => `${x.c}${x.shape}${x.color}`)
+    .map((x) => `${x.c}${x.shape}`)
     .sort()
     .join('|');
 /** Same string for a pattern and all its quarter turns; different for its mirror image. */
@@ -101,14 +107,14 @@ const mirror = (marks: Mark[]) => marks.map((m) => ({ ...m, c: Math.floor(m.c / 
 
 export function generateSpin(level: number, seed: number): SpinItem {
   const rng = makeRng(seed);
-  const n = Math.min(9, level <= 2 ? 4 : level <= 5 ? 6 : level <= 9 ? 8 : 9);
-  const markCount = Math.min(6, 3 + Math.floor(level / 5));
-  const colors = level <= 3 ? 4 : 3;
-  const fresh = (): Mark[] => rng.shuffle(range(9)).slice(0, markCount).map((c) => ({ c, shape: rng.int(0, 2), color: rng.int(0, colors - 1) }));
+  // Four to six cards, usually two matching and sometimes three.
+  const n = level <= 9 ? 4 : level <= 29 ? 5 : 6;
+  const markCount = Math.min(6, 3 + Math.floor(level / 12));
+  const fresh = (): Mark[] => rng.shuffle(range(9)).slice(0, markCount).map((c) => ({ c, shape: rng.int(0, 2) }));
   let base = fresh();
   // A mirror-symmetric pattern would make its mirror decoy a true match.
-  for (let g = 0; g < 100 && canonical(mirror(base)) === canonical(base); g++) base = fresh();
-  const matchCount = level >= 7 && rng.chance(0.5) ? 3 : 2;
+  for (let g = 0; g < 200 && canonical(mirror(base)) === canonical(base); g++) base = fresh();
+  const matchCount = level >= 7 && rng.chance(0.25) ? 3 : 2;
   const seen = new Set([canonical(base)]);
   const decoys: Mark[][] = [];
   const tryAdd = (m: Mark[]) => {
@@ -117,32 +123,31 @@ export function generateSpin(level: number, seed: number): SpinItem {
     seen.add(k);
     decoys.push(m);
   };
-  if (level >= 3) tryAdd(mirror(base));
+  if (level >= 8) tryAdd(mirror(base));
   for (let g = 0; decoys.length < n - matchCount && g < 500; g++) {
     const m = base.map((x) => ({ ...x }));
     const t = rng.pick(m);
-    const kind = rng.int(0, 2);
-    if (kind === 0) t.color = (t.color + rng.int(1, colors - 1)) % colors;
-    else if (kind === 1) t.shape = (t.shape + rng.int(1, 2)) % 3;
+    if (rng.chance(0.5)) t.shape = (t.shape + rng.int(1, 2)) % 3;
     else {
       const free = range(9).filter((c) => !m.some((x) => x.c === c));
       if (free.length) t.c = rng.pick(free);
     }
-    tryAdd(rng.chance(0.25) && level >= 5 ? mirror(m) : m);
+    tryAdd(rng.chance(0.25) && level >= 15 ? mirror(m) : m);
   }
-  const angle = () => (level <= 2 ? 0 : level <= 8 ? rng.int(0, 3) * 90 : rng.int(0, 23) * 15);
+  const angle = () => (level <= 3 ? 0 : level <= 19 ? rng.int(0, 3) * 90 : rng.int(0, 23) * 15);
+  const spin = () => (level >= 25 && rng.chance(Math.min(0.9, 0.3 + (level - 25) * 0.02)) ? rng.pick([1, -1]) : 0);
   const angles = new Set<number>();
   const cards: { card: Card; hit: boolean }[] = [
     ...range(matchCount).map(() => {
       let a = angle();
-      for (let g = 0; g < 20 && angles.has(a) && level > 2; g++) a = angle();
+      for (let g = 0; g < 20 && angles.has(a) && level > 3; g++) a = angle();
       angles.add(a);
-      return { card: { marks: base, angle: a }, hit: true };
+      return { card: { marks: base, angle: a, spin: spin() }, hit: true };
     }),
-    ...decoys.map((marks) => ({ card: { marks, angle: angle() }, hit: false })),
+    ...decoys.slice(0, n - matchCount).map((marks) => ({ card: { marks, angle: angle(), spin: spin() }, hit: false })),
   ];
   const mixed = rng.shuffle(cards);
-  return { cards: mixed.map((x) => x.card), matches: mixed.flatMap((x, i) => (x.hit ? [i] : [])), spinning: level >= 13 };
+  return { cards: mixed.map((x) => x.card), matches: mixed.flatMap((x, i) => (x.hit ? [i] : [])) };
 }
 
 /* ---------- Digit Recall ---------- */
@@ -151,148 +156,137 @@ export interface RecallItem {
   seq: string[];
   reverse: boolean;
   letters: boolean;
-  /** ms each character is on screen. */
-  onMs: number;
+  /** Keys on the keypad, in order. */
+  keys: string[];
+  /** The first backwards round of the run. */
+  firstReverse: boolean;
 }
-/** [length, reversed, letters] per level. */
-export const RECALL_LADDER: [number, boolean, boolean][] = [
-  [3, false, false], [4, false, false], [4, false, true], [5, false, false], [4, true, false],
-  [5, false, true], [6, false, false], [5, true, false], [6, false, true], [7, false, false],
-  [5, true, true], [6, true, false], [8, false, false], [7, false, true], [6, true, true],
-  [7, true, false], [9, false, false], [8, false, true], [8, true, false], [10, false, false],
-];
-/** No look-alike or sound-alike letters. */
-export const RECALL_LETTERS = ['F', 'H', 'K', 'L', 'M', 'Q', 'R', 'X', 'Y'];
+/** From this level the sequence goes in backwards. */
+export const REVERSE_FROM = 31;
+const DIGIT_KEYS = ['7', '8', '9', '4', '5', '6', '1', '2', '3'];
+/** No O or I, which look like 0 and 1. */
+const LETTERS = 'ABCDEFGHJKLMNPQRSTUVWXYZ'.split('');
 
-export function generateRecall(level: number, seed: number): RecallItem {
+export function recallLength(level: number): number {
+  if (level < REVERSE_FROM) return Math.min(5, 2 + Math.floor((level - 1) / 8));
+  return Math.min(8, 3 + Math.floor((level - REVERSE_FROM) / 13));
+}
+export function generateRecall(level: number, seed: number, prev?: RecallItem): RecallItem {
   const rng = makeRng(seed);
-  const [len, reverse, letters] = RECALL_LADDER[Math.min(RECALL_LADDER.length, level) - 1];
-  const pool = letters ? RECALL_LETTERS : range(9).map((i) => String(i + 1));
+  const reverse = level >= REVERSE_FROM;
+  // Rounds alternate between digits and letters.
+  const letters = prev ? !prev.letters : false;
+  const size = level < 15 ? 6 : level < REVERSE_FROM ? 9 : 12;
+  const keys = letters ? rng.shuffle(LETTERS).slice(0, size).sort() : DIGIT_KEYS;
   const seq: string[] = [];
-  while (seq.length < len) {
-    const c = rng.pick(pool);
+  while (seq.length < recallLength(level)) {
+    const c = rng.pick(keys);
     if (c !== seq[seq.length - 1]) seq.push(c);
   }
-  return { seq, reverse, letters, onMs: 750 };
+  return { seq, reverse, letters, keys, firstReverse: reverse && !prev?.reverse };
 }
 export const recallTarget = (i: RecallItem) => (i.reverse ? i.seq.slice().reverse() : i.seq).join('');
 
-/* ---------- Ring Back: n-back on segmented rings ---------- */
+/* ---------- Ring Back: n-back on hexagon rings ---------- */
 
+/** One yellow segment outside, and later a blue one inside. Positions 0-5. */
+export interface Ring {
+  y: number;
+  b: number | null;
+}
 export interface RingItem {
   n: number;
-  /** Each ring is a 6-bit mask of filled segments. */
-  rings: number[];
-  /** Expected answer for ring i (null for the first n, which have nothing to compare with). */
-  key: (boolean | null)[];
-  ringMs: number;
+  /** Rings to memorise before answering: at the start, and whenever n changes. */
+  intro: Ring[];
+  /** The last n rings before this one, oldest first. */
+  back: Ring[];
+  ring: Ring;
+  match: boolean;
 }
+export const ringN = (level: number) => (level <= 20 ? 1 : level <= 40 ? 2 : level <= 60 ? 3 : 4);
+const sameRing = (a: Ring, b: Ring) => a.y === b.y && a.b === b.b;
 
-export function generateRings(level: number, seed: number): RingItem {
+export function generateRing(level: number, seed: number, prev?: RingItem): RingItem {
   const rng = makeRng(seed);
-  const n = level <= 4 ? 1 : level <= 11 ? 2 : 3;
-  const step = level - (n === 1 ? 1 : n === 2 ? 5 : 12);
-  const trials = 6 + Math.min(4, Math.floor(step / 2));
-  // 2-, 3- and 4-segment rings; near misses (one segment moved) get more common as levels rise.
-  const make = () => {
-    const k = rng.int(2, 4);
-    return rng.shuffle(range(6)).slice(0, k).reduce((m, i) => m | (1 << i), 0);
-  };
-  const near = (m: number) => {
-    const on = range(6).filter((i) => m & (1 << i));
-    const off = range(6).filter((i) => !(m & (1 << i)));
-    return (m & ~(1 << rng.pick(on))) | (1 << rng.pick(off));
-  };
-  const matches = rng.shuffle(range(trials).map((i) => i < Math.round(trials * 0.42)));
-  const rings: number[] = [];
-  const key: (boolean | null)[] = [];
-  for (let i = 0; i < trials + n; i++) {
-    if (i < n) {
-      let r = make();
-      for (let g = 0; g < 20 && rings.includes(r); g++) r = make();
-      rings.push(r);
-      key.push(null);
-      continue;
-    }
-    const back = rings[i - n];
-    if (matches[i - n]) rings.push(back);
-    else {
-      const lure = n > 1 && rng.chance(0.3) ? rings[i - 1] : rng.chance(Math.min(0.75, 0.2 + step * 0.1)) ? near(back) : make();
-      rings.push(lure === back ? near(back) : lure);
-    }
-    key.push(rings[i] === back);
+  const n = ringN(level);
+  const blue = level >= 11;
+  const make = (): Ring => ({ y: rng.int(0, 5), b: blue && rng.chance(0.75) ? rng.int(0, 5) : null });
+  const keep = prev && prev.n === n;
+  const intro: Ring[] = [];
+  while (!keep && intro.length < n) {
+    const r = make();
+    if (!intro.some((x) => sameRing(x, r))) intro.push(r);
   }
-  return { n, rings, key, ringMs: Math.max(1700, 2800 - step * 120) };
+  const back = keep ? [...prev.back, prev.ring].slice(-n) : intro;
+  const target = back[0];
+  let ring: Ring;
+  if (rng.chance(0.45)) ring = target;
+  else {
+    // Near misses: move one segment a step, or show the ring from the wrong number of steps back.
+    const kinds = [
+      () => ({ ...target, y: (target.y + rng.pick([1, 5])) % 6 }),
+      () => (target.b == null ? make() : { ...target, b: (target.b + rng.pick([1, 5])) % 6 }),
+      () => (n > 1 ? back[back.length - 1] : make()),
+      make,
+    ];
+    ring = rng.pick(kinds)();
+    for (let g = 0; g < 50 && sameRing(ring, target); g++) ring = make();
+  }
+  return { n, intro, back, ring, match: sameRing(ring, target) };
 }
-export function ringHits(item: RingItem, a: (boolean | null)[] | undefined): { right: number; of: number } {
-  const scored = item.key.map((k, i) => [k, a?.[i] ?? null] as const).filter(([k]) => k !== null);
-  return { right: scored.filter(([k, v]) => k === v).length, of: scored.length };
-}
-/** A block is won with at most one slip. */
-export const ringsWon = (h: { right: number; of: number }) => h.right >= h.of - 1;
 
 /* ---------- Odd One Out ---------- */
 
 export interface Glyph {
   shape: number;
-  color: number;
-  solid: boolean;
-  /** Quarter turns; always 0 for shapes that look the same turned. */
+  color: string;
+  /** Degrees. */
   rot: number;
 }
 export interface OddItem {
   cols: number;
+  /** All the same except glyphs[odd]. */
   glyphs: Glyph[];
   odd: number;
+  /** What sets the odd one apart. */
+  by: ('colour' | 'shape' | 'direction')[];
+  /** Every shape turns together at higher levels. */
+  turning: boolean;
 }
-export const GLYPHS = ['circle', 'square', 'diamond', 'triangle', 'arrow', 'corner'] as const;
-export const glyphKey = (g: Glyph) => `${g.shape}-${g.color}-${g.solid}-${g.rot}`;
-const TURNABLE = [3, 4, 5];
+/** The last four look different when turned, so only they are used for direction. */
+export const GLYPHS = ['circle', 'square', 'triangle', 'arrow', 'corner', 'flag'] as const;
+export const glyphKey = (g: Glyph) => `${g.shape}-${g.color}-${g.rot}`;
+const HUES = [348, 210, 40, 140, 265];
+const hsl = (h: number, l = 46) => `hsl(${(h + 360) % 360} 72% ${l}%)`;
 
 export function generateOdd(level: number, seed: number): OddItem {
   const rng = makeRng(seed);
-  const count = Math.min(48, 6 + level * 3);
-  const cols = count <= 9 ? 3 : count <= 16 ? 4 : count <= 30 ? 6 : 8;
-  const groups = level <= 2 ? 1 : Math.min(8, 1 + Math.floor(level / 2));
-  const glyph = (): Glyph => {
-    const shape = rng.int(0, 5);
-    return { shape, color: rng.int(0, 2), solid: level < 5 || rng.chance(0.5), rot: TURNABLE.includes(shape) && level >= 4 ? rng.int(0, 3) : 0 };
-  };
-  const tweak = (g: Glyph): Glyph => {
-    const o = { ...g };
-    const kinds = ['color', 'shape', ...(level >= 5 ? ['solid'] : []), ...(TURNABLE.includes(g.shape) && level >= 4 ? ['rot', 'rot'] : [])];
-    const k = rng.pick(kinds);
-    if (k === 'color') o.color = (o.color + rng.int(1, 2)) % 3;
-    else if (k === 'solid') o.solid = !o.solid;
-    else if (k === 'rot') o.rot = (o.rot + rng.int(1, 3)) % 4;
-    else {
-      o.shape = (o.shape + rng.int(1, 5)) % 6;
-      if (!TURNABLE.includes(o.shape)) o.rot = 0;
-    }
-    return o;
-  };
-  const kinds: Glyph[] = [glyph()];
-  // Crowd groups are themselves near-copies, so the odd one shares every feature with something.
-  for (let g = 0; kinds.length < groups && g < 200; g++) {
-    const c = rng.chance(0.7) ? tweak(rng.pick(kinds)) : glyph();
-    if (!kinds.some((k) => glyphKey(k) === glyphKey(c))) kinds.push(c);
-  }
-  let odd = tweak(rng.pick(kinds));
-  for (let g = 0; g < 200 && kinds.some((k) => glyphKey(k) === glyphKey(odd)); g++) odd = tweak(rng.pick(kinds));
-  const crowd: Glyph[] = [];
-  kinds.forEach((k) => crowd.push(k, k));
-  while (crowd.length < count - 1) crowd.push(rng.pick(kinds));
-  const mixed = rng.shuffle([...crowd.map((g) => ({ g, odd: false })), { g: odd, odd: true }]);
-  return { cols, glyphs: mixed.map((m) => m.g), odd: mixed.findIndex((m) => m.odd) };
+  const count = [6, 9, 12, 16, 20, 25, 30][Math.min(6, Math.floor((level - 1) / 8))];
+  const cols = [6, 9].includes(count) ? 3 : count === 12 || count === 16 ? 4 : count === 30 ? 6 : 5;
+  // Early levels change three things at once, middle levels two, later levels one.
+  const how = level <= 10 ? 3 : level <= 25 ? 2 : 1;
+  const by = rng.shuffle<OddItem['by'][number]>(['colour', 'shape', 'direction']).slice(0, how);
+  const shape = rng.int(2, 5);
+  const hue = rng.pick(HUES);
+  const rot = rng.int(0, 3) * 90;
+  const same: Glyph = { shape, color: hsl(hue), rot };
+  const odd: Glyph = { ...same };
+  if (by.includes('colour')) odd.color = level <= 25 ? hsl(rng.pick(HUES.filter((h) => h !== hue))) : level <= 50 ? hsl(hue + rng.pick([-1, 1]) * 38) : hsl(hue + rng.pick([-1, 1]) * 20);
+  if (by.includes('shape')) odd.shape = 2 + ((shape - 2 + rng.int(1, 3)) % 4);
+  if (by.includes('direction')) odd.rot = (rot + (level >= 46 ? rng.pick([45, 315]) : rng.int(1, 3) * 90)) % 360;
+  const at = rng.int(0, count - 1);
+  return { cols, glyphs: range(count).map((i) => (i === at ? odd : same)), odd: at, by, turning: level >= 60 };
 }
 
 /* ---------- Path Slide ---------- */
 
-/** Openings bitmask: N 1, E 2, S 4, W 8. 0 = blank tile; -1 = empty space. */
+/** Openings bitmask: N 1, E 2, S 4, W 8. 0 = plain tile; -1 = empty space. */
 export interface TilePathItem {
   size: number;
-  start: number;
-  end: number;
+  /** Cells of the two end blocks. */
+  ends: [number, number];
+  /** Blocks that never move: both ends and any grey ones. */
+  fixed: boolean[];
   board: number[];
   scramble: number;
 }
@@ -307,77 +301,83 @@ export function neighbours(size: number, i: number): number[] {
   const c = i % size;
   return DIRS.filter((d) => r + d.dr >= 0 && r + d.dr < size && c + d.dc >= 0 && c + d.dc < size).map((d) => (r + d.dr) * size + c + d.dc);
 }
-/** Cells on the route from the left entry, and whether it reaches the right-hand exit. */
-export function trace(item: Pick<TilePathItem, 'size' | 'start' | 'end'>, board: number[]): { cells: number[]; done: boolean } {
-  const { size } = item;
-  let r = item.start;
-  let c = 0;
-  let from = 8;
-  const cells: number[] = [];
-  for (let g = 0; g < size * size + 1; g++) {
-    if (r < 0 || r >= size || c < 0 || c >= size) return { cells, done: c === size && r === item.end };
-    const t = board[r * size + c];
-    if (t <= 0 || !(t & from)) return { cells, done: false };
-    cells.push(r * size + c);
-    const out = DIRS.find((d) => d.bit === (t & ~from))!;
-    r += out.dr;
-    c += out.dc;
-    from = out.opp;
+/** Cells joined to the first end so far, and whether they reach the other end. */
+export function trace(item: Pick<TilePathItem, 'size' | 'ends'>, board: number[]): { cells: number[]; done: boolean } {
+  const { size, ends } = item;
+  const cells = [ends[0]];
+  let at = ends[0];
+  let out = DIRS.find((d) => d.bit === board[at])!;
+  for (let g = 0; g < size * size; g++) {
+    const r = Math.floor(at / size) + out.dr;
+    const c = (at % size) + out.dc;
+    if (r < 0 || r >= size || c < 0 || c >= size) return { cells, done: false };
+    at = r * size + c;
+    const t = board[at];
+    if (t <= 0 || !(t & out.opp)) return { cells, done: false };
+    cells.push(at);
+    if (at === ends[1]) return { cells, done: true };
+    if (t === out.opp) return { cells, done: false };
+    out = DIRS.find((d) => d.bit === (t & ~out.opp))!;
   }
   return { cells, done: false };
 }
-export function slideTile(size: number, board: number[], i: number): number[] | null {
-  if (board[i] === -1) return null;
-  const hole = neighbours(size, i).find((j) => board[j] === -1);
-  if (hole == null) return null;
+/** Empty spaces a block can slide into. */
+export const gapsNextTo = (item: Pick<TilePathItem, 'size' | 'fixed'>, board: number[], i: number) =>
+  board[i] === -1 || item.fixed[i] ? [] : neighbours(item.size, i).filter((j) => board[j] === -1);
+export function slideTo(board: number[], from: number, to: number): number[] {
   const b = board.slice();
-  b[hole] = b[i];
-  b[i] = -1;
+  b[to] = b[from];
+  b[from] = -1;
   return b;
 }
-function randomRoute(rng: Rng, size: number, start: number, end: number, maxLen: number): number[] {
-  for (;;) {
-    const path = [start * size];
-    while (path.length <= maxLen) {
-      const cur = path[path.length - 1];
-      if (cur === end * size + size - 1) return path;
-      const next = neighbours(size, cur).filter((n) => !path.includes(n));
-      if (!next.length) break;
-      path.push(rng.pick(next));
-    }
-  }
-}
+
 export function generateTilePath(level: number, seed: number): TilePathItem {
   const rng = makeRng(seed);
-  const size = level <= 6 ? 3 : 4;
-  const holes = level <= 3 ? 2 : level <= 6 ? 1 : level <= 9 ? 2 : 1;
-  const start = rng.int(0, size - 1);
-  const end = rng.int(0, size - 1);
-  const route = randomRoute(rng, size, start, end, size * size - holes - (level <= 3 ? 2 : 1));
-  const solved: number[] = Array(size * size).fill(0);
-  route.forEach((cell, k) => {
-    const bitTo = (o: number | undefined, edge: number) =>
-      o == null ? edge : DIRS.find((d) => cell + d.dr * size + d.dc === o)!.bit;
-    solved[cell] = bitTo(route[k - 1], 8) | bitTo(route[k + 1], 2);
-  });
-  const spare = rng.shuffle(range(size * size).filter((i) => !route.includes(i)));
-  spare.forEach((i, k) => {
-    if (k < holes) solved[i] = -1;
-    else if (level >= 4 && rng.chance(0.6)) solved[i] = rng.pick([5, 10, 3, 6, 12, 9]);
-  });
-  const scramble = 2 + Math.floor(level * 1.6);
-  const item = { size, start, end };
-  for (let attempt = 0; ; attempt++) {
+  // 3×3 to start, then 4×4 with grey blocks that do not move.
+  const size = level <= 10 ? 3 : 4;
+  const gaps = level <= 4 ? 2 : level <= 10 ? 1 : level <= 24 ? 2 : 1;
+  const grey = size === 3 ? 0 : level <= 20 ? 1 : 2;
+  const cells = size * size;
+  const [lo, hi] = size === 3 ? [level <= 4 ? 3 : 4, 6] : [5, 9];
+  for (;;) {
+    const route = [rng.int(0, cells - 1)];
+    const want = rng.int(lo, hi);
+    while (route.length < want) {
+      const next = neighbours(size, route[route.length - 1]).filter((n) => !route.includes(n));
+      if (!next.length) break;
+      route.push(rng.pick(next));
+    }
+    if (route.length < want) continue;
+    const solved: number[] = Array(cells).fill(0);
+    route.forEach((cell, k) => {
+      const bit = (o: number | undefined) => (o == null ? 0 : DIRS.find((d) => cell + d.dr * size + d.dc === o && neighbours(size, cell).includes(o))!.bit);
+      solved[cell] = bit(route[k - 1]) | bit(route[k + 1]);
+    });
+    const ends: [number, number] = [route[0], route[route.length - 1]];
+    const fixed = Array(cells).fill(false);
+    fixed[ends[0]] = fixed[ends[1]] = true;
+    const spare = rng.shuffle(range(cells).filter((i) => !route.includes(i)));
+    if (spare.length < gaps + grey) continue;
+    spare.forEach((i, k) => {
+      if (k < gaps) solved[i] = -1;
+      else if (k < gaps + grey) fixed[i] = true;
+      else if (level >= 7 && rng.chance(0.6)) solved[i] = rng.pick([5, 10, 3, 6, 12, 9]);
+    });
+    const item = { size, ends, fixed };
+    const moves = Math.min(60, 3 + Math.floor(level * 0.9));
     let board = solved;
     let last = -1;
-    for (let m = 0; m < scramble + attempt; m++) {
-      const movable = range(size * size).filter((i) => i !== last && slideTile(size, board, i));
-      const i = rng.pick(movable);
-      const hole = neighbours(size, i).find((j) => board[j] === -1)!;
-      board = slideTile(size, board, i)!;
-      last = hole;
+    let made = 0;
+    for (let m = 0; m < moves; m++) {
+      const can = range(cells).filter((i) => i !== last && gapsNextTo(item, board, i).length);
+      if (!can.length) break;
+      const from = rng.pick(can);
+      const to = rng.pick(gapsNextTo(item, board, from));
+      board = slideTo(board, from, to);
+      last = to;
+      made++;
     }
-    if (!trace(item, board).done) return { ...item, board, scramble };
+    if (made >= Math.min(3, moves) && !trace(item, board).done) return { ...item, board, scramble: made };
   }
 }
 
@@ -385,6 +385,7 @@ export function generateTilePath(level: number, seed: number): TilePathItem {
 
 export interface LightItem {
   values: number[];
+  /** Circles in the order they flash; none flashes twice. */
   lit: number[];
   options: number[];
   answer: number;
@@ -392,21 +393,50 @@ export interface LightItem {
 }
 export function generateLights(level: number, seed: number): LightItem {
   const rng = makeRng(seed);
-  const circles = Math.min(9, 5 + Math.floor(level / 3));
-  const litN = Math.min(8, 2 + Math.floor((level - 1) / 2.5));
-  const hi = level <= 4 ? 9 : level <= 10 ? 15 : 25;
-  const values = range(circles).map(() => rng.int(1, hi));
-  const lit: number[] = [];
-  while (lit.length < litN) {
-    const i = rng.int(0, circles - 1);
-    if (i !== lit[lit.length - 1]) lit.push(i);
-  }
-  const total = lit.reduce((a, i) => a + values[i], 0);
+  // Six tiers, adding one more flash each time.
+  const step = Math.min(6, 1 + Math.floor((level - 1) / 8));
+  const lit = 1 + step;
+  const circles = Math.min(9, 4 + step);
+  const top = step <= 2 ? 9 : step <= 4 ? 15 : 20;
+  const values = range(circles).map(() => rng.int(1, top));
+  const order = rng.shuffle(range(circles)).slice(0, lit);
+  const total = order.reduce((a, i) => a + values[i], 0);
   const opts = new Set([total]);
-  // Typical slips: one light missed, or off by a carry.
-  const slips = rng.shuffle([...lit.map((i) => total - values[i]), total + 1, total - 1, total + 2, total - 2, total + 10]);
+  // Typical slips: one circle missed, or off by a carry.
+  const slips = rng.shuffle([...order.map((i) => total - values[i]), total + 1, total - 1, total + 2, total - 2, total + 10]);
   for (const s of slips) if (opts.size < 4 && s > 0) opts.add(s);
   for (let d = 3; opts.size < 4; d++) opts.add(total + d);
   const options = rng.shuffle([...opts]);
-  return { values, lit, options, answer: options.indexOf(total), onMs: Math.max(450, 1000 - level * 30) };
+  return { values, lit: order, options, answer: options.indexOf(total), onMs: Math.max(500, 900 - step * 60) };
+}
+
+/* ---------- Picture Slide ---------- */
+
+export interface PictureItem {
+  size: number;
+  /** board[position] = picture piece there; -1 is the gap. The missing piece is the last one. */
+  board: number[];
+  /** Seed for drawing the picture. */
+  art: number;
+  studyMs: number;
+  scramble: number;
+}
+export const pictureSolved = (board: number[]) => board.every((p, i) => p === i || (p === -1 && i === board.length - 1));
+
+export function generatePicture(level: number, seed: number): PictureItem {
+  const rng = makeRng(seed);
+  const size = level <= 12 ? 3 : 4;
+  const cells = size * size;
+  const scramble = size === 3 ? 2 + level * 2 : Math.min(90, 6 + (level - 12) * 2);
+  for (;;) {
+    let board = range(cells).map((i) => (i === cells - 1 ? -1 : i));
+    let last = -1;
+    for (let m = 0; m < scramble; m++) {
+      const gap = board.indexOf(-1);
+      const from = rng.pick(neighbours(size, gap).filter((i) => i !== last));
+      board = slideTo(board, from, gap);
+      last = gap;
+    }
+    if (!pictureSolved(board)) return { size, board, art: rng.int(1, 1e9), studyMs: 5000, scramble };
+  }
 }

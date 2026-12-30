@@ -8,6 +8,9 @@ const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 export interface SeqItem {
   shown: string[];
   answer: string;
+  /** Five choices; options[key] is the answer. */
+  options: string[];
+  key: number;
   rule: string;
   kind: string;
 }
@@ -72,13 +75,26 @@ export function generateSeq(level: number, seed: number): SeqItem {
     const all = xs.map(String);
     // Skip runs that repeat themselves or grow silly.
     if (new Set(all).size < all.length - 1 || xs.some((x) => typeof x === 'number' && Math.abs(x) > 99999)) continue;
-    return { shown: all.slice(0, -1), answer: all[all.length - 1], rule, kind };
+    const answer = all[all.length - 1];
+    const shown = all.slice(0, -1).slice(-7);
+    const options = new Set([answer]);
+    const [x, y, z] = all.slice(-4, -1).map((v) => parseNumber(v)!);
+    if (answer.includes('/')) {
+      const [n, d] = answer.split('/').map(Number);
+      const slips = rng.shuffle([[n + 1, d], [n, d + 1], [n - 1, d], [n + 1, d + 1], [n, d - 1], [n + 2, d], [n - 1, d + 1]]);
+      for (const [a, b] of slips) if (options.size < 5 && a > 0 && b > 0 && [...options].every((o) => Math.abs(parseNumber(o)! - a / b) > 1e-9)) options.add(`${a}/${b}`);
+    } else {
+      const v = Number(answer);
+      const step = Math.max(1, Math.round(Math.abs(v - z) * 0.1));
+      // Repeating the last step, or the last ratio, is the usual wrong turn.
+      const slips = rng.shuffle([z + (z - y), y !== 0 && Number.isInteger((z * z) / y) ? (z * z) / y : v + 2, y + (z - x), v + step, v - step, v + 2 * step, v - 2 * step, v + 1, v - 1, v + 10]);
+      for (const o of slips) if (options.size < 5 && Number.isInteger(o)) options.add(String(o));
+      for (let k = 3; options.size < 5; k++) options.add(String(v + k * step));
+    }
+    const mixed = rng.shuffle([...options]);
+    return { shown, answer, options: mixed, key: mixed.indexOf(answer), rule, kind };
   }
 }
-export const seqIsRight = (item: SeqItem, a: string | null | undefined) => {
-  const v = a ? parseNumber(a) : null;
-  return v != null && Math.abs(v - parseNumber(item.answer)!) < 1e-6;
-};
 
 /* ---------- Odds On ---------- */
 
@@ -236,12 +252,12 @@ const TWINS: Record<string, string> = { O: '0', '0': 'O', I: '1', '1': 'I', B: '
 const CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789';
 export function generateCode(level: number, seed: number): CodeItem {
   const rng = makeRng(seed);
-  const len = Math.min(10, 6 + Math.ceil(level / 2));
+  const len = 7;
   const twins = Object.keys(TWINS);
   const cs = range(len).map(() => (rng.chance(0.45) ? rng.pick(twins) : CHARS[rng.int(0, CHARS.length - 1)]));
   const target = cs.join('');
   const set = new Set([target]);
-  while (set.size < 5) {
+  while (set.size < 4) {
     const x = cs.slice();
     const i = rng.int(0, len - 1);
     if (rng.chance(0.35) && i < len - 1) [x[i], x[i + 1]] = [x[i + 1], x[i]];
@@ -255,21 +271,206 @@ export function generateCode(level: number, seed: number): CodeItem {
 /* ---------- Rule Flip ---------- */
 
 export interface FlipItem {
-  rule: 'arrow' | 'number' | 'opposite';
-  arrow: 'L' | 'R';
-  /** Sum shown in the middle; odd = left, even = right. */
-  text: string;
-  odd: boolean;
-  key: 'L' | 'R';
+  /** Which block is lit: the sum on top or the arrows below. */
+  lit: 'sum' | 'arrows';
+  a: number;
+  b: number;
+  op: '+' | '−';
+  /** Two rows of arrows, each a rotation in quarter turns. */
+  rows: [number[], number[]];
+  key: boolean;
 }
 export function generateFlip(level: number, seed: number): FlipItem {
   const rng = makeRng(seed);
-  const rule = rng.pick<FlipItem['rule']>(level >= 4 ? ['arrow', 'number', 'number', 'opposite'] : ['arrow', 'number']);
-  const arrow = rng.pick(['L', 'R'] as const);
-  const [a, b] = [rng.int(2, level >= 5 ? 19 : 9), rng.int(2, 9)];
-  const sum = level >= 3;
-  const n = sum ? a + b : a;
-  const odd = n % 2 === 1;
-  const flip = arrow === 'L' ? 'R' : 'L';
-  return { rule, arrow, text: sum ? `${a} + ${b}` : String(a), odd, key: rule === 'arrow' ? arrow : rule === 'opposite' ? flip : odd ? 'L' : 'R' };
+  const lit = rng.pick(['sum', 'arrows'] as const);
+  const op = level >= 2 ? rng.pick(['+', '−'] as const) : '+';
+  const b = rng.int(2, 9);
+  const a = op === '−' ? b + rng.int(1, level >= 3 ? 25 : 9) : rng.int(2, level >= 3 ? 29 : 9);
+  const n = level >= 3 ? 4 : 3;
+  const top = range(n).map(() => rng.int(0, 3));
+  const same = rng.chance(0.5);
+  const low = top.slice();
+  if (!same) low[rng.int(0, n - 1)] = (low[0] + rng.int(1, 3)) % 4;
+  if (!same && low.every((x, i) => x === top[i])) low[0] = (low[0] + 1) % 4;
+  const odd = Math.abs(op === '+' ? a + b : a - b) % 2 === 1;
+  return { lit, a, b, op, rows: [top, low], key: lit === 'sum' ? odd : low.every((x, i) => x === top[i]) };
+}
+
+/* ---------- Pin Code ---------- */
+
+export const PIN_PHASES = ['Enter the code as shown', 'Enter the code backwards', 'Enter the digits from lowest to highest'] as const;
+export const PIN_START = 3;
+export function pinTarget(code: string, phase: number): string {
+  const d = code.split('');
+  return (phase === 0 ? d : phase === 1 ? d.reverse() : d.sort()).join('');
+}
+export function makePin(seed: number, length: number): string {
+  const rng = makeRng(seed);
+  let out = '';
+  while (out.length < length) {
+    const d = String(rng.int(0, 9));
+    if (d !== out[out.length - 1]) out += d;
+  }
+  return out;
+}
+
+/* ---------- Number Box ---------- */
+
+export interface BoxItem {
+  numbers: number[];
+  target: number;
+  solution: string;
+}
+export function generateBox(level: number, seed: number): BoxItem {
+  const rng = makeRng(seed);
+  for (;;) {
+    const numbers = range(4).map(() => rng.int(1, level >= 6 ? 12 : 9));
+    let pool = numbers.map((v) => ({ v, t: String(v) }));
+    let times = 0;
+    while (pool.length > 1) {
+      const [x, y, ...rest] = rng.shuffle(pool);
+      const [hi, lo] = x.v >= y.v ? [x, y] : [y, x];
+      const ops = ['+', '−', ...(lo.v > 1 ? ['×', '×'] : []), ...(lo.v > 1 && hi.v % lo.v === 0 ? ['÷', '÷'] : [])];
+      const op = level <= 2 ? rng.pick(['+', '−', '+']) : rng.pick(ops);
+      const v = op === '+' ? hi.v + lo.v : op === '−' ? hi.v - lo.v : op === '×' ? hi.v * lo.v : hi.v / lo.v;
+      if (op === '×' || op === '÷') times++;
+      pool = [...rest, { v, t: `(${hi.t} ${op} ${lo.t})` }];
+    }
+    const { v, t } = pool[0];
+    if (v < 2 || v > (level <= 4 ? 60 : 150) || (level > 4 && !times) || numbers.includes(v)) continue;
+    return { numbers, target: v, solution: t.slice(1, -1) };
+  }
+}
+
+/* ---------- Sky Tower ---------- */
+
+export interface TowerItem {
+  /** Each tower lists block ids from the ground up. */
+  start: number[][];
+  goal: number[][];
+  best: number;
+}
+const towerKey = (t: number[][]) => t.map((x) => x.join('')).join('|');
+export function towerMoves(t: number[][]): number[][][] {
+  const out: number[][][] = [];
+  for (let a = 0; a < 3; a++)
+    for (let b = 0; b < 3; b++)
+      if (a !== b && t[a].length) {
+        const n = t.map((x) => x.slice());
+        n[b].push(n[a].pop()!);
+        out.push(n);
+      }
+  return out;
+}
+export function generateTower(level: number, seed: number): TowerItem {
+  const rng = makeRng(seed);
+  const blocks = level <= 3 ? 3 : level <= 7 ? 4 : 5;
+  const start: number[][] = [[], [], []];
+  rng.shuffle(range(blocks)).forEach((b) => start[rng.int(0, 2)].push(b));
+  const want = [2, 3, 4, 4, 5, 6, 6, 7, 8, 9][Math.min(9, level - 1)];
+  // Walk outwards one move at a time: every state found first at step d needs exactly d moves.
+  const seen = new Set([towerKey(start)]);
+  let edge = [start];
+  let d = 0;
+  while (d < want) {
+    const next: number[][][] = [];
+    for (const t of edge)
+      for (const m of towerMoves(t))
+        if (!seen.has(towerKey(m))) {
+          seen.add(towerKey(m));
+          next.push(m);
+        }
+    if (!next.length) break;
+    edge = next;
+    d++;
+  }
+  return { start, goal: rng.pick(edge), best: d };
+}
+export const towersMatch = (a: number[][], b: number[][]) => towerKey(a) === towerKey(b);
+
+/* ---------- Shape Shift ---------- */
+
+export interface ShiftItem {
+  shape: 'circle' | 'square';
+  side: 'left' | 'right';
+}
+export function generateShift(_level: number, seed: number): ShiftItem {
+  const rng = makeRng(seed);
+  return { shape: rng.pick(['circle', 'square'] as const), side: rng.pick(['left', 'right'] as const) };
+}
+
+/* ---------- Figure Out ---------- */
+
+export const FIGURE_PROPS = [
+  { name: 'Shape', values: ['circle', 'square', 'triangle', 'star'] },
+  { name: 'Colour', values: ['red', 'blue', 'green', 'orange'] },
+  { name: 'Pattern', values: ['solid', 'stripes', 'dots', 'empty'] },
+  { name: 'Size', values: ['small', 'medium', 'large'] },
+  { name: 'Border', values: ['none', 'thin', 'thick'] },
+] as const;
+export interface FigureItem {
+  /** Value index for each property in play. */
+  secret: number[];
+}
+export function generateFigure(level: number, seed: number): FigureItem {
+  const rng = makeRng(seed);
+  const n = level <= 2 ? 3 : level <= 4 ? 4 : 5;
+  return { secret: FIGURE_PROPS.slice(0, n).map((p) => rng.int(0, p.values.length - 1)) };
+}
+export const figureHits = (secret: number[], guess: number[]) => secret.filter((v, i) => v === guess[i]).length;
+
+/* ---------- Balloon Bank ---------- */
+
+export interface BalloonItem {
+  /** Pump number at which each balloon bursts. */
+  bursts: [number[], number[]];
+}
+export const BALLOON_MAX = 24;
+export const BALLOON_ROUNDS = [
+  { balloons: 30, cents: 10 },
+  { balloons: 20, cents: 20 },
+] as const;
+export function generateBalloons(_level: number, seed: number): BalloonItem {
+  const rng = makeRng(seed);
+  return { bursts: BALLOON_ROUNDS.map((r) => range(r.balloons).map(() => rng.int(1, BALLOON_MAX))) as [number[], number[]] };
+}
+/** Cents added to the bank by one balloon. */
+export function balloonResult(round: number, pumps: number, burst: boolean): number {
+  const earned = pumps * BALLOON_ROUNDS[round].cents;
+  if (!burst) return earned;
+  return round === 0 ? 0 : -Math.round(earned / 2);
+}
+
+/* ---------- Dial Stop ---------- */
+
+export interface Dial {
+  slot: number;
+  /** ms from the start. */
+  at: number;
+  /** ms for the needle to go once round; the dial then disappears. */
+  turn: number;
+  /** Coloured zone, as fractions of the turn. */
+  from: number;
+  to: number;
+}
+export const DIAL_MS = 120_000;
+export function generateDials(_level: number, seed: number): { dials: Dial[] } {
+  const rng = makeRng(seed);
+  const free = Array(6).fill(0);
+  const dials: Dial[] = [];
+  let at = 600;
+  while (at < DIAL_MS - 3500) {
+    const k = at / DIAL_MS;
+    const open = range(6).filter((s) => free[s] <= at);
+    if (open.length) {
+      const slot = rng.pick(open);
+      const turn = rng.int(Math.round(4200 - 1700 * k), Math.round(6200 - 2200 * k));
+      const width = 0.16 - 0.06 * k;
+      const from = 0.35 + rng.next() * (0.6 - width);
+      dials.push({ slot, at: Math.round(at), turn, from, to: from + width });
+      free[slot] = at + turn + 500;
+    }
+    at += rng.int(Math.round(1900 - 1100 * k), Math.round(2700 - 1500 * k));
+  }
+  return { dials };
 }

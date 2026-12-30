@@ -5,11 +5,11 @@ const INVITES: [string, string, string, string][] = [
   ['HireVue video', 'CommBank, ANZ, BHP, Telstra, Deloitte', 'Video interview', 'interview'],
   ['HireVue games', 'CommBank, ANZ, BHP, Telstra', 'HireVue games batteries', 'test'],
   ['Criteria (Cognify, Emotify)', 'KPMG, APSC, nbn, Westpac, Suncorp, V/Line', 'Cognitive + EI batteries', 'test'],
-  ['Amberjack', 'CSL, AustralianSuper', 'Work Call, then three video questions', 'drill/work-call'],
+  ['Amberjack', 'CSL, AustralianSuper', 'Most and Least, then three video questions', 'drill/most-least'],
   ['Cappfinity', 'EY, Grant Thornton, Urbis', 'Work Call', 'drill/work-call'],
   ['SHL or Talent Q', 'Macquarie', 'Data Desk, Pattern Grid, Logic Room', 'drill/data-desk'],
   ['Aon (cut-e)', 'Griffith University', 'Switch Box, Grid Gap', 'drill/switch-box'],
-  ['Optiver portal', 'Optiver', 'Next Number, Odds On, Quick 80', 'drill/next-number'],
+  ['Optiver portal', 'Optiver', 'Maths tests and Zap-N batteries', 'test'],
 ];
 
 export function Home() {
@@ -64,7 +64,7 @@ export function Home() {
         <h2>Daily drill (20 min)</h2>
         <ol>
           <li>5 min maths: Number Pick, Token Tally or Bubble Sums</li>
-          <li>5 min memory or spatial: Digit Recall, Ring Back or Shape Spin</li>
+          <li>5 min memory or spatial: Shape Spin, Digit Recall or Ring Back</li>
           <li>One problem-solving game (Turn &amp; Copy, Pack It or Slide Path), rotating daily</li>
           <li>One verbal, EI or judgement game (Red Pen, Face Match, Feeling Forecast, Best Response or Work Call), rotating daily</li>
         </ol>

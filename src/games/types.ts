@@ -20,6 +20,9 @@ export type GameId =
   | 'odd-one-out'
   | 'path-slide'
   | 'light-sum'
+  | 'picture-slide'
+  | 'face-name'
+  | 'red-dot'
   // reasoning tests
   | 'data-desk'
   | 'pattern-grid'
@@ -32,8 +35,16 @@ export type GameId =
   | 'quick-80'
   | 'code-match'
   | 'rule-flip'
+  | 'pin-code'
+  | 'number-box'
+  | 'sky-tower'
+  | 'shape-shift'
+  | 'figure-out'
+  | 'balloon-bank'
+  | 'dial-stop'
   // workplace judgement
-  | 'work-call';
+  | 'work-call'
+  | 'most-least';
 
 /** Score-report sections, mirroring the real report's sub-scores. */
 export type Section =
@@ -74,10 +85,14 @@ export interface GameConfig {
   openEnded?: boolean;
   maxLevel: number;
   /**
-   * Adaptive ladder in every mode: a right answer moves up a level, a wrong one moves down.
+   * Adaptive ladder in every mode: a right answer moves up two levels, a wrong one or a timeout moves down one.
    * Timed and test runs then score the highest level won, not the number of items finished.
    */
   ladder?: boolean;
+  /** Ladder games: seconds allowed for one item at this level. */
+  levelSeconds?(level: number): number;
+  /** Timed and test runs: skipped items come round again once, after the last one. */
+  revisit?: boolean;
 }
 
 export interface Outcome {
@@ -102,6 +117,8 @@ export interface ViewProps<I, A> {
   feedback: boolean;
   /** The runner is paused on this answered item until "Next": show the explanation. */
   review: boolean;
+  /** Stop the clocks while something is being shown to memorise (true), then start them again (false). */
+  hold: (on: boolean) => void;
 }
 
 export interface ReviewProps<I, A> {
@@ -122,6 +139,10 @@ export interface GameModule<I = any, A = any> {
   howTo: string[];
   config: GameConfig;
   generate(level: number, seed: number): I;
+  /** For streams, where an item depends on the one before it. Used in place of generate after the first item. */
+  follow?(level: number, seed: number, prev: I): I;
+  /** True for an answer that means "skip". */
+  isSkip?(answer: A | undefined): boolean;
   View: ComponentType<ViewProps<I, A>>;
   score(item: I, answer: A | undefined, ms: number, timedOut: boolean): Outcome;
   /** Short text for the item log. */

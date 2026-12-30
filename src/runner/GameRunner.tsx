@@ -61,9 +61,14 @@ export function GameRunner(props: RunnerProps) {
     answered: false,
     ended: false,
     pending: 0 as number,
+    heldAt: null as number | null,
+    skipped: [] as { level: number; seed: number; item: unknown }[],
+    second: false,
   }).current;
 
   const [cur, setCur] = useState<Current | null>(null);
+  const curRef = useRef<Current | null>(null);
+  curRef.current = cur;
   const [reveal, setReveal] = useState<Outcome | null>(null);
   const [waitNext, setWaitNext] = useState(false);
   const [askQuit, setAskQuit] = useState(false);
@@ -71,6 +76,7 @@ export function GameRunner(props: RunnerProps) {
 
   function perItemMs(round: number): number | null {
     if (tutorial) return null;
+    if (cfg.levelSeconds) return cfg.levelSeconds(run.level) * 1000;
     const p = cfg.perRoundSeconds;
     if (p == null) {
       if (mode === 'drill' && cfg.totalSeconds && !cfg.openEnded) return (cfg.totalSeconds / cfg.rounds) * 1000;
@@ -90,10 +96,25 @@ export function GameRunner(props: RunnerProps) {
     return Math.min(cfg.maxLevel, 1 + Math.floor((round * cfg.maxLevel) / cfg.rounds));
   }
 
-  function startItem(round: number) {
-    const level = levelFor(round);
-    const seed = mixSeed(run.seed, round);
-    const item = game.generate(level, seed);
+  function hold(on: boolean) {
+    if (on === (run.heldAt != null) || run.ended) return;
+    if (on) run.heldAt = Date.now();
+    else {
+      const d = Date.now() - run.heldAt!;
+      run.heldAt = null;
+      run.itemStart += d;
+      if (run.itemDeadline != null) run.itemDeadline += d;
+      if (run.totalDeadline != null) run.totalDeadline += d;
+    }
+  }
+
+  function startItem(round: number, again?: { level: number; seed: number; item: unknown }) {
+    const level = again?.level ?? levelFor(round);
+    const seed = again?.seed ?? mixSeed(run.seed, round);
+    const prev = curRef.current?.item;
+    const item = again?.item ?? (game.follow && prev !== undefined ? game.follow(level, seed, prev) : game.generate(level, seed));
+    run.second = !!again;
+    run.heldAt = null;
     run.round = round;
     run.itemStart = Date.now();
     const per = perItemMs(round);
@@ -143,8 +164,14 @@ export function GameRunner(props: RunnerProps) {
   function next() {
     if (run.ended) return;
     const r = run.round + 1;
-    if (r >= roundsLimit || (run.totalDeadline != null && Date.now() >= run.totalDeadline)) {
+    if (run.totalDeadline != null && Date.now() >= run.totalDeadline) {
       end();
+      return;
+    }
+    if (r >= roundsLimit) {
+      const again = run.skipped.shift();
+      if (again) startItem(r, again);
+      else end();
       return;
     }
     startItem(r);
@@ -154,6 +181,11 @@ export function GameRunner(props: RunnerProps) {
     if (run.answered || run.ended || !curRef.current) return;
     run.answered = true;
     const c = curRef.current;
+    if (cfg.revisit && (mode === 'timed' || mode === 'test') && !run.second && !timedOut && game.isSkip?.(answer)) {
+      run.skipped.push({ level: c.level, seed: c.seed, item: c.item });
+      run.pending = window.setTimeout(next, 120);
+      return;
+    }
     const ms = Date.now() - run.itemStart;
     const outcome: Outcome = { ...game.score(c.item, answer, ms, timedOut) };
     run.streak = outcome.correct ? run.streak + 1 : 0;
@@ -191,7 +223,7 @@ export function GameRunner(props: RunnerProps) {
     if (cfg.ladder) {
       if (outcome.correct) run.peak = Math.max(run.peak, c.level);
       run.score = run.peak;
-      if (!tutorial) run.level = Math.max(1, Math.min(cfg.maxLevel, run.level + (outcome.correct ? 1 : -1)));
+      if (!tutorial) run.level = Math.max(1, Math.min(cfg.maxLevel, run.level + (outcome.correct ? 2 : -1)));
     } else if (mode === 'drill') {
       // Adaptive: 3 right in a row -> harder; 2 wrong in a row -> easier.
       run.recent.push(outcome.correct);
@@ -222,8 +254,6 @@ export function GameRunner(props: RunnerProps) {
     }
   }
 
-  const curRef = useRef<Current | null>(null);
-  curRef.current = cur;
   const fns = useRef({ finishItem, next, end });
   fns.current = { finishItem, next, end };
 
@@ -233,7 +263,7 @@ export function GameRunner(props: RunnerProps) {
       startItem(0);
     }
     const id = window.setInterval(() => {
-      if (run.ended) return;
+      if (run.ended || run.heldAt != null) return;
       const now = Date.now();
       if (!run.answered && run.itemDeadline != null && now >= run.itemDeadline) {
         fns.current.finishItem(run.partial, true);
@@ -254,14 +284,15 @@ export function GameRunner(props: RunnerProps) {
 
   if (!cur) return null;
   const View = game.View;
-  const now = Date.now();
+  const now = run.heldAt ?? Date.now();
   const itemLeft = run.itemDeadline != null && !run.answered ? Math.max(0, run.itemDeadline - now) : null;
   const itemTotal = perItemMs(cur.round);
   const totalLeft = run.totalDeadline != null ? Math.max(0, run.totalDeadline - now) : null;
   const showScore = feedbackOn && !tutorial;
 
   let roundLabel: string;
-  if (tutorial) roundLabel = `Practice ${cur.round + 1} of ${tutorialRounds}`;
+  if (run.second) roundLabel = `Skipped question, ${run.skipped.length} more after this`;
+  else if (tutorial) roundLabel = `Practice ${cur.round + 1} of ${tutorialRounds}`;
   else if (cfg.ladder) roundLabel = `Level ${cur.level}`;
   else if (mode === 'drill') roundLabel = `Item ${cur.round + 1} · level ${cur.level}`;
   else if (cfg.openEnded) roundLabel = `Puzzle ${cur.round + 1}`;
@@ -315,7 +346,7 @@ export function GameRunner(props: RunnerProps) {
       <div className="timer-track" aria-hidden>
         {itemLeft != null && itemTotal ? (
           <div
-            className={'timer-fill' + (itemLeft / itemTotal < 0.25 ? ' timer-low' : '')}
+            className={'timer-fill' + (cfg.ladder ? ' timer-level' : '') + (itemLeft / itemTotal < 0.25 ? ' timer-low' : '')}
             style={{ width: `${(itemLeft / itemTotal) * 100}%` }}
           />
         ) : null}
@@ -336,6 +367,7 @@ export function GameRunner(props: RunnerProps) {
           practice={tutorial}
           feedback={feedbackOn}
           review={waitNext}
+          hold={hold}
         />
       </div>
       {waitNext && (

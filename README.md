@@ -44,24 +44,27 @@ Never commit face photos. Imported photos live only in the browser that imported
 | Face Match | perceiving emotions | Perceiving | 30 items × 3 s, does the word match the face? |
 | Feeling Forecast | understanding emotions | Understanding | 20 items × 20 s, how will this person feel? |
 | Best Response | managing emotions | Managing | 15 items × 30 s, most effective response |
-| Number Pick | mental arithmetic | Interview platform | 3 min ladder, pick tiles that make the target |
-| Shape Spin | mental rotation | Interview platform | 3.3 min ladder, find the same pattern turned |
-| Digit Recall | working memory | Interview platform | 3 min ladder, forwards and backwards |
-| Ring Back | n-back memory | Interview platform | 3 min ladder, 1- to 3-back |
-| Odd One Out | visual search | Interview platform | 3 min ladder |
-| Path Slide | spatial planning | Interview platform | 5 min ladder, sliding-tile path |
-| Light Sum | running totals | Interview platform | 3 min ladder |
-| Work Call | situational judgement | Workplace | 12 scenarios, rank four responses, untimed |
+| Number Pick | mental arithmetic | Interview platform | 3 min, levels 1-100, 25 s a level |
+| Shape Spin | mental rotation | Interview platform | 3.3 min, 15-20 s a level |
+| Digit Recall | working memory | Interview platform | 3 min, 12 s a level, backwards from level 31 |
+| Ring Back | n-back memory | Interview platform | 3 min, 4 s a ring, 2-back from level 21 |
+| Odd One Out | visual search | Interview platform | 3 min, 6 to 30 shapes |
+| Path Slide | spatial planning | Interview platform | 5 min, 3×3 to 4×4 sliding path |
+| Light Sum | order and running total | Interview platform | 3 min |
+| Picture Slide | visual memory | Interview platform | 7 min, sliding picture puzzle |
+| Face Name | emotion recognition | Interview platform | 40 faces × 6 s, eight labels |
+| Red Dot | impulse control | Interview platform | 2 min go/no-go |
+| Most and Least | situational judgement | Workplace | 12 scenarios, mark most and least effective |
+| Work Call | situational judgement | Workplace | 12 scenarios, rank four responses |
 | Data Desk | tables, percentages, GST | Reasoning | 12 questions × 75 s |
 | Pattern Grid | abstract matrices | Reasoning | 15 grids × 40 s |
 | Logic Room | ordering, truth, syllogisms | Reasoning | 10 puzzles × 90 s |
 | Switch Box | deductive codes | Reasoning | 6 min open-ended |
 | Grid Gap | Latin squares | Reasoning | 6 min open-ended |
-| Next Number | sequences | Trading | 26 in 25 min, +1/−1/skip |
-| Odds On | probability, expected value | Trading | 30 × 90 s, pick the closest, +1/−1/skip |
-| Quick 80 | arithmetic | Trading | 80 in 8 min |
-| Code Match | visual comparison | Trading | 30 rounds, speeding up |
-| Rule Flip | task switching | Trading | 40 rounds, speeding up |
+| Next Number | sequences | Trading | 26 in 25 min, five options, +1/−1/skip and return |
+| Odds On | probability, expected value | Trading | 20 × 90 s, pick the closest, +1/−1/skip |
+| Quick 80 | arithmetic | Trading | 80 in 8 min, no skipping |
+| Balloon Bank, Sky Tower, Shape Shift, Code Match, Pin Code, Number Box, Figure Out, Rule Flip, Dial Stop | nine short games | Trading | see each game's page |
 | Basics 40 / 8-minute | maths, grammar, spelling, meaning | Basic skills | 40 questions in 20 min / 16 in 8 min |
 
 Every timer, round count and level ramp is a config value in that game's `index.tsx` (`config`,
@@ -75,7 +78,7 @@ Every timer, round count and level ramp is a config value in that game's `index.
   required tutorial, then one timed run. No pause, no score or right/wrong during the cognitive games.
   Ends in a score report with section bars.
 
-- **Ladder games** (`config.ladder`): a right answer goes up a level, a wrong one goes down, in every mode. The score is
+- **Ladder games** (`config.ladder`): a right answer goes up two levels, a wrong one or a timeout goes down one, in every mode. The score is
   the highest level won.
 - **Video interview**: prep timer, automatic recording, limited takes, playback and a self-check for each answer. Video
   stays in memory and is dropped when you leave the page. The optional transcript uses the browser's speech recognition,

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import * as R from '../games/reasoning/gen';
 import * as T from '../games/trading/gen';
-import { generateWork, pairsRight } from '../games/workplace';
+import { generateWork, mostLeast, pairsRight } from '../games/workplace';
 import work from '../data/work-call.json';
 import { CHECKS, draw, fillEmployer, QUESTIONS, SETS, speechStats } from '../interview/questions';
 import { GAME_LIST, GAMES } from '../games';
@@ -134,16 +134,17 @@ describe('reasoning tests', () => {
 });
 
 describe('trading-firm tests', () => {
-  it('Next Number: reads answers, and the answer is a number', () => {
+  it('Next Number: five different options, one of them the answer, 5 to 7 terms shown', () => {
     expect(T.parseNumber('3/4')).toBe(0.75);
     expect(T.parseNumber('−12')).toBe(-12);
-    expect(T.parseNumber('1,024')).toBe(1024);
     expect(T.parseNumber('abc')).toBeNull();
     each(5, 400, (l, s) => {
       const it = T.generateSeq(l, s);
       expect(it.shown.length).toBeGreaterThanOrEqual(5);
-      expect(T.seqIsRight(it, it.answer)).toBe(true);
-      expect(T.seqIsRight(it, '')).toBe(false);
+      expect(it.shown.length).toBeLessThanOrEqual(7);
+      expect(it.options.length).toBe(5);
+      expect(new Set(it.options.map((o) => T.parseNumber(o)!.toFixed(6))).size).toBe(5);
+      expect(it.options[it.key]).toBe(it.answer);
     });
   });
 
@@ -195,12 +196,72 @@ describe('trading-firm tests', () => {
   it('Code Match and Rule Flip are keyed correctly', () =>
     each(8, 200, (l, s) => {
       const c = T.generateCode(l, s);
+      expect(c.target.length).toBe(7);
       expect(c.options.filter((o) => o === c.target)).toEqual([c.options[c.answer]]);
-      expect(new Set(c.options).size).toBe(5);
-      const f = T.generateFlip(Math.min(5, l), s);
-      const sum = f.text.split(' + ').map(Number).reduce((a, b) => a + b, 0);
-      expect(f.key).toBe(f.rule === 'number' ? (sum % 2 ? 'L' : 'R') : f.rule === 'arrow' ? f.arrow : f.arrow === 'L' ? 'R' : 'L');
+      expect(new Set(c.options).size).toBe(4);
+      const f = T.generateFlip(Math.min(4, l), s);
+      const v = f.op === '+' ? f.a + f.b : f.a - f.b;
+      expect(v).toBeGreaterThan(0);
+      expect(f.key).toBe(f.lit === 'sum' ? v % 2 === 1 : f.rows[0].join() === f.rows[1].join());
     }));
+
+  it('Pin Code: forwards, backwards, sorted', () => {
+    expect([0, 1, 2].map((p) => T.pinTarget('4938', p))).toEqual(['4938', '8394', '3489']);
+    expect(T.makePin(5, 6)).toMatch(/^\d{6}$/);
+  });
+
+  it('Number Box: the listed solution uses all four numbers and hits the target', () =>
+    each(10, 60, (l, s) => {
+      const it = T.generateBox(l, s);
+      expect(it.solution.match(/\d+/g)!.map(Number).sort()).toEqual(it.numbers.slice().sort());
+      const js = it.solution.replace(/−/g, '-').replace(/×/g, '*').replace(/÷/g, '/');
+      expect(js).toMatch(/^[\d ()+*/-]+$/);
+      expect(new Function(`return ${js}`)()).toBe(it.target);
+    }));
+
+  it('Sky Tower: the stated best is truly the fewest moves', () => {
+    for (let l = 1; l <= 10; l++)
+      for (const s of seeds(4)) {
+        const it = T.generateTower(l, s);
+        const dist = new Map([[JSON.stringify(it.start), 0]]);
+        const queue = [it.start];
+        let found = -1;
+        while (queue.length && found < 0) {
+          const t = queue.shift()!;
+          const d = dist.get(JSON.stringify(t))!;
+          if (T.towersMatch(t, it.goal)) found = d;
+          for (const m of T.towerMoves(t)) {
+            const k = JSON.stringify(m);
+            if (!dist.has(k)) {
+              dist.set(k, d + 1);
+              queue.push(m);
+            }
+          }
+        }
+        expect(found).toBe(it.best);
+        expect(it.best).toBeGreaterThanOrEqual(2);
+      }
+  });
+
+  it('Figure Out, Balloon Bank and Dial Stop follow their rules', () => {
+    expect(T.figureHits([1, 2, 3], [1, 0, 3])).toBe(2);
+    expect(T.balloonResult(0, 8, false)).toBe(80);
+    expect(T.balloonResult(0, 8, true)).toBe(0);
+    expect(T.balloonResult(1, 8, false)).toBe(160);
+    expect(T.balloonResult(1, 8, true)).toBe(-80);
+    for (const s of seeds(10)) {
+      expect(T.generateBalloons(1, s).bursts.map((b) => b.length)).toEqual([30, 20]);
+      const { dials } = T.generateDials(1, s);
+      expect(dials.length).toBeGreaterThan(30);
+      dials.forEach((d, i) => {
+        expect(d.from).toBeGreaterThan(0.3);
+        expect(d.to).toBeLessThan(1);
+        expect(d.at + d.turn).toBeLessThan(T.DIAL_MS + 2000);
+        // One dial at a time in each place.
+        dials.slice(i + 1).filter((e) => e.slot === d.slot).forEach((e) => expect(e.at).toBeGreaterThanOrEqual(d.at + d.turn));
+      });
+    }
+  });
 });
 
 describe('workplace judgement and interviews', () => {
@@ -217,6 +278,13 @@ describe('workplace judgement and interviews', () => {
     expect(pairsRight(it, best)).toBe(6);
     expect(pairsRight(it, best.slice().reverse())).toBe(0);
     expect(pairsRight(it, best.slice(0, 2))).toBe(0);
+  });
+  it('Most and Least: a point for each end', () => {
+    const it = generateWork(1, 4);
+    const at = (r: number) => it.rank.indexOf(r);
+    expect(mostLeast.score(it, { most: at(0), least: at(3) }, 0, false)).toMatchObject({ points: 2, correct: true });
+    expect(mostLeast.score(it, { most: at(0), least: at(2) }, 0, false)).toMatchObject({ points: 1, correct: false });
+    expect(mostLeast.score(it, undefined, 0, false).points).toBe(0);
   });
   it('every interview set can be drawn without repeats', () => {
     for (const s of SETS)
@@ -236,8 +304,8 @@ describe('workplace judgement and interviews', () => {
     expect(Object.fromEntries(s.fillers)).toEqual({ um: 2, basically: 1, 'you know': 1 });
   });
   it('every game and battery is wired up', () => {
-    expect(GAME_LIST.length).toBe(29);
-    expect(new Set(GAME_LIST.map((g) => g.id)).size).toBe(29);
+    expect(GAME_LIST.length).toBe(40);
+    expect(new Set(GAME_LIST.map((g) => g.id)).size).toBe(40);
     BATTERIES.forEach((b) => b.games.forEach((g) => expect(GAMES[g]).toBeTruthy()));
     for (const g of GAME_LIST) for (const s of seeds(3)) {
       const item = g.generate(1, s);

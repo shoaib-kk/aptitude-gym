@@ -8,18 +8,21 @@ import { redPen } from './red-pen';
 import { faceMatch } from './emotion/faces';
 import { feelingForecast, bestResponse } from './emotion/scenarios';
 import { basics40, basics8 } from './basic';
-import { digitRecall, lightSum, numberPick, oddOneOut, pathSlide, ringBack, shapeSpin } from './platform';
+import { digitRecall, faceName, lightSum, numberPick, oddOneOut, pathSlide, pictureSlide, redDot, ringBack, shapeSpin } from './platform';
 import { dataDesk, gridGap, logicRoom, patternGrid, switchBox } from './reasoning';
-import { codeMatch, nextNumber, oddsOn, quick80, ruleFlip } from './trading';
-import { workCall } from './workplace';
+import {
+  balloonBank, codeMatch, dialStop, figureOut, nextNumber, numberBox, oddsOn, pinCode, quick80, ruleFlip, shapeShift, skyTower,
+} from './trading';
+import { mostLeast, workCall } from './workplace';
 
 export const GAME_LIST: GameModule[] = [
-  numberPick, shapeSpin, digitRecall, ringBack, oddOneOut, pathSlide, lightSum,
+  numberPick, shapeSpin, digitRecall, ringBack, oddOneOut, pathSlide, pictureSlide, lightSum, faceName, redDot,
   tokenTally, bubbleSums, turnCopy, packIt, slidePath, redPen,
   faceMatch, feelingForecast, bestResponse,
-  workCall,
+  mostLeast, workCall,
   dataDesk, patternGrid, logicRoom, switchBox, gridGap,
-  nextNumber, oddsOn, quick80, codeMatch, ruleFlip,
+  nextNumber, oddsOn, quick80,
+  balloonBank, skyTower, shapeShift, codeMatch, pinCode, numberBox, figureOut, ruleFlip, dialStop,
   basics40, basics8,
 ];
 

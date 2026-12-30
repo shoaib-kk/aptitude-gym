@@ -7,7 +7,8 @@ import { go } from '../lib/router';
 
 export function configSummary(cfg: GameConfig): string {
   const p = cfg.perRoundSeconds;
-  if (cfg.ladder && cfg.totalSeconds) return `${cfg.totalSeconds / 60} min, climb as high as you can`;
+  if (cfg.ladder && cfg.totalSeconds) return `${+(cfg.totalSeconds / 60).toFixed(1)} min, levels 1 to ${cfg.maxLevel}`;
+  if (cfg.rounds === 1 && !p) return 'one full game';
   if (cfg.openEnded && cfg.totalSeconds) return `${cfg.totalSeconds / 60} min, as many as you can`;
   if (typeof p === 'number') return `${cfg.rounds} rounds × ${p} s`;
   if (Array.isArray(p)) return `${cfg.rounds} rounds in ${Math.round(p.reduce((a, b) => a + b, 0) / 60)} min`;
@@ -140,7 +141,7 @@ function GameDrill({ game }: { game: GameModule }) {
           <label className="row gap-s">
             from level
             <select value={level} onChange={(e) => setLevel(Number(e.target.value))}>
-              {Array.from({ length: game.config.maxLevel }, (_, i) => i + 1).map((l) => (
+              {Array.from({ length: game.config.maxLevel }, (_, i) => i + 1).filter((l) => !game.config.ladder || l % 10 === 1).map((l) => (
                 <option key={l} value={l}>
                   {l}
                 </option>
