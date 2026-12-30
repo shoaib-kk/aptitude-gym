@@ -46,7 +46,8 @@ export function ScoreReport({
 
   const pct = (r: RunResult) => st[r.runId]?.percentile ?? null;
   const acc = (r: RunResult) => (r.items.length ? Math.round((r.correct / r.items.length) * 100) : 0);
-  const bySection = (s: Section) => results.filter((r) => GAMES[r.gameId].section === s);
+  const bySection = (s: Section) => results.filter((r) => GAMES[r.gameId].section === s && !GAMES[r.gameId].unscored);
+  const unscored = results.filter((r) => GAMES[r.gameId].unscored);
   const anyPct = results.some((r) => pct(r) != null);
 
   return (
@@ -123,6 +124,13 @@ export function ScoreReport({
           </div>
         );
       })}
+      {unscored.map((r) => (
+        <div className="card" key={r.runId}>
+          <h2 style={{ marginTop: 0 }}>{GAMES[r.gameId].name}</h2>
+          <p className="muted small">No right answers, so this has no score.</p>
+          <ItemReview game={GAMES[r.gameId]} items={r.items} />
+        </div>
+      ))}
     </div>
   );
 }

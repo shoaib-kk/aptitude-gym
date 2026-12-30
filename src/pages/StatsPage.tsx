@@ -9,7 +9,7 @@ import { RateBar, seqFill, TrendChart } from './Charts';
 
 const RECENT = 100;
 /** Games whose items carry a topic worth breaking down. */
-const WITH_TOPICS: GameId[] = ['number-pick', 'shape-spin', 'digit-recall', 'ring-back', 'odd-one-out', 'light-sum', 'face-name', 'shape-shift', 'data-desk', 'logic-room', 'work-call', 'next-number', 'odds-on', 'quick-80', 'rule-flip'];
+const WITH_TOPICS: GameId[] = ['number-pick', 'shape-spin', 'digit-recall', 'ring-back', 'odd-one-out', 'light-sum', 'face-name', 'shape-shift', 'data-desk', 'fine-print', 'logic-room', 'work-call', 'next-number', 'odds-on', 'quick-80', 'rule-flip'];
 const fmtDate = (t: number) => new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 
 interface GameStats {
@@ -249,7 +249,7 @@ export function StatsPage() {
 
   const stats = useMemo<GameStats[]>(() => {
     if (!runs) return [];
-    return GAME_LIST.map((g) => {
+    return GAME_LIST.filter((g) => !g.unscored).map((g) => {
       const gi = items.filter((i) => i.gameId === g.id).sort((a, b) => a.ts - b.ts);
       const recent = gi.slice(-RECENT);
       return {

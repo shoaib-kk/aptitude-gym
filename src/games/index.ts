@@ -13,17 +13,19 @@ import { dataDesk, gridGap, logicRoom, patternGrid, switchBox } from './reasonin
 import {
   balloonBank, codeMatch, dialStop, figureOut, nextNumber, numberBox, oddsOn, pinCode, quick80, ruleFlip, shapeShift, skyTower,
 } from './trading';
+import { twoWays } from './workplace/two-ways';
+import { finePrint } from './reasoning/fine-print';
 import { mostLeast, workCall } from './workplace';
 
 export const GAME_LIST: GameModule[] = [
-  numberPick, shapeSpin, digitRecall, ringBack, oddOneOut, pathSlide, pictureSlide, lightSum, faceName, redDot,
+  numberPick, shapeSpin, digitRecall, ringBack, oddOneOut, pathSlide, pictureSlide, lightSum, faceName, redDot, twoWays,
   tokenTally, bubbleSums, turnCopy, packIt, slidePath, redPen,
   faceMatch, feelingForecast, bestResponse,
   mostLeast, workCall,
-  dataDesk, patternGrid, logicRoom, switchBox, gridGap,
+  dataDesk, finePrint, patternGrid, logicRoom, switchBox, gridGap,
+  basics40, basics8,
   nextNumber, oddsOn, quick80,
   balloonBank, skyTower, shapeShift, codeMatch, pinCode, numberBox, figureOut, ruleFlip, dialStop,
-  basics40, basics8,
 ];
 
 export const GAMES = Object.fromEntries(GAME_LIST.map((g) => [g.id, g])) as Record<GameId, GameModule>;

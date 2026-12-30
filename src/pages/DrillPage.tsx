@@ -17,7 +17,7 @@ export function configSummary(cfg: GameConfig): string {
 }
 
 export function GameList() {
-  const families = ['platform', 'cognitive', 'emotional', 'workplace', 'reasoning', 'trading', 'basic'] as const;
+  const families = ['platform', 'workplace', 'reasoning', 'cognitive', 'emotional', 'basic', 'trading'] as const;
   return (
     <div className="page">
       <h1>Drill</h1>

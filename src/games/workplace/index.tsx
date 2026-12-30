@@ -193,7 +193,7 @@ export const mostLeast: GameModule<WorkItem, EndsAnswer> = {
     'There is no countdown, but the real one records how long you take. Aim for about a minute each.',
     'Read the employer’s values page before a real one: the best answer is judged against those.',
   ],
-  seenAt: 'Amberjack (CSL, AustralianSuper).',
+  seenAt: 'NAB, CSL and AustralianSuper (Amberjack).',
   fidelityNote:
     'A guide describes 12 of these, then 10 emails to answer and video questions. The emails are not here yet. The key is our own judgement, with reasons given, so close calls can go the other way.',
   config: { rounds: 12, maxLevel: 3 },

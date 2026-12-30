@@ -23,12 +23,14 @@ export type GameId =
   | 'picture-slide'
   | 'face-name'
   | 'red-dot'
+  | 'two-ways'
   // reasoning tests
   | 'data-desk'
   | 'pattern-grid'
   | 'logic-room'
   | 'switch-box'
   | 'grid-gap'
+  | 'fine-print'
   // trading-firm tests
   | 'next-number'
   | 'odds-on'
@@ -141,6 +143,8 @@ export interface GameModule<I = any, A = any> {
   generate(level: number, seed: number): I;
   /** For streams, where an item depends on the one before it. Used in place of generate after the first item. */
   follow?(level: number, seed: number, prev: I): I;
+  /** No right answers: results show only the review, never accuracy or a percentile. */
+  unscored?: boolean;
   /** True for an answer that means "skip". */
   isSkip?(answer: A | undefined): boolean;
   View: ComponentType<ViewProps<I, A>>;

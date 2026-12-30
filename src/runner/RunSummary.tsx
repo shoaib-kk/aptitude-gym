@@ -68,7 +68,7 @@ export function RunSummary({
   onBack: () => void;
 }) {
   const [st, setSt] = useState<Standing | null>(null);
-  const [showReview, setShowReview] = useState(false);
+  const [showReview, setShowReview] = useState(!!game.unscored);
   const scored = SCORED_MODES.includes(result.mode);
   useEffect(() => {
     if (scored) void standing(game.id, result.score, [result.runId]).then(setSt);
@@ -79,6 +79,9 @@ export function RunSummary({
   return (
     <div className="summary card">
       <h2>{game.name}: results</h2>
+      {game.unscored ? (
+        <p className="muted">No right answers, so this has no score. You answered {result.score}.</p>
+      ) : (
       <div className="summary-stats">
         <div className="stat">
           <div className="stat-value">{result.score}</div>
@@ -95,7 +98,8 @@ export function RunSummary({
           <div className="stat-label">average per item</div>
         </div>
       </div>
-      {scored ? (
+      )}
+      {game.unscored ? null : scored ? (
         <p>
           <StandingBadge s={st} />
         </p>

@@ -37,8 +37,8 @@ export function App() {
       <main>
         {top === '' && <Home />}
         {top === 'drill' && <DrillPage gameId={route[1]} />}
-        {top === 'test' && <TestPage />}
-        {top === 'interview' && <InterviewPage />}
+        {top === 'test' && <TestPage key={route[1]} pick={route[1]} />}
+        {top === 'interview' && <InterviewPage key={route[1]} pick={route[1]} />}
         {top === 'stats' && <StatsPage />}
         {top === 'notes' && <Notes />}
         {top === 'faces' && <FacesPage />}

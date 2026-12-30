@@ -56,6 +56,8 @@ Never commit face photos. Imported photos live only in the browser that imported
 | Red Dot | impulse control | Interview platform | 2 min go/no-go |
 | Most and Least | situational judgement | Workplace | 12 scenarios, mark most and least effective |
 | Work Call | situational judgement | Workplace | 12 scenarios, rank four responses |
+| Two Ways | work-style choices | Interview platform | 50 forced choices in 5 min, no right answers |
+| Fine Print | verbal reasoning | Reasoning | 16 statements × 45 s, true / false / cannot say |
 | Data Desk | tables, percentages, GST | Reasoning | 12 questions × 75 s |
 | Pattern Grid | abstract matrices | Reasoning | 15 grids × 40 s |
 | Logic Room | ordering, truth, syllogisms | Reasoning | 10 puzzles × 90 s |

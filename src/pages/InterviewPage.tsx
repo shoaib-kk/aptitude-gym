@@ -59,12 +59,13 @@ function LiveVideo({ stream }: { stream: MediaStream | null }) {
   return stream ? <video ref={ref} autoPlay muted playsInline className="iv-video mirror" /> : <div className="iv-video iv-off">Camera off: say your answer out loud</div>;
 }
 
-export function InterviewPage() {
-  const [set, setSet] = useState<InterviewSet>(SETS[0]);
-  const [employer, setEmployer] = useState(SETS[0].employer);
-  const [prep, setPrep] = useState(SETS[0].prep);
-  const [answer, setAnswer] = useState(SETS[0].answer);
-  const [takesAllowed, setTakesAllowed] = useState(SETS[0].takes);
+export function InterviewPage({ pick }: { pick?: string }) {
+  const first = SETS.find((s) => s.id === pick) ?? SETS[0];
+  const [set, setSet] = useState<InterviewSet>(first);
+  const [employer, setEmployer] = useState(first.employer);
+  const [prep, setPrep] = useState(first.prep);
+  const [answer, setAnswer] = useState(first.answer);
+  const [takesAllowed, setTakesAllowed] = useState(first.takes);
   const [wantTranscript, setWantTranscript] = useState(false);
   const [phase, setPhase] = useState<Phase>({ k: 'setup' });
   const [questions, setQuestions] = useState<Question[]>([]);
@@ -439,7 +440,13 @@ export function InterviewPage() {
         <div>
           {phase.k === 'prep' && (
             <div key={`p${phase.i}-${phase.take}`}>
-              <Countdown seconds={prep} warnAt={5} label="to prepare, then recording starts" onEnd={() => startAnswer(phase.i, phase.take)} />
+              {phase.i < (set.untimedPrep ?? 0) ? (
+                <p className="game-prompt" style={{ textAlign: 'left' }}>
+                  No preparation clock on this one. Start when you are ready.
+                </p>
+              ) : (
+                <Countdown seconds={prep} warnAt={5} label="to prepare, then recording starts" onEnd={() => startAnswer(phase.i, phase.take)} />
+              )}
               <button className="btn btn-primary" onClick={() => startAnswer(phase.i, phase.take)}>
                 Start answering now
               </button>

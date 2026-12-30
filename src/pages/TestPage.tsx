@@ -50,8 +50,8 @@ function DeviceCheck({ onReady }: { onReady: () => void }) {
   );
 }
 
-export function TestPage() {
-  const [battery, setBattery] = useState<Battery>(BATTERIES[0]);
+export function TestPage({ pick }: { pick?: string }) {
+  const [battery, setBattery] = useState<Battery>(() => BATTERIES.find((b) => b.id === pick) ?? BATTERIES[0]);
   const [stage, setStage] = useState<Stage>({ kind: 'pick' });
   const [eventId, setEventId] = useState('');
   const [results, setResults] = useState<RunResult[]>([]);
@@ -87,7 +87,7 @@ export function TestPage() {
         <h1>Test mode</h1>
         <p className="lede">
           The full battery, once through, under exam conditions: required tutorials, real timers, no pausing, no retries,
-          and no right/wrong feedback during the cognitive games. Pick the battery your invite describes.
+          and no right/wrong feedback during the cognitive games. Pick your bank, or the battery your invite describes.
         </p>
         <div className="battery-list">
           {BATTERIES.map((b) => (

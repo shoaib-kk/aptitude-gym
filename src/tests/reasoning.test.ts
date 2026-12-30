@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import * as R from '../games/reasoning/gen';
 import * as T from '../games/trading/gen';
+import print from '../data/fine-print.json';
+import { followPrint, generatePrint } from '../games/reasoning/fine-print';
+import { generatePairs, pairSummary, STYLES } from '../games/workplace/two-ways';
 import { generateWork, mostLeast, pairsRight } from '../games/workplace';
 import work from '../data/work-call.json';
 import { CHECKS, draw, fillEmployer, QUESTIONS, SETS, speechStats } from '../interview/questions';
@@ -131,6 +134,45 @@ describe('reasoning tests', () => {
       const it = R.generateGap(l, s);
       expect(R.possibleAt(it.size, it.cells, it.target)).toEqual([it.answer]);
     }));
+});
+
+describe('bank tests', () => {
+  it('Fine Print: complete bank with a fair spread of answers', () => {
+    expect(print.length).toBe(14);
+    const keys = print.flatMap((p) => p.statements.map((x) => x.key));
+    expect(keys.length).toBe(56);
+    for (const k of ['T', 'F', 'C']) expect(keys.filter((x) => x === k).length).toBeGreaterThanOrEqual(14);
+    print.forEach((p) => p.statements.forEach((x) => expect(x.why.length).toBeGreaterThan(15)));
+  });
+  it('Fine Print: four different statements on one passage, then a new passage', () => {
+    let it = generatePrint(2, 3);
+    const seen = [it.text];
+    for (let k = 1; k < 4; k++) {
+      const next = followPrint(2, 3 + k, it);
+      expect(next.passage).toBe(it.passage);
+      it = next;
+      seen.push(it.text);
+    }
+    expect(new Set(seen).size).toBe(4);
+    expect(followPrint(2, 99, it).passage).not.toBe(it.passage);
+  });
+  it('Two Ways: 50 pairs, every two styles meet five times, nobody is asked the same line twice in a pair', () => {
+    STYLES.forEach((x) => expect(new Set(x.lines).size).toBe(10));
+    for (const s of seeds(30)) {
+      const it = generatePairs(1, s);
+      expect(it.pairs.length).toBe(50);
+      const n: Record<string, number> = {};
+      it.pairs.forEach(([l, r]) => {
+        const k = [l[0], r[0]].sort().join('');
+        n[k] = (n[k] ?? 0) + 1;
+      });
+      expect(Object.values(n)).toEqual(Array(10).fill(5));
+      // Always preferring the lower-numbered style is perfectly consistent.
+      const steady = pairSummary(it, it.pairs.map(([l, r]) => (l[0] < r[0] ? 0 : 1)));
+      expect(steady.consistency).toBe(1);
+      expect(steady.counts).toEqual([20, 15, 10, 5, 0]);
+    }
+  });
 });
 
 describe('trading-firm tests', () => {
@@ -304,8 +346,8 @@ describe('workplace judgement and interviews', () => {
     expect(Object.fromEntries(s.fillers)).toEqual({ um: 2, basically: 1, 'you know': 1 });
   });
   it('every game and battery is wired up', () => {
-    expect(GAME_LIST.length).toBe(40);
-    expect(new Set(GAME_LIST.map((g) => g.id)).size).toBe(40);
+    expect(GAME_LIST.length).toBe(42);
+    expect(new Set(GAME_LIST.map((g) => g.id)).size).toBe(42);
     BATTERIES.forEach((b) => b.games.forEach((g) => expect(GAMES[g]).toBeTruthy()));
     for (const g of GAME_LIST) for (const s of seeds(3)) {
       const item = g.generate(1, s);

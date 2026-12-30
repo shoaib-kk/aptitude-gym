@@ -1,6 +1,7 @@
 export type Topic =
   | 'motivation' | 'teamwork' | 'conflict' | 'problem solving' | 'setback' | 'leadership' | 'customers' | 'adapting'
-  | 'integrity' | 'safety' | 'inclusion' | 'organisation' | 'data and tech' | 'commercial';
+  | 'integrity' | 'safety' | 'inclusion' | 'organisation' | 'data and tech' | 'commercial'
+  | 'banking' | 'uncommon' | 'relationships';
 
 export interface Question {
   topic: Topic;
@@ -17,6 +18,13 @@ export const QUESTIONS: Question[] = [
   { topic: 'motivation', text: 'Which of {e}’s values means the most to you, and when have you shown it?', tip: 'Name the value, say why in one line, then spend most of the time on one example.' },
   { topic: 'motivation', text: 'What do you hope to learn in your first year with us?', tip: 'Two skills that fit the role, how you would go about learning them, and what you would give back to the team.' },
   { topic: 'motivation', text: 'What would you bring to our team that others might not?', tip: 'One strength, proof that you have it, and how it helps this team. Avoid a list of adjectives.' },
+  { topic: 'banking', text: 'What do you think is changing most in banking, and how should {e} respond?', tip: 'Pick one change, such as scams, AI, open banking or fewer branches. Say how it affects customers, then one thing {e} could do.' },
+  { topic: 'banking', text: 'How would you explain a term deposit, or another banking product, to someone who has never had one?', tip: 'Plain words, one everyday comparison, and why someone would want it.' },
+  { topic: 'banking', text: 'A customer tells you that they think they have been scammed. What do you do first?', tip: 'Stay calm and kind, act fast to stop more money leaving, pass it to the fraud team, and follow up. Do not blame them.' },
+  { topic: 'banking', text: 'How does {e} make money, and what could put that at risk?', tip: 'For a bank, mostly the gap between what it earns on loans and pays on deposits, plus fees. For Macquarie, start with asset management and trading. Then name one risk and why it matters.' },
+  { topic: 'uncommon', text: 'What makes your way of thinking different, and how has that helped you or others?', tip: 'Westpac calls this an “Uncommon Mind”. Name one real habit of thinking, then one example where it changed the result.' },
+  { topic: 'relationships', text: 'Tell us about a time you built a strong relationship with someone. How did you go about it?', tip: STAR + ' Show how you earned trust, not only that you got along.' },
+  { topic: 'relationships', text: 'Describe a time you had to win back someone’s trust.', tip: STAR + ' Own what went wrong, say what you did, and how you knew that it worked.' },
   { topic: 'teamwork', text: 'Tell us about a time you worked in a team to reach a shared goal. What was your part?', tip: STAR + ' Say “I” for your part and “we” for the team’s.' },
   { topic: 'teamwork', text: 'Describe a time you built a good working relationship with someone very different from you.', tip: STAR + ' Show how you found out what mattered to them, and what you changed.' },
   { topic: 'teamwork', text: 'Give an example of a time you helped a teammate who was struggling.', tip: STAR + ' Include how you noticed and how you kept it respectful.' },
@@ -58,11 +66,17 @@ export interface InterviewSet {
   prep: number;
   answer: number;
   takes: number;
+  /** The first few questions have no preparation clock. */
+  untimedPrep?: number;
   topics: Topic[];
   note: string;
 }
 export const SETS: InterviewSet[] = [
-  { id: 'bank', name: 'Big bank', employer: 'CommBank', prep: 60, answer: 120, takes: 1, topics: ['motivation', 'teamwork', 'problem solving', 'customers', 'setback', 'integrity', 'motivation'], note: 'CommBank candidates report about 7 questions, about a minute to think and up to 2 minutes to answer, with 48 hours to finish.' },
+  { id: 'commbank', name: 'CommBank', employer: 'CommBank', prep: 60, answer: 180, takes: 1, untimedPrep: 3, topics: ['motivation', 'banking', 'relationships', 'problem solving', 'adapting', 'organisation', 'customers'], note: 'Reported in 2026: 7 questions, one take each, up to about 3 minutes an answer. No preparation clock on the first 3, then 1 minute on the last 4. You get 48 hours from the invite.' },
+  { id: 'anz', name: 'ANZ', employer: 'ANZ', prep: 60, answer: 120, takes: 2, topics: ['motivation', 'conflict', 'teamwork', 'customers', 'adapting'], note: 'In the same HireVue sitting as the games. Candidates report why ANZ plus behavioural questions. The count, times and second try come from older reports, so check your invite.' },
+  { id: 'nab', name: 'NAB', employer: 'NAB', prep: 30, answer: 120, takes: 1, topics: ['motivation', 'customers', 'teamwork'], note: 'Three recorded questions in the Amberjack assessment, one attempt each. The times here are typical values.' },
+  { id: 'westpac', name: 'Westpac', employer: 'Westpac', prep: 30, answer: 120, takes: 1, topics: ['motivation', 'uncommon', 'customers', 'problem solving'], note: 'Focuses on your motivation and your “Uncommon Mind”. Reported as one take, with no pausing. Question count and times are typical values.' },
+  { id: 'macquarie', name: 'Macquarie', employer: 'Macquarie', prep: 30, answer: 120, takes: 1, topics: ['motivation', 'commercial', 'banking', 'setback', 'data and tech'], note: 'Pre-recorded questions under timed conditions, after the psychometric tests. Question count and times are typical values.' },
   { id: 'resources', name: 'Mining and energy', employer: 'BHP', prep: 30, answer: 120, takes: 3, topics: ['motivation', 'safety', 'problem solving', 'teamwork', 'leadership', 'inclusion'], note: 'BHP candidates report about 6 questions, including safety, and three attempts at each. Expect games in the same sitting.' },
   { id: 'telco', name: 'Tech and telco', employer: 'Telstra', prep: 30, answer: 120, takes: 1, topics: ['motivation', 'data and tech', 'adapting', 'teamwork', 'data and tech'], note: 'Telstra uses HireVue for its first stage, with games and sometimes coding. Question count and timing here are typical values.' },
   { id: 'big4', name: 'Consulting and accounting', employer: 'Deloitte', prep: 30, answer: 120, takes: 1, topics: ['motivation', 'commercial', 'conflict', 'organisation', 'adapting'], note: 'Typical one-way interview timings. Check the instructions in your invite.' },

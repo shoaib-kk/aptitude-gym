@@ -1848,3 +1848,52 @@ button.light {
     gap: 14px;
   }
 }
+
+/* ---------- banks, Two Ways ---------- */
+.banks {
+  display: grid;
+}
+.bank-row {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 16px;
+  align-items: center;
+  padding: 13px 4px;
+  border-bottom: 1px solid var(--line);
+}
+.bank-row > strong {
+  font-size: 1.12rem;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 300px));
+  gap: 16px;
+}
+.pair button {
+  font: inherit;
+  color: inherit;
+  padding: 0 0 14px;
+  background: #fff;
+  border: 3px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.pair button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.pair svg {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+}
+.pair strong {
+  display: block;
+  padding: 0 10px;
+}
+@media (max-width: 640px) {
+  .bank-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}

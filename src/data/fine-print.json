@@ -1,0 +1,394 @@
+[
+  {
+    "id": "v01",
+    "difficulty": 1,
+    "title": "Term deposits at Harbour Mutual",
+    "passage": "Harbour Mutual lets customers open a term deposit online with a minimum of $1,000. Interest is paid at maturity for terms of twelve months or less. For longer terms, customers can choose to have interest paid monthly at a slightly lower rate. Customers who withdraw early must give 31 days' notice and receive a reduced rate on the amount taken out.",
+    "statements": [
+      {
+        "text": "A customer with a six-month term deposit can choose to be paid interest every month.",
+        "key": "F",
+        "why": "Monthly interest is only a choice for terms longer than twelve months."
+      },
+      {
+        "text": "Choosing monthly interest on a two-year term means accepting a lower rate.",
+        "key": "T",
+        "why": "The passage says monthly payments come at a slightly lower rate."
+      },
+      {
+        "text": "Harbour Mutual pays a higher rate on five-year terms than on one-year terms.",
+        "key": "C",
+        "why": "It never compares the rates for different terms."
+      },
+      {
+        "text": "A customer can withdraw early from a term deposit without giving notice.",
+        "key": "F",
+        "why": "Early withdrawal needs 31 days' notice."
+      }
+    ]
+  },
+  {
+    "id": "v02",
+    "difficulty": 1,
+    "title": "Branch opening hours",
+    "passage": "From March, the bank's 40 regional branches will close at 3 pm on weekdays instead of 4 pm. City branches keep their current hours. The bank says that over-the-counter transactions in regional branches have halved in five years, and that staff will use the extra hour for booked appointments, which can be made in person or by video.",
+    "statements": [
+      {
+        "text": "Staff in regional branches will finish work an hour earlier from March.",
+        "key": "F",
+        "why": "They will use the hour for booked appointments."
+      },
+      {
+        "text": "Over-the-counter transactions in regional branches are about half what they were five years ago.",
+        "key": "T",
+        "why": "This is stated directly."
+      },
+      {
+        "text": "Transactions in city branches have also fallen.",
+        "key": "C",
+        "why": "The passage gives no figures for city branches."
+      },
+      {
+        "text": "A regional customer could still speak to staff at 3.30 pm on a weekday if they book.",
+        "key": "T",
+        "why": "The extra hour after 3 pm is for booked appointments."
+      }
+    ]
+  },
+  {
+    "id": "v03",
+    "difficulty": 1,
+    "title": "Card replacement",
+    "passage": "If a card is reported lost, the bank blocks it at once and posts a new one within five working days. Customers who use the app can add the new card to their phone straight away and pay with it before the plastic card arrives. A card that has only been misplaced can be paused in the app for up to 15 days, after which it is cancelled if it has not been switched back on.",
+    "statements": [
+      {
+        "text": "A paused card is cancelled automatically if it is left off for more than 15 days.",
+        "key": "T",
+        "why": "The passage says it is cancelled after 15 days if not switched back on."
+      },
+      {
+        "text": "All customers must wait for the plastic card before they can pay with the new card.",
+        "key": "F",
+        "why": "App users can add it to their phone straight away."
+      },
+      {
+        "text": "Most customers who lose a card use the app to replace it.",
+        "key": "C",
+        "why": "No numbers are given for how many use the app."
+      },
+      {
+        "text": "Reporting a card lost gives the customer 15 days to change their mind.",
+        "key": "F",
+        "why": "A lost card is blocked at once. The 15 days apply to paused cards."
+      }
+    ]
+  },
+  {
+    "id": "v04",
+    "difficulty": 1,
+    "title": "The volunteer day policy",
+    "passage": "Every permanent employee may take two paid volunteer days a year with any registered charity. Employees on contracts of six months or longer may take one. Days cannot be carried over, and managers may ask staff to move a day if it falls in a peak period, but may not refuse it outright. Last year 38% of permanent staff used at least one day.",
+    "statements": [
+      {
+        "text": "A manager can turn down a volunteer day during a peak period.",
+        "key": "F",
+        "why": "They may ask for it to be moved, but not refuse it outright."
+      },
+      {
+        "text": "Fewer than half of permanent staff used a volunteer day last year.",
+        "key": "T",
+        "why": "38% used at least one."
+      },
+      {
+        "text": "Contractors used their volunteer day less often than permanent staff did.",
+        "key": "C",
+        "why": "No usage figure is given for contractors."
+      },
+      {
+        "text": "An employee on a four-month contract is entitled to one volunteer day.",
+        "key": "F",
+        "why": "The contract has to be six months or longer."
+      }
+    ]
+  },
+  {
+    "id": "v05",
+    "difficulty": 2,
+    "title": "Fraud alerts",
+    "passage": "The bank introduced real-time fraud alerts in 2024. When a payment looks unusual, the customer gets a message and has to confirm it before the money leaves the account. In the first year, reported scam losses fell by 18%, although the number of scam attempts rose. The bank also ran a public campaign on investment scams during the same year, and says that it cannot separate the effect of the two.",
+    "statements": [
+      {
+        "text": "The alerts caused scam losses to fall by 18%.",
+        "key": "C",
+        "why": "The bank says it cannot separate the alerts from the campaign."
+      },
+      {
+        "text": "Customers were targeted by more scam attempts in the first year of the alerts.",
+        "key": "T",
+        "why": "The number of attempts rose."
+      },
+      {
+        "text": "Payments flagged as unusual go through unless the customer replies.",
+        "key": "F",
+        "why": "The customer must confirm before the money leaves."
+      },
+      {
+        "text": "Reported scam losses were lower after the first year than before.",
+        "key": "T",
+        "why": "They fell by 18%."
+      }
+    ]
+  },
+  {
+    "id": "v06",
+    "difficulty": 2,
+    "title": "Small business loans",
+    "passage": "Applications for unsecured small business loans of up to $250,000 are now assessed using twelve months of transaction data rather than financial statements. Decisions on straightforward cases take one business day. Around a third of applications are passed to a lending officer, mostly because the business has several accounts with other banks. Loans above $250,000 still need two years of statements.",
+    "statements": [
+      {
+        "text": "A business applying for $300,000 must supply financial statements.",
+        "key": "T",
+        "why": "Loans above $250,000 still need two years of statements."
+      },
+      {
+        "text": "Most applications for loans of up to $250,000 are decided without a lending officer.",
+        "key": "T",
+        "why": "About a third are passed on, so about two thirds are not."
+      },
+      {
+        "text": "Applications passed to a lending officer are usually declined.",
+        "key": "C",
+        "why": "It says why they are passed on, not what happens to them."
+      },
+      {
+        "text": "Businesses with accounts at other banks cannot use the new process.",
+        "key": "F",
+        "why": "Such cases may go to an officer, but nothing stops them applying."
+      }
+    ]
+  },
+  {
+    "id": "v07",
+    "difficulty": 2,
+    "title": "Hybrid work at a finance firm",
+    "passage": "A finance firm asked its staff to spend at least half of their working days in the office from July. Before then, teams had set their own rules. In an October survey, 62% of staff said that collaboration had improved, and 47% said their commute had become harder to manage. Resignations in the September quarter were the same as a year earlier.",
+    "statements": [
+      {
+        "text": "Some staff may have said both that collaboration improved and that commuting was harder.",
+        "key": "T",
+        "why": "62% and 47% add up to more than 100%, so some gave both answers."
+      },
+      {
+        "text": "The new rule had no effect on resignations.",
+        "key": "C",
+        "why": "The totals match, but other factors could have hidden an effect."
+      },
+      {
+        "text": "Before July, at least one team required its staff to come in every day.",
+        "key": "C",
+        "why": "Teams set their own rules, but we aren't told what any of them were."
+      },
+      {
+        "text": "Staff must now be in the office at least half of their working days.",
+        "key": "T",
+        "why": "This is stated directly."
+      }
+    ]
+  },
+  {
+    "id": "v08",
+    "difficulty": 2,
+    "title": "The graduate rotation",
+    "passage": "Graduates complete three rotations of eight months. The first is chosen by the bank and the other two by the graduate, as long as one of them is in a customer-facing team. Graduates who move interstate for a rotation receive a relocation allowance. After the final rotation, most take a role in the team where they are working at the time.",
+    "statements": [
+      {
+        "text": "The program lasts two years.",
+        "key": "T",
+        "why": "Three rotations of eight months are 24 months."
+      },
+      {
+        "text": "A graduate can avoid customer-facing teams altogether.",
+        "key": "F",
+        "why": "One of their two choices must be customer-facing."
+      },
+      {
+        "text": "Most graduates end up in the team of their first rotation.",
+        "key": "C",
+        "why": "Most stay in their final team, and nothing says whether that is also the first."
+      },
+      {
+        "text": "Graduates choose all of their rotations.",
+        "key": "F",
+        "why": "The bank chooses the first one."
+      }
+    ]
+  },
+  {
+    "id": "v09",
+    "difficulty": 2,
+    "title": "Paper statements",
+    "passage": "The bank will charge $2 for each paper statement from January. Customers over 70, customers with a disability, and those living where internet access is unreliable can ask for an exemption. Statements sent by email remain free. The bank expects the change to reduce paper use by 60 tonnes a year and says that the fee covers the cost of printing and postage.",
+    "statements": [
+      {
+        "text": "Customers over 70 will automatically receive paper statements free of charge.",
+        "key": "F",
+        "why": "They can ask for an exemption, so it isn't automatic."
+      },
+      {
+        "text": "Customers will pay $2 for each statement that they receive by email.",
+        "key": "F",
+        "why": "Statements sent by email remain free."
+      },
+      {
+        "text": "Most of the bank's customers already receive their statements by email.",
+        "key": "C",
+        "why": "The passage doesn't say how many customers use each kind."
+      },
+      {
+        "text": "A 40-year-old with unreliable internet access could avoid the fee.",
+        "key": "T",
+        "why": "They can ask for an exemption, and email statements are free as well."
+      }
+    ]
+  },
+  {
+    "id": "v10",
+    "difficulty": 3,
+    "title": "Regional lending",
+    "passage": "Between 2022 and 2025, the bank's lending to farm businesses grew by 9% a year, while its lending to other regional businesses was flat. Farm loans now make up just over half of its regional lending. The bank puts the growth down to higher land values, which allow farmers to borrow more against the same property. It has since tightened its rules on lending against land in areas with a high flood risk.",
+    "statements": [
+      {
+        "text": "The bank's total regional lending grew between 2022 and 2025.",
+        "key": "T",
+        "why": "Farm lending grew and the rest was flat, so the total rose."
+      },
+      {
+        "text": "Farm loans made up less than half of regional lending in 2022.",
+        "key": "C",
+        "why": "They were a smaller share then, but we can't tell if it was below half."
+      },
+      {
+        "text": "Farmers borrowed more only because they bought more land.",
+        "key": "F",
+        "why": "The bank says they could borrow more against the same property."
+      },
+      {
+        "text": "The bank no longer lends against land with a high flood risk.",
+        "key": "F",
+        "why": "The rules were tightened. Lending did not stop."
+      }
+    ]
+  },
+  {
+    "id": "v11",
+    "difficulty": 3,
+    "title": "Call centre waiting times",
+    "passage": "Average waiting times at the bank's call centre fell from eleven minutes to six after it brought in a call-back option. Callers who choose a call-back are not counted in the average. About 40% of callers now choose it. Complaints about waiting fell by a quarter in the same period, and the number of staff did not change.",
+    "statements": [
+      {
+        "text": "The fall in the average may be partly due to the way it is measured.",
+        "key": "T",
+        "why": "Those who choose a call-back are left out of the average."
+      },
+      {
+        "text": "Callers who choose a call-back wait less than six minutes on average.",
+        "key": "C",
+        "why": "Their waiting time isn't given."
+      },
+      {
+        "text": "The bank hired more staff to bring waiting times down.",
+        "key": "F",
+        "why": "The number of staff did not change."
+      },
+      {
+        "text": "Most callers now choose the call-back option.",
+        "key": "F",
+        "why": "About 40% do, which is less than half."
+      }
+    ]
+  },
+  {
+    "id": "v12",
+    "difficulty": 3,
+    "title": "Interest rate review",
+    "passage": "The bank reviews its savings rates every month, but it is not required to change them when the official cash rate moves. In the past three years it has passed on every increase in full within two weeks. It passed on two of the four cuts in full, one in part, and one not at all. Rates on its bonus saver account also depend on the customer making a deposit each month.",
+    "statements": [
+      {
+        "text": "There were four cuts to the official cash rate in the past three years.",
+        "key": "T",
+        "why": "The passage refers to two, one and one of the four cuts."
+      },
+      {
+        "text": "The bank must review its savings rates whenever the cash rate moves.",
+        "key": "F",
+        "why": "It reviews them monthly, and nothing requires a change when the cash rate moves."
+      },
+      {
+        "text": "Savings customers were better off after the cut that was not passed on.",
+        "key": "C",
+        "why": "Their rate didn't fall, but whether they were better off depends on facts we don't have."
+      },
+      {
+        "text": "The bank passed on at least part of every cut.",
+        "key": "F",
+        "why": "One cut was not passed on at all."
+      }
+    ]
+  },
+  {
+    "id": "v13",
+    "difficulty": 3,
+    "title": "The AI assistant pilot",
+    "passage": "In a pilot, 200 lending staff used an AI assistant to draft letters to customers. They finished letters 35% faster than the 200 staff who did not have it. Staff joined the pilot by volunteering, and most of them had already used similar tools. Every draft was checked by a person before it was sent. The bank will extend the pilot to complaints staff, who write longer letters.",
+    "statements": [
+      {
+        "text": "Volunteers may have been faster than other staff even without the assistant.",
+        "key": "T",
+        "why": "They chose to take part and most knew similar tools, so the groups may differ."
+      },
+      {
+        "text": "Complaints staff will save more time than lending staff.",
+        "key": "C",
+        "why": "Their letters are longer, but no result is given for them."
+      },
+      {
+        "text": "Some of the letters drafted by AI were sent without being checked.",
+        "key": "F",
+        "why": "Every draft was checked by a person."
+      },
+      {
+        "text": "All of the lending staff at the bank took part in the pilot.",
+        "key": "C",
+        "why": "We know that 400 were involved, but not how many the bank has."
+      }
+    ]
+  },
+  {
+    "id": "v14",
+    "difficulty": 3,
+    "title": "Climate targets",
+    "passage": "The bank aims to cut emissions from its own offices by half by 2030, compared with 2020. By 2025 it had cut them by 38%, mainly by buying renewable electricity. Emissions from the companies it lends to are far larger and are reported separately. The bank has set targets for lending to the energy and transport sectors, and says that targets for property will follow once better data is available.",
+    "statements": [
+      {
+        "text": "The bank is more than halfway to its 2030 target for its own offices.",
+        "key": "T",
+        "why": "It has achieved 38 of the 50 percentage points."
+      },
+      {
+        "text": "The bank has not set a target for lending to the property sector.",
+        "key": "T",
+        "why": "Those targets will follow once better data is available."
+      },
+      {
+        "text": "The bank will meet its 2030 office target.",
+        "key": "C",
+        "why": "Progress is good, but nothing in the passage settles it."
+      },
+      {
+        "text": "Most of the reduction came from using less electricity.",
+        "key": "F",
+        "why": "It came mainly from buying renewable electricity."
+      }
+    ]
+  }
+]

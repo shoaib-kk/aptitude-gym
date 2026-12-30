@@ -14,6 +14,36 @@ const EI: GameId[] = ['face-match', 'feeling-forecast', 'best-response'];
 
 export const BATTERIES: Battery[] = [
   {
+    id: 'commbank',
+    name: 'CommBank run',
+    games: ['shape-spin', 'digit-recall', 'two-ways'],
+    note: 'Three HireVue games in about 15 minutes. Candidates name Shapedance and a number-memorising game; the third is image-based and probably Portrait. The 7-question video interview follows.',
+  },
+  {
+    id: 'anz',
+    name: 'ANZ run',
+    games: ['number-pick', 'odd-one-out', 'shape-spin', 'two-ways'],
+    note: 'The four HireVue games an ANZ graduate candidate named in April 2026: Numerosity, Singularity, Shapedance and Portrait. The video questions are in the same sitting.',
+  },
+  {
+    id: 'nab',
+    name: 'NAB run',
+    games: ['most-least', 'fine-print', 'data-desk'],
+    note: 'Reported as an Amberjack assessment: work scenarios, then verbal and numerical questions, then three video questions. The real one has no countdown, so use the clocks here only to build pace.',
+  },
+  {
+    id: 'westpac',
+    name: 'Westpac run',
+    games: ['token-tally', 'turn-copy', 'slide-path', 'face-match', 'feeling-forecast', 'best-response'],
+    note: 'Problem-solving games plus emotional intelligence games, in the Criteria style. Westpac does not publish which games it picks.',
+  },
+  {
+    id: 'macquarie',
+    name: 'Macquarie run',
+    games: ['data-desk', 'fine-print', 'pattern-grid'],
+    note: 'Numerical, verbal and logical reasoning. Widely reported as Talent Q, which gets harder as you answer well. Allow up to two hours for the real one, including a personality questionnaire.',
+  },
+  {
     id: 'platform-short',
     name: 'HireVue games, short set',
     games: ['shape-spin', 'digit-recall', 'number-pick'],
@@ -47,7 +77,7 @@ export const BATTERIES: Battery[] = [
   {
     id: 'amberjack',
     name: 'Amberjack style',
-    games: ['most-least', 'data-desk'],
+    games: ['most-least', 'fine-print', 'data-desk'],
     note: 'For a CSL or AustralianSuper style invite. Follow it with the three-question video interview.',
   },
   {
@@ -59,8 +89,8 @@ export const BATTERIES: Battery[] = [
   {
     id: 'reasoning',
     name: 'Reasoning battery',
-    games: ['data-desk', 'pattern-grid', 'logic-room'],
-    note: 'For numerical and logical tests, such as Macquarie’s. Add a verbal set from elsewhere: there is no verbal reasoning here yet.',
+    games: ['data-desk', 'fine-print', 'pattern-grid', 'logic-room'],
+    note: 'For any numerical, verbal and logical test, such as SHL.',
   },
   {
     id: 'deductive',
@@ -102,6 +132,8 @@ export const TUTORIAL_ROUNDS: Partial<Record<GameId, number>> = {
   'sky-tower': 2,
   'shape-shift': 6,
   'most-least': 1,
+  'two-ways': 1,
+  'fine-print': 2,
   'data-desk': 2,
   'logic-room': 2,
   'next-number': 2,
