@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { CHECKS, draw, fillEmployer, SETS, speechStats, type InterviewSet, type Question } from '../interview/questions';
+import { CHECKS, draw, fillEmployer, PRACTICE, SETS, speechStats, type InterviewSet, type Question } from '../interview/questions';
 import { store, newId, type InterviewLog } from '../lib/db';
 
 interface Take {
@@ -12,7 +12,12 @@ interface Take {
 }
 type Phase =
   | { k: 'setup' }
+  | { k: 'details' }
   | { k: 'device' }
+  | { k: 'practised' }
+  | { k: 'attempts' }
+  | { k: 'ready' }
+  | { k: 'count'; i: number; take: number }
   | { k: 'prep'; i: number; take: number }
   | { k: 'answer'; i: number; take: number }
   | { k: 'between'; i: number; take: number }
@@ -51,6 +56,55 @@ function Countdown({ seconds, onEnd, label, warnAt = 15 }: { seconds: number; on
   );
 }
 
+/** 3, 2, 1 before the recording starts. */
+function CountIn({ onEnd }: { onEnd: () => void }) {
+  const [n, setN] = useState(3);
+  const cb = useRef(onEnd);
+  cb.current = onEnd;
+  useEffect(() => {
+    const t = window.setTimeout(() => (n > 1 ? setN(n - 1) : cb.current()), 1000);
+    return () => window.clearTimeout(t);
+  }, [n]);
+  return (
+    <div className="iv-countin" role="status">
+      <span>{n}</span>
+      Recording starts
+    </div>
+  );
+}
+
+/** Moves with your voice, so you can tell that the microphone works. */
+function MicMeter({ stream }: { stream: MediaStream }) {
+  const [level, setLevel] = useState(0);
+  const [heard, setHeard] = useState(false);
+  useEffect(() => {
+    if (!stream.getAudioTracks().length || typeof AudioContext === 'undefined') return;
+    const ctx = new AudioContext();
+    const an = ctx.createAnalyser();
+    an.fftSize = 512;
+    ctx.createMediaStreamSource(stream).connect(an);
+    const buf = new Uint8Array(an.fftSize);
+    const id = window.setInterval(() => {
+      an.getByteTimeDomainData(buf);
+      const v = Math.min(1, Math.sqrt(buf.reduce((a, x) => a + ((x - 128) / 128) ** 2, 0) / buf.length) * 5);
+      setLevel(v);
+      if (v > 0.15) setHeard(true);
+    }, 80);
+    return () => {
+      window.clearInterval(id);
+      void ctx.close();
+    };
+  }, [stream]);
+  return (
+    <div className="mic">
+      <span className="small">{heard ? '✓ Microphone works' : 'Say something to test your microphone'}</span>
+      <div className="bar">
+        <div style={{ width: `${level * 100}%` }} />
+      </div>
+    </div>
+  );
+}
+
 function LiveVideo({ stream }: { stream: MediaStream | null }) {
   const ref = useRef<HTMLVideoElement>(null);
   useEffect(() => {
@@ -73,6 +127,9 @@ export function InterviewPage({ pick }: { pick?: string }) {
   const [stream, setStream] = useState<MediaStream | null>(null);
   const [camNote, setCamNote] = useState('');
   const [past, setPast] = useState<InterviewLog[]>([]);
+  const [practising, setPractising] = useState(false);
+  const [practiceTake, setPracticeTake] = useState<Take | null>(null);
+  const practiceNo = useRef(0);
 
   const live = useRef({
     rec: null as MediaRecorder | null, chunks: [] as Blob[], started: 0, speech: null as any, heard: '', stopping: false,
@@ -104,7 +161,7 @@ export function InterviewPage({ pick }: { pick?: string }) {
     [live],
   );
   useEffect(() => {
-    document.body.classList.toggle('in-test', phase.k === 'prep' || phase.k === 'answer' || phase.k === 'between');
+    document.body.classList.toggle('in-test', phase.k !== 'setup' && phase.k !== 'review');
   }, [phase.k]);
 
   const pickSet = (s: InterviewSet) => {
@@ -138,7 +195,16 @@ export function InterviewPage({ pick }: { pick?: string }) {
     live.urls.forEach((u) => URL.revokeObjectURL(u));
     live.urls = [];
     setTakes([]);
+    setPractising(false);
+    setPracticeTake(null);
     setQuestions(draw(set));
+    setPhase({ k: 'prep', i: 0, take: 1 });
+  };
+
+  const practise = () => {
+    setPractising(true);
+    setPracticeTake(null);
+    setQuestions([PRACTICE[practiceNo.current++ % PRACTICE.length]]);
     setPhase({ k: 'prep', i: 0, take: 1 });
   };
 
@@ -218,6 +284,11 @@ export function InterviewPage({ pick }: { pick?: string }) {
       live.urls.push(url);
     }
     const t: Take = { q: questions[i], url, seconds, transcript: live.heard.trim(), checks: [], take };
+    if (practising) {
+      setPracticeTake(t);
+      setPhase({ k: 'practised' });
+      return;
+    }
     setTakes((ts) => [...ts.filter((x) => x.q !== t.q), t]);
     if (take < takesAllowed) setPhase({ k: 'between', i, take });
     else nextQuestion(i);
@@ -250,7 +321,7 @@ export function InterviewPage({ pick }: { pick?: string }) {
       // already stopped
     }
     release();
-    setPhase({ k: takes.length ? 'review' : 'setup' });
+    setPhase({ k: takes.length && !practising ? 'review' : 'setup' });
   };
 
   if (phase.k === 'setup') {
@@ -306,7 +377,7 @@ export function InterviewPage({ pick }: { pick?: string }) {
             </label>
           )}
           <div className="row gap wrap">
-            <button className="btn btn-primary" onClick={() => setPhase({ k: 'device' })}>
+            <button className="btn btn-primary" onClick={() => setPhase({ k: 'details' })}>
               Continue
             </button>
             <span className="muted small">{custom ? 'Custom timings. ' : ''}Video stays on this device and is gone when you leave the page.</span>
@@ -338,34 +409,118 @@ export function InterviewPage({ pick }: { pick?: string }) {
     );
   }
 
+  if (phase.k === 'details') {
+    const n = set.topics.length;
+    return (
+      <div className="exam-page">
+        <div className="exam-sheet">
+          <h1>{employer.trim() || 'Your'} video interview</h1>
+          <dl className="iv-facts">
+            <dt>Questions</dt>
+            <dd>{n} recorded video answers</dd>
+            <dt>Each answer</dt>
+            <dd>Up to {answer >= 60 ? `${answer / 60} minutes` : `${answer} seconds`}</dd>
+            <dt>Allow about</dt>
+            <dd>{Math.ceil((n * (prep + answer)) / 60 / 5) * 5} minutes</dd>
+          </dl>
+          <p className="muted">Next: a camera and microphone check, then practice questions if you want them.</p>
+          <div className="row gap wrap">
+            <button className="btn btn-primary btn-big" onClick={() => setPhase({ k: 'device' })}>
+              Continue
+            </button>
+            <button className="btn btn-ghost" onClick={() => setPhase({ k: 'setup' })}>
+              Back
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (phase.k === 'device') {
     return (
-      <div className="page">
-        <h1>Check your set-up</h1>
-        <div className="iv-stage">
-          <LiveVideo stream={stream} />
-          <div>
-            <ul className="howto">
-              <li>Camera at eye level, light in front of you, plain background.</li>
-              <li>Look at the lens, not at your own picture.</li>
-              <li>One page of notes is fine for practice, but reading from them shows.</li>
-              <li>Once you start, each question moves on by itself. No pausing.</li>
-            </ul>
-            {camNote && <p className="note">{camNote}</p>}
-            <div className="row gap wrap">
-              {!stream && (
-                <button className="btn btn-primary" onClick={openCamera}>
-                  Turn on camera
+      <div className="exam-page">
+        <div className="exam-sheet wide">
+          <h1>Check your camera and microphone</h1>
+          <div className="iv-stage">
+            <div>
+              <LiveVideo stream={stream} />
+              {stream && <MicMeter stream={stream} />}
+            </div>
+            <div>
+              <ul className="howto">
+                <li>Camera at eye level, light in front of you, plain background.</li>
+                <li>Look at the lens, not at your own picture.</li>
+                <li>Practice questions are never kept, so use one to check your sound and framing.</li>
+              </ul>
+              {camNote && <p className="note">{camNote}</p>}
+              <div className="iv-actions">
+                {!stream && (
+                  <button className="btn btn-primary btn-big" onClick={openCamera}>
+                    Turn on camera
+                  </button>
+                )}
+                <button className={'btn btn-big' + (stream ? ' btn-primary' : '')} onClick={practise}>
+                  Try a practice question
                 </button>
-              )}
-              <button className={'btn' + (stream ? ' btn-primary' : '')} onClick={begin}>
-                {stream ? 'Start interview' : 'Start without a camera'}
-              </button>
-              <button className="btn btn-ghost" onClick={() => { release(); setPhase({ k: 'setup' }); }}>
-                Back
-              </button>
+                <button className="btn btn-big" onClick={() => setPhase({ k: 'attempts' })}>
+                  Continue without practising
+                </button>
+              </div>
             </div>
           </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (phase.k === 'practised') {
+    return (
+      <div className="exam-page">
+        <div className="iv-ribbon">Practice mode: nobody sees this</div>
+        <div className="exam-sheet">
+          <h1>Watch your practice answer</h1>
+          {practiceTake?.url ? <video src={practiceTake.url} controls playsInline className="iv-video" /> : <div className="iv-video iv-off">No recording: the camera was off</div>}
+          <div className="row gap wrap" style={{ marginTop: 18 }}>
+            <button className="btn btn-big" onClick={practise}>
+              Do another practice question
+            </button>
+            <button className="btn btn-primary btn-big" onClick={() => setPhase({ k: 'attempts' })}>
+              Finish practising
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (phase.k === 'attempts') {
+    return (
+      <div className="exam-page">
+        <div className="exam-sheet">
+          <h1>{takesAllowed === 1 ? 'You have one attempt at each question' : `You have ${takesAllowed} attempts at each question`}</h1>
+          <p className="lede">
+            {takesAllowed === 1 ? 'Your answer is submitted as soon as you finish, or when the time runs out.' : 'You can watch each attempt and keep it, or record again. Only the last one is submitted.'} You cannot go back to a question.
+          </p>
+          <button className="btn btn-primary btn-big" onClick={() => setPhase({ k: 'ready' })}>
+            Continue
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (phase.k === 'ready') {
+    return (
+      <div className="exam-page">
+        <div className="exam-sheet">
+          <h1>Your interview is ready</h1>
+          <p className="lede">
+            {set.untimedPrep ? `The first ${set.untimedPrep} questions have no preparation clock. The rest give you ${prep} seconds.` : `You get ${prep} seconds to prepare for each question.`} Then recording starts by itself.
+          </p>
+          <button className="btn btn-primary btn-big" onClick={begin}>
+            Start now
+          </button>
         </div>
       </div>
     );
@@ -421,58 +576,65 @@ export function InterviewPage({ pick }: { pick?: string }) {
   }
 
   const q = questions[phase.i];
+  const last = takes.find((t) => t.q === q);
   return (
-    <div className="page">
-      <div className="runner-bar" style={{ padding: '0 0 10px' }}>
-        <strong>
-          Question {phase.i + 1} of {questions.length}
-          {takesAllowed > 1 && <span className="muted"> · take {phase.take} of {takesAllowed}</span>}
-        </strong>
+    <div className="exam-page">
+      {practising && <div className="iv-ribbon">Practice mode: nobody sees this</div>}
+      <div className="exam-bar">
+        <span className="exam-level">
+          {practising ? 'Practice question' : `Question ${phase.i + 1} of ${questions.length}`}
+          {takesAllowed > 1 && !practising && (
+            <span className="muted small">
+              {' '}
+              attempt {phase.take} of {takesAllowed}
+            </span>
+          )}
+        </span>
         <button className="btn btn-small btn-ghost" onClick={stopEarly}>
-          Stop interview
+          {practising ? 'Leave practice' : 'Leave interview'}
         </button>
       </div>
-      <h1 className="iv-question">{fillEmployer(q.text, employer)}</h1>
-      <div className="iv-stage">
-        <div className={phase.k === 'answer' && stream ? 'iv-rec' : ''}>
-          <LiveVideo stream={stream} />
-        </div>
+      <div className="iv-top" key={`${phase.k}${phase.i}-${phase.take}`}>
+        {phase.k === 'prep' &&
+          (!practising && phase.i < (set.untimedPrep ?? 0) ? (
+            <p className="iv-free">No preparation clock on this one. Start when you are ready.</p>
+          ) : (
+            <Countdown seconds={prep} warnAt={5} label="Time to prepare" onEnd={() => setPhase({ k: 'count', i: phase.i, take: phase.take })} />
+          ))}
+        {phase.k === 'count' && <p className="iv-free">Get ready</p>}
+        {phase.k === 'answer' && <Countdown seconds={answer} label="Time left to answer" onEnd={() => void stopAnswer(phase.i, phase.take)} />}
+        {phase.k === 'between' && <p className="iv-free">Attempt {phase.take} recorded</p>}
+      </div>
+      <div className="iv-room">
+        <h1 className="iv-question">{fillEmployer(q.text, employer)}</h1>
         <div>
-          {phase.k === 'prep' && (
-            <div key={`p${phase.i}-${phase.take}`}>
-              {phase.i < (set.untimedPrep ?? 0) ? (
-                <p className="game-prompt" style={{ textAlign: 'left' }}>
-                  No preparation clock on this one. Start when you are ready.
-                </p>
-              ) : (
-                <Countdown seconds={prep} warnAt={5} label="to prepare, then recording starts" onEnd={() => startAnswer(phase.i, phase.take)} />
-              )}
-              <button className="btn btn-primary" onClick={() => startAnswer(phase.i, phase.take)}>
-                Start answering now
+          <div className={'iv-frame' + (phase.k === 'answer' ? ' iv-rec' : '')}>
+            {phase.k === 'between' && last?.url ? <video src={last.url} controls playsInline className="iv-video" /> : <LiveVideo stream={stream} />}
+            {phase.k === 'count' && <CountIn onEnd={() => startAnswer(phase.i, phase.take)} />}
+            {phase.k !== 'between' && <span className={'iv-state' + (phase.k === 'answer' ? ' on' : '')}>{phase.k === 'answer' ? (stream ? 'Recording' : 'Answering, camera off') : 'Not recording'}</span>}
+          </div>
+          <div className="iv-actions row">
+            {phase.k === 'prep' && (
+              <button className="btn btn-primary btn-big" onClick={() => setPhase({ k: 'count', i: phase.i, take: phase.take })}>
+                Start recording
               </button>
-            </div>
-          )}
-          {phase.k === 'answer' && (
-            <div key={`a${phase.i}-${phase.take}`}>
-              <Countdown seconds={answer} label={stream ? 'left, recording' : 'left'} onEnd={() => void stopAnswer(phase.i, phase.take)} />
-              <button className="btn btn-primary" onClick={() => void stopAnswer(phase.i, phase.take)}>
-                Finish answer
+            )}
+            {phase.k === 'answer' && (
+              <button className="btn btn-primary btn-big" onClick={() => void stopAnswer(phase.i, phase.take)}>
+                Done answering
               </button>
-            </div>
-          )}
-          {phase.k === 'between' && (
-            <div>
-              <p>Keep that take, or use another? Only your last take is kept.</p>
-              <div className="row gap wrap">
-                <button className="btn btn-primary" onClick={() => nextQuestion(phase.i)}>
-                  Keep it
+            )}
+            {phase.k === 'between' && (
+              <>
+                <button className="btn btn-primary btn-big" onClick={() => nextQuestion(phase.i)}>
+                  Submit this answer
                 </button>
-                <button className="btn" onClick={() => setPhase({ k: 'prep', i: phase.i, take: phase.take + 1 })}>
+                <button className="btn btn-big" onClick={() => setPhase({ k: 'prep', i: phase.i, take: phase.take + 1 })}>
                   Try again
                 </button>
-              </div>
-            </div>
-          )}
+              </>
+            )}
+          </div>
         </div>
       </div>
     </div>

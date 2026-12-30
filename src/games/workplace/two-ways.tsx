@@ -124,6 +124,8 @@ function PairView({ item, submit, report, active, practice }: ViewProps<PairItem
 
 export const twoWays: GameModule<PairItem, number[]> = {
   id: 'two-ways',
+  demoAnswer: () => 'Either one is fine. Pick the one more like you',
+  demoMs: 1800,
   name: 'Two Ways',
   section: 'judgement',
   family: 'platform',

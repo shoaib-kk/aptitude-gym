@@ -6,11 +6,13 @@ import { newId, store, type BatteryLog } from '../lib/db';
 import { useWindowWidth } from '../lib/hooks';
 import { go } from '../lib/router';
 import { GameRunner } from '../runner/GameRunner';
+import { PlatformRun } from './PlatformRun';
 import { ScoreReport } from './ScoreReport';
 
 type Stage =
   | { kind: 'pick' }
   | { kind: 'landing' }
+  | { kind: 'platform' }
   | { kind: 'device' }
   | { kind: 'intro'; i: number }
   | { kind: 'tutorial'; i: number }
@@ -48,6 +50,10 @@ function DeviceCheck({ onReady }: { onReady: () => void }) {
       </div>
     </div>
   );
+}
+
+function newSession(battery: Battery, eventId: string): BatteryLog {
+  return { id: newId(), batteryId: battery.id, eventId, startedAt: Date.now(), endedAt: 0, runIds: [], completed: false };
 }
 
 export function TestPage({ pick }: { pick?: string }) {
@@ -104,8 +110,13 @@ export function TestPage({ pick }: { pick?: string }) {
           <button
             className="btn btn-primary"
             onClick={() => {
-              setEventId(eventIdFor(battery.id));
-              setStage({ kind: 'landing' });
+              const id = eventIdFor(battery.id);
+              setEventId(id);
+              if (!battery.platform) return setStage({ kind: 'landing' });
+              session.current = newSession(battery, id);
+              void store.putBattery(session.current);
+              setResults([]);
+              setStage({ kind: 'platform' });
             }}
           >
             Continue
@@ -130,15 +141,7 @@ export function TestPage({ pick }: { pick?: string }) {
             <button
               className="btn btn-primary btn-big"
               onClick={() => {
-                session.current = {
-                  id: newId(),
-                  batteryId: battery.id,
-                  eventId,
-                  startedAt: Date.now(),
-                  endedAt: 0,
-                  runIds: [],
-                  completed: false,
-                };
+                session.current = newSession(battery, eventId);
                 void store.putBattery(session.current);
                 setResults([]);
                 setStage({ kind: 'device' });
@@ -154,6 +157,18 @@ export function TestPage({ pick }: { pick?: string }) {
       </div>
     );
   }
+
+  if (stage.kind === 'platform')
+    return (
+      <PlatformRun
+        battery={battery}
+        session={session.current?.id}
+        onDone={(all, whole) => {
+          setResults(all);
+          finishBattery(all, whole);
+        }}
+      />
+    );
 
   if (stage.kind === 'device') return <DeviceCheck onReady={() => setStage({ kind: 'intro', i: 0 })} />;
 
@@ -251,6 +266,7 @@ export function TestPage({ pick }: { pick?: string }) {
         key={`game-${i}`}
         game={game}
         mode="test"
+        untimed={battery.untimed}
         batteryId={battery.id}
         batterySession={session.current?.id}
         onFinish={(r) => {

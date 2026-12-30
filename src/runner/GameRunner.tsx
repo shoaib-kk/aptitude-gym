@@ -17,6 +17,8 @@ export interface RunnerProps {
   onFinish: (result: RunResult) => void;
   /** Leave without a result (drill: "Quit"; test: "Abandon"). */
   onQuit?: () => void;
+  /** No countdown on items (for assessments that record time but do not limit it). */
+  untimed?: boolean;
 }
 
 interface Current {
@@ -40,8 +42,10 @@ export function GameRunner(props: RunnerProps) {
   const cfg = game.config;
   const tutorial = mode === 'tutorial';
   const feedbackOn = mode !== 'test' || !!game.liveFeedbackInTest;
+  /** Timed and test runs of interview-platform games: level and clock only, a bare Correct / Incorrect, and a pause. */
+  const exam = game.family === 'platform' && (mode === 'timed' || mode === 'test');
   const roundsLimit = tutorial ? tutorialRounds : mode === 'drill' || cfg.openEnded ? Infinity : cfg.rounds;
-  const totalMs = !tutorial && mode !== 'drill' && cfg.totalSeconds ? cfg.totalSeconds * 1000 : null;
+  const totalMs = !tutorial && !props.untimed && mode !== 'drill' && cfg.totalSeconds ? cfg.totalSeconds * 1000 : null;
 
   const run = useRef({
     id: newId(),
@@ -72,10 +76,11 @@ export function GameRunner(props: RunnerProps) {
   const [reveal, setReveal] = useState<Outcome | null>(null);
   const [waitNext, setWaitNext] = useState(false);
   const [askQuit, setAskQuit] = useState(false);
+  const [paused, setPaused] = useState(false);
   const [, setTick] = useState(0);
 
   function perItemMs(round: number): number | null {
-    if (tutorial) return null;
+    if (tutorial || props.untimed) return null;
     if (cfg.levelSeconds) return cfg.levelSeconds(run.level) * 1000;
     const p = cfg.perRoundSeconds;
     if (p == null) {
@@ -106,6 +111,7 @@ export function GameRunner(props: RunnerProps) {
       if (run.itemDeadline != null) run.itemDeadline += d;
       if (run.totalDeadline != null) run.totalDeadline += d;
     }
+    setTick((t) => t + 1);
   }
 
   function startItem(round: number, again?: { level: number; seed: number; item: unknown }) {
@@ -298,8 +304,56 @@ export function GameRunner(props: RunnerProps) {
   else if (cfg.openEnded) roundLabel = `Puzzle ${cur.round + 1}`;
   else roundLabel = `Round ${cur.round + 1} of ${cfg.rounds}`;
 
+  const quitConfirm = onQuit && askQuit && (
+    <span className="row gap-s" role="alertdialog" aria-label="Confirm quitting">
+      <span className="small">{mode === 'test' ? 'Abandon the test? This game won’t count.' : 'Quit this run?'}</span>
+      <button
+        className="btn btn-small btn-bad"
+        onClick={() => {
+          run.ended = true;
+          window.clearTimeout(run.pending);
+          onQuit();
+        }}
+      >
+        Yes, stop
+      </button>
+      <button className="btn btn-small" onClick={() => setAskQuit(false)}>
+        Keep going
+      </button>
+    </span>
+  );
+  const verdict = game.unscored ? null : reveal;
+  // Pausing waits until nothing is being shown to memorise, so it cannot buy extra looking time.
+  const canPause = exam && (totalLeft != null || itemLeft != null) && !run.answered && run.heldAt == null;
+
   return (
-    <div className="runner">
+    <div className={'runner' + (exam ? ' exam' : '')}>
+      {exam && (
+        <div className="exam-bar">
+          <span className="exam-level">{cfg.ladder ? `Level ${cur.level}` : cfg.rounds > 1 ? `${cur.round + 1} of ${cfg.rounds}` : game.name}</span>
+          <span className="row gap">
+            {totalLeft != null && (
+              <span className={'exam-clock' + (totalLeft < 15000 ? ' low' : '')} aria-label="Time left in this game">
+                {fmtClock(totalLeft)}
+              </span>
+            )}
+            <button
+              className="exam-pause"
+              aria-label="Pause"
+              disabled={!canPause}
+              onClick={() => {
+                hold(true);
+                setPaused(true);
+              }}
+            >
+              <svg viewBox="0 0 20 20" aria-hidden>
+                <path d="M5 3h4v14H5zM11 3h4v14h-4z" fill="currentColor" />
+              </svg>
+            </button>
+          </span>
+        </div>
+      )}
+      {!exam && (
       <div className="runner-bar">
         <div className="runner-title">
           <strong>{game.name}</strong>
@@ -323,26 +377,10 @@ export function GameRunner(props: RunnerProps) {
               {mode === 'test' ? 'Abandon' : 'Quit'}
             </button>
           )}
-          {onQuit && askQuit && (
-            <span className="row gap-s" role="alertdialog" aria-label="Confirm quitting">
-              <span className="small">{mode === 'test' ? 'Abandon the test? This game won’t count.' : 'Quit this run?'}</span>
-              <button
-                className="btn btn-small btn-bad"
-                onClick={() => {
-                  run.ended = true;
-                  window.clearTimeout(run.pending);
-                  onQuit();
-                }}
-              >
-                Yes, stop
-              </button>
-              <button className="btn btn-small" onClick={() => setAskQuit(false)}>
-                Keep going
-              </button>
-            </span>
-          )}
+          {quitConfirm}
         </div>
       </div>
+      )}
       <div className="timer-track" aria-hidden>
         {itemLeft != null && itemTotal ? (
           <div
@@ -351,7 +389,42 @@ export function GameRunner(props: RunnerProps) {
           />
         ) : null}
       </div>
-      <div className="runner-stage">
+      {exam && (
+        <p className={'exam-verdict' + (verdict ? (verdict.correct ? ' good' : ' bad') : '')} role="status">
+          {verdict ? (verdict.correct ? 'Correct' : 'Incorrect') : '\u00a0'}
+        </p>
+      )}
+      {paused && (
+        <div className="exam-paused">
+          <h2>Paused</h2>
+          <ul className="howto">
+            {game.howTo.map((h, i) => (
+              <li key={i}>{h}</li>
+            ))}
+          </ul>
+          <div className="row gap wrap">
+            {!askQuit && (
+              <button
+                className="btn btn-primary btn-big"
+                autoFocus
+                onClick={() => {
+                  setPaused(false);
+                  hold(false);
+                }}
+              >
+                Resume
+              </button>
+            )}
+            {onQuit && !askQuit && (
+              <button className="btn btn-ghost" onClick={() => setAskQuit(true)}>
+                {mode === 'test' ? 'Abandon the test' : 'Quit'}
+              </button>
+            )}
+            {quitConfirm}
+          </div>
+        </div>
+      )}
+      <div className="runner-stage" style={paused ? { display: 'none' } : undefined}>
         <View
           key={cur.round}
           item={cur.item}
@@ -362,8 +435,8 @@ export function GameRunner(props: RunnerProps) {
             run.partial = a;
             fns.current.finishItem(a, false);
           }}
-          active={!run.answered && !run.ended}
-          reveal={reveal}
+          active={!run.answered && !run.ended && !paused}
+          reveal={exam ? null : reveal}
           practice={tutorial}
           feedback={feedbackOn}
           review={waitNext}

@@ -242,6 +242,8 @@ function RecallView({ item, submit, report, active, reveal, hold }: ViewProps<Re
 
 export const digitRecall: GameModule<RecallItem, string> = {
   id: 'digit-recall',
+  demoAnswer: (item) => `Enter ${recallTarget(item).split('').join(', ')}`,
+  demoMs: 3600,
   name: 'Digit Recall',
   section: 'memory',
   family: 'platform',
@@ -320,6 +322,8 @@ const ringText = (r: Ring) => `yellow ${r.y + 1}${r.b != null ? `, blue ${r.b + 
 
 export const ringBack: GameModule<RingItem, boolean> = {
   id: 'ring-back',
+  demoAnswer: (item) => (item.match ? 'Yes, it is the same as the ring before' : 'No, it changed'),
+  demoMs: 4600,
   name: 'Ring Back',
   section: 'memory',
   family: 'platform',
@@ -495,6 +499,8 @@ function PathView({ item, submit, report, active }: ViewProps<TilePathItem, Path
 
 export const pathSlide: GameModule<TilePathItem, PathAnswer> = {
   id: 'path-slide',
+  demoAnswer: () => 'Tap a white block beside a space to slide it',
+  demoMs: 1800,
   name: 'Path Slide',
   section: 'spatial',
   family: 'platform',
@@ -574,6 +580,8 @@ const lightOrderOk = (item: LightItem, a?: LightAnswer) => !!a && a.order.length
 
 export const lightSum: GameModule<LightItem, LightAnswer> = {
   id: 'light-sum',
+  demoAnswer: (item) => `Tap ${item.lit.map((i) => item.values[i]).join(', then ')}, then choose ${item.options[item.answer]}`,
+  demoMs: 3200,
   name: 'Light Sum',
   section: 'memory',
   family: 'platform',
@@ -656,6 +664,8 @@ function PictureView({ item, submit, report, active, hold }: ViewProps<PictureIt
 
 export const pictureSlide: GameModule<PictureItem, PictureAnswer> = {
   id: 'picture-slide',
+  demoAnswer: () => 'Slide the pieces until the picture is whole again',
+  demoMs: 6200,
   name: 'Picture Slide',
   section: 'spatial',
   family: 'platform',
@@ -833,6 +843,9 @@ function DotView({ item, submit, report, active, practice }: ViewProps<DotItem, 
 
 export const redDot: GameModule<DotItem, DotAnswer> = {
   id: 'red-dot',
+  demoAnswer: () => 'Tap when a red dot appears. Leave everything else alone',
+  demoMs: 6000,
+  demoActive: true,
   name: 'Red Dot',
   section: 'attention',
   family: 'platform',

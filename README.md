@@ -79,10 +79,14 @@ Every timer, round count and level ramp is a config value in that game's `index.
 - **Test mode**: pick a battery → landing page with an event ID → device check → for each game a
   required tutorial, then one timed run. No pause, no score or right/wrong during the cognitive games.
   Ends in a score report with section bars.
+- **Test mode, interview-platform batteries** (`platform: true`): section intro → what the games look at → game list →
+  instructions with a looping example → game → back to the list. The game screen shows only the level, the clock, the
+  level bar and a pause button, then a bare Correct or Incorrect. Your results come at the end.
 
 - **Ladder games** (`config.ladder`): a right answer goes up two levels, a wrong one or a timeout goes down one, in every mode. The score is
   the highest level won.
-- **Video interview**: prep timer, automatic recording, limited takes, playback and a self-check for each answer. Video
+- **Video interview**: overview → camera and mic check → unlimited practice questions under a blue ribbon → attempts screen →
+  question on the left, camera on the right, prep clock, 3-second count-in, answer clock. Automatic recording, limited takes, playback and a self-check for each answer. Video
   stays in memory and is dropped when you leave the page. The optional transcript uses the browser's speech recognition,
   which may send audio to the browser's maker.
 

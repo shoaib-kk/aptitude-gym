@@ -39,7 +39,7 @@ export function Notes() {
           </li>
           <li>
             <strong>HireVue-style games:</strong> about 3 minutes each, two to six of them, often in the same sitting as the video
-            questions. A right answer moves you up two levels out of 100 and a miss moves you down one. The level you reach counts for more than how many rounds you play.
+            questions. A right answer moves you up two levels out of 100 and a miss moves you down one. The level you reach counts for more than how many rounds you play. You see only Correct or Incorrect after each answer, and there is a pause button.
           </li>
           <li>
             <strong>One-way video interviews:</strong> 3 to 8 questions, 30 to 60 seconds to prepare, 1 to 3 minutes to answer.

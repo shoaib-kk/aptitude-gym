@@ -143,6 +143,12 @@ export interface GameModule<I = any, A = any> {
   generate(level: number, seed: number): I;
   /** For streams, where an item depends on the one before it. Used in place of generate after the first item. */
   follow?(level: number, seed: number, prev: I): I;
+  /** Looping example on the instructions screen: says the answer in words where the view cannot show it. */
+  demoAnswer?(item: I): string;
+  /** How long the example needs before its answer is shown, in ms. */
+  demoMs?: number;
+  /** The example only moves while the view is active (go/no-go streams). */
+  demoActive?: boolean;
   /** No right answers: results show only the review, never accuracy or a percentile. */
   unscored?: boolean;
   /** True for an answer that means "skip". */

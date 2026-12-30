@@ -5,6 +5,10 @@ export interface Battery {
   name: string;
   games: GameId[];
   note: string;
+  /** Run it the way HireVue does: section intro, game list, instructions, play. */
+  platform?: boolean;
+  /** No countdown: time is recorded, not limited. */
+  untimed?: boolean;
 }
 
 const COG6: GameId[] = ['token-tally', 'bubble-sums', 'turn-copy', 'pack-it', 'slide-path', 'red-pen'];
@@ -15,21 +19,24 @@ const EI: GameId[] = ['face-match', 'feeling-forecast', 'best-response'];
 export const BATTERIES: Battery[] = [
   {
     id: 'commbank',
+    platform: true,
     name: 'CommBank run',
     games: ['shape-spin', 'digit-recall', 'two-ways'],
     note: 'Three HireVue games in about 15 minutes. Candidates name Shapedance and a number-memorising game; the third is image-based and probably Portrait. The 7-question video interview follows.',
   },
   {
     id: 'anz',
+    platform: true,
     name: 'ANZ run',
     games: ['number-pick', 'odd-one-out', 'shape-spin', 'two-ways'],
     note: 'The four HireVue games an ANZ graduate candidate named in April 2026: Numerosity, Singularity, Shapedance and Portrait. The video questions are in the same sitting.',
   },
   {
     id: 'nab',
+    untimed: true,
     name: 'NAB run',
     games: ['most-least', 'fine-print', 'data-desk'],
-    note: 'Reported as an Amberjack assessment: work scenarios, then verbal and numerical questions, then three video questions. The real one has no countdown, so use the clocks here only to build pace.',
+    note: 'Reported as an Amberjack assessment: work scenarios, then verbal and numerical questions, then three video questions. No countdown here either, but it records how long you take, as the real one does.',
   },
   {
     id: 'westpac',
@@ -45,12 +52,14 @@ export const BATTERIES: Battery[] = [
   },
   {
     id: 'platform-short',
+    platform: true,
     name: 'HireVue games, short set',
     games: ['shape-spin', 'digit-recall', 'number-pick'],
     note: 'For a CommBank or BHP style invite. Candidates report two or three games. If one shows pairs of pictures and asks which is more like you, that is Portrait: it has no right answers.',
   },
   {
     id: 'platform-full',
+    platform: true,
     name: 'HireVue games, all ten',
     games: ['number-pick', 'shape-spin', 'digit-recall', 'ring-back', 'odd-one-out', 'path-slide', 'light-sum', 'picture-slide', 'face-name', 'red-dot'],
     note: 'For ANZ, Telstra or any invite that does not say which games you will get.',
@@ -76,6 +85,7 @@ export const BATTERIES: Battery[] = [
   },
   {
     id: 'amberjack',
+    untimed: true,
     name: 'Amberjack style',
     games: ['most-least', 'fine-print', 'data-desk'],
     note: 'For a CSL or AustralianSuper style invite. Follow it with the three-question video interview.',

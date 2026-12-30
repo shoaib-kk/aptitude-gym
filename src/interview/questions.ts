@@ -59,6 +59,14 @@ export const QUESTIONS: Question[] = [
   { topic: 'commercial', text: 'Tell us about something in the news that caught your eye, and why it matters to {e}.', tip: 'Summarise it in two sentences, then spend the rest on why it matters.' },
 ];
 
+/** Warm-ups for practice mode: never scored, never kept. */
+export const PRACTICE: Question[] = [
+  'Tell us a little about yourself.',
+  'What do you like to do when you are not studying or working?',
+  'Describe a place that you would like to visit, and why.',
+  'What is the best advice that anyone has given you?',
+].map((text) => ({ topic: 'motivation' as const, text, tip: '' }));
+
 export interface InterviewSet {
   id: string;
   name: string;
