@@ -37,6 +37,16 @@ export function Notes() {
             <strong>Basic skills test:</strong> 40 multiple-choice maths and verbal questions in 20 minutes. A newer
             version has an 8-minute maths and verbal module.
           </li>
+          <li>
+            <strong>HireVue-style games:</strong> about 3 minutes each, two to six of them, often in the same sitting as the video
+            questions. They get harder as you win, and the level you reach counts for more than how many rounds you play.
+          </li>
+          <li>
+            <strong>One-way video interviews:</strong> 3 to 8 questions, 30 to 60 seconds to prepare, 1 to 3 minutes to answer.
+          </li>
+          <li>
+            <strong>Workplace judgement:</strong> untimed, but scored against the employer&apos;s own values, so read those first.
+          </li>
           <li>Invites usually give 48 hours to 3 days to start, and recommend a computer with a mouse.</li>
         </ul>
       </section>

@@ -1,7 +1,8 @@
 # Aptitude Gym
 
-A practice trainer for game-based pre-employment assessments: cognitive games, emotional-intelligence
-items and a basic-skills test, with an endless adaptive drill, a full exam-conditions test mode and
+A practice trainer for the online assessments Australian employers use: interview-platform games, one-way video
+interviews, cognitive and emotional-intelligence games, workplace judgement, reasoning, trading-firm tests and a
+basic-skills test, with an endless adaptive drill, a full exam-conditions test mode and
 per-game stats. Single-page app, no backend: everything is stored in the browser (IndexedDB).
 
 **Play it: https://shoaib-kk.github.io/aptitude-gym/**
@@ -43,6 +44,24 @@ Never commit face photos. Imported photos live only in the browser that imported
 | Face Match | perceiving emotions | Perceiving | 30 items × 3 s, does the word match the face? |
 | Feeling Forecast | understanding emotions | Understanding | 20 items × 20 s, how will this person feel? |
 | Best Response | managing emotions | Managing | 15 items × 30 s, most effective response |
+| Number Pick | mental arithmetic | Interview platform | 3 min ladder, pick tiles that make the target |
+| Shape Spin | mental rotation | Interview platform | 3.3 min ladder, find the same pattern turned |
+| Digit Recall | working memory | Interview platform | 3 min ladder, forwards and backwards |
+| Ring Back | n-back memory | Interview platform | 3 min ladder, 1- to 3-back |
+| Odd One Out | visual search | Interview platform | 3 min ladder |
+| Path Slide | spatial planning | Interview platform | 5 min ladder, sliding-tile path |
+| Light Sum | running totals | Interview platform | 3 min ladder |
+| Work Call | situational judgement | Workplace | 12 scenarios, rank four responses, untimed |
+| Data Desk | tables, percentages, GST | Reasoning | 12 questions × 75 s |
+| Pattern Grid | abstract matrices | Reasoning | 15 grids × 40 s |
+| Logic Room | ordering, truth, syllogisms | Reasoning | 10 puzzles × 90 s |
+| Switch Box | deductive codes | Reasoning | 6 min open-ended |
+| Grid Gap | Latin squares | Reasoning | 6 min open-ended |
+| Next Number | sequences | Trading | 26 in 25 min, +1/−1/skip |
+| Odds On | probability, expected value | Trading | 30 × 90 s, pick the closest, +1/−1/skip |
+| Quick 80 | arithmetic | Trading | 80 in 8 min |
+| Code Match | visual comparison | Trading | 30 rounds, speeding up |
+| Rule Flip | task switching | Trading | 40 rounds, speeding up |
 | Basics 40 / 8-minute | maths, grammar, spelling, meaning | Basic skills | 40 questions in 20 min / 16 in 8 min |
 
 Every timer, round count and level ramp is a config value in that game's `index.tsx` (`config`,
@@ -55,6 +74,12 @@ Every timer, round count and level ramp is a config value in that game's `index.
 - **Test mode**: pick a battery → landing page with an event ID → device check → for each game a
   required tutorial, then one timed run. No pause, no score or right/wrong during the cognitive games.
   Ends in a score report with section bars.
+
+- **Ladder games** (`config.ladder`): a right answer goes up a level, a wrong one goes down, in every mode. The score is
+  the highest level won.
+- **Video interview**: prep timer, automatic recording, limited takes, playback and a self-check for each answer. Video
+  stays in memory and is dropped when you leave the page. The optional transcript uses the browser's speech recognition,
+  which may send audio to the browser's maker.
 
 ## “vs your history”
 
@@ -69,8 +94,9 @@ src/
   lib/        rng (seeded mulberry32), db (Dexie), history, batteries, hooks, router
   runner/     GameRunner (timers, adaptivity, logging), RunSummary
   games/      one folder per game: gen.ts (pure generator), index.tsx (module + view)
-  data/       JSON banks: red-pen, feeling-forecast, best-response, verbal
-  pages/      Home, Drill, Test mode, Score report, Stats, Notes, Face photos
+  data/       JSON banks: red-pen, feeling-forecast, best-response, verbal, work-call (options listed best first)
+  interview/  question bank, employer-style sets, speech stats
+  pages/      Home, Video interview, Drill, Test mode, Score report, Stats, Notes, Face photos
   tests/      vitest: generators, banks, maths keys
 ```
 

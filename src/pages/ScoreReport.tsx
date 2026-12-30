@@ -8,6 +8,10 @@ const GROUPS: { title: string; sections: Section[] }[] = [
   { title: 'Cognitive aptitude', sections: ['problem', 'numerical', 'verbal'] },
   { title: 'Emotional intelligence', sections: ['perceiving', 'understanding', 'managing'] },
   { title: 'Basic skills', sections: ['basic'] },
+  { title: 'Interview-platform games', sections: ['arithmetic', 'spatial', 'memory', 'attention'] },
+  { title: 'Workplace judgement', sections: ['judgement'] },
+  { title: 'Reasoning', sections: ['reasoning'] },
+  { title: 'Trading-firm tests', sections: ['trading', 'reaction'] },
 ];
 
 const mean = (xs: number[]) => (xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : null);
@@ -101,7 +105,7 @@ export function ScoreReport({
                             </button>
                           </span>
                           <span className="muted small">
-                            score {r.score} · {acc(r)}% right · {(r.avgMs / 1000).toFixed(1)} s/item
+                            {GAMES[r.gameId].config.ladder ? 'top level' : 'score'} {r.score} · {acc(r)}% right · {(r.avgMs / 1000).toFixed(1)} s/item
                             {s2 && s2.percentile == null && ` · history ${s2.n}/${MIN_HISTORY}`}
                             {s2?.percentile != null && s2.early && ' · early estimate'}
                           </span>

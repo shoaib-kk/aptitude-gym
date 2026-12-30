@@ -45,6 +45,15 @@ export interface BatteryLog {
   completed: boolean;
 }
 
+/** One practice video interview: self-review only, never the video itself. */
+export interface InterviewLog {
+  id: string;
+  set: string;
+  employer: string;
+  startedAt: number;
+  answers: { question: string; topic: string; seconds: number; limit: number; words: number; checks: string[] }[];
+}
+
 /** A face photo the user imported for Face Match. Kept on this device only. */
 export interface FaceImage {
   id?: number;
@@ -59,6 +68,7 @@ class TrainerDB extends Dexie {
   runs!: Table<RunLog, string>;
   batteries!: Table<BatteryLog, string>;
   faces!: Table<FaceImage, number>;
+  interviews!: Table<InterviewLog, string>;
 
   constructor() {
     super('aptitude-gym');
@@ -68,6 +78,7 @@ class TrainerDB extends Dexie {
       batteries: 'id, batteryId, startedAt',
       faces: '++id, emotion',
     });
+    this.version(2).stores({ interviews: 'id, startedAt' });
   }
 }
 
@@ -75,7 +86,7 @@ export const db = new TrainerDB();
 
 /** True once we know IndexedDB is unusable (private mode, sandboxed frame): fall back to memory. */
 let memoryOnly = false;
-const mem = { items: [] as ItemLog[], runs: [] as RunLog[], batteries: [] as BatteryLog[] };
+const mem = { items: [] as ItemLog[], runs: [] as RunLog[], batteries: [] as BatteryLog[], interviews: [] as InterviewLog[] };
 
 async function guard<T>(fn: () => Promise<T>, fallback: () => T): Promise<T> {
   if (memoryOnly) return fallback();
@@ -135,6 +146,20 @@ export const store = {
       () => db.batteries.toArray(),
       () => mem.batteries.slice(),
     ),
+  putInterview: (v: InterviewLog) =>
+    guard(
+      async () => {
+        await db.interviews.put(v);
+      },
+      () => {
+        mem.interviews = mem.interviews.filter((r) => r.id !== v.id).concat(v);
+      },
+    ),
+  interviews: () =>
+    guard(
+      () => db.interviews.toArray(),
+      () => mem.interviews.slice(),
+    ),
   exportAll: async () => ({
     app: 'aptitude-gym',
     version: 1,
@@ -142,14 +167,16 @@ export const store = {
     runs: await store.runs(),
     items: await store.items(),
     batteries: await store.batteries(),
+    interviews: await store.interviews(),
   }),
-  importAll: async (data: { runs?: RunLog[]; items?: ItemLog[]; batteries?: BatteryLog[] }) => {
+  importAll: async (data: { runs?: RunLog[]; items?: ItemLog[]; batteries?: BatteryLog[]; interviews?: InterviewLog[] }) => {
     const items = (data.items ?? []).map(({ id: _id, ...rest }) => rest as ItemLog);
     await guard(
       async () => {
-        await db.transaction('rw', db.runs, db.items, db.batteries, async () => {
+        await db.transaction('rw', db.runs, db.items, db.batteries, db.interviews, async () => {
           await db.runs.bulkPut(data.runs ?? []);
           await db.batteries.bulkPut(data.batteries ?? []);
+          await db.interviews.bulkPut(data.interviews ?? []);
           await db.items.bulkAdd(items);
         });
       },
@@ -157,18 +184,20 @@ export const store = {
         mem.runs.push(...(data.runs ?? []));
         mem.items.push(...items);
         mem.batteries.push(...(data.batteries ?? []));
+        mem.interviews.push(...(data.interviews ?? []));
       },
     );
   },
   clearAll: () =>
     guard(
       async () => {
-        await Promise.all([db.items.clear(), db.runs.clear(), db.batteries.clear()]);
+        await Promise.all([db.items.clear(), db.runs.clear(), db.batteries.clear(), db.interviews.clear()]);
       },
       () => {
         mem.items = [];
         mem.runs = [];
         mem.batteries = [];
+        mem.interviews = [];
       },
     ),
 };

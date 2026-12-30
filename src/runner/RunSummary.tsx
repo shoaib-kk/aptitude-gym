@@ -82,7 +82,7 @@ export function RunSummary({
       <div className="summary-stats">
         <div className="stat">
           <div className="stat-value">{result.score}</div>
-          <div className="stat-label">score</div>
+          <div className="stat-label">{game.config.ladder ? 'highest level won' : 'score'}</div>
         </div>
         <div className="stat">
           <div className="stat-value">{acc}%</div>

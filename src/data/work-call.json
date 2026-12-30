@@ -1,0 +1,362 @@
+[
+  {
+    "id": "w001",
+    "difficulty": 1,
+    "scenario": "You are two weeks into an internship. Your supervisor asks for a sales summary by 3 pm, and at 1 pm you find that two of the source files do not match.",
+    "options": [
+      "Tell your supervisor now which figures don't match, suggest which file looks right, and keep building the rest.",
+      "Work out which file is right on your own, and tell your supervisor at 3 pm what you changed.",
+      "Send the summary at 3 pm using the newer file, with a small footnote saying the figures may change.",
+      "Send the summary at 3 pm using the newer file, and mention the mismatch if anyone asks about the numbers later."
+    ],
+    "reason": "Raising it early with a suggestion lets the supervisor choose. Fixing it alone is reasonable but risky, a vague footnote hides the problem, and staying quiet is the worst option."
+  },
+  {
+    "id": "w002",
+    "difficulty": 1,
+    "scenario": "A customer calls, upset that their refund is five days late. You can see the delay was your company's mistake, but you can't approve refunds yourself.",
+    "options": [
+      "Apologise, explain what went wrong, get it to someone who can approve it, and call back at a set time.",
+      "Apologise, log the issue as urgent in the system, and tell them someone will be in touch soon.",
+      "Explain that refunds are handled by another team, and give them that team's number and the reference they'll need to quote.",
+      "Tell them that refunds can take a while and suggest they wait a few more days."
+    ],
+    "reason": "Owning it to the end beats logging it. Passing the customer on makes them do the work, and asking them to wait ignores a mistake you know about."
+  },
+  {
+    "id": "w003",
+    "difficulty": 1,
+    "scenario": "In a team meeting, a quieter teammate starts to make a point and is talked over. The conversation moves on.",
+    "options": [
+      "At the next pause, say you'd like to hear the rest of their point and hand the conversation back to them.",
+      "Message them during the meeting to say their point sounded useful and that they should raise it again.",
+      "Ask them after the meeting what they wanted to say, and pass it on to the whole group by email so that it isn't lost.",
+      "Leave it, because speaking up in meetings is something each person has to learn to do."
+    ],
+    "reason": "Making space in the moment gets the idea heard and credited. A private nudge helps a little, relaying it later takes the point away from them, and leaving it changes nothing."
+  },
+  {
+    "id": "w004",
+    "difficulty": 1,
+    "scenario": "You notice a spill on the floor of the warehouse you are visiting. No one is nearby, and you are due in a meeting in two minutes.",
+    "options": [
+      "Stay by it so no one slips, call someone to clean it up, and message the meeting that you'll be late.",
+      "Put a nearby cone or sign beside it so that people can see it, then report it to the site team on your way to the meeting.",
+      "Go to the meeting, and report the spill to the site manager as soon as it finishes.",
+      "Go to the meeting, since the site team checks the floor regularly and will find it."
+    ],
+    "reason": "Safety comes before being on time. Marking and reporting it is close behind, while anything that leaves an unmarked hazard is poor."
+  },
+  {
+    "id": "w005",
+    "difficulty": 1,
+    "scenario": "Your manager gives you feedback that your reports are too long. You had thought the detail was a strength.",
+    "options": [
+      "Ask which parts they use, cut the next report to fit, and check whether it now works for them.",
+      "Thank them, and shorten the next report by moving most of the detail into an appendix.",
+      "Explain why each of the sections is there, and offer to cut any that they still think is unnecessary after that.",
+      "Keep the format, as other readers may value the detail, but add a summary at the top."
+    ],
+    "reason": "Asking what they use and checking back shows you act on feedback. An appendix is a sensible guess, defending the detail first is weaker, and keeping the format ignores the point."
+  },
+  {
+    "id": "w006",
+    "difficulty": 1,
+    "scenario": "You are asked to use a software tool you have never used, for a task due at the end of the week. Everyone in the team is busy.",
+    "options": [
+      "Spend an hour on the official tutorial, try a small part of the task, then take specific questions to a teammate.",
+      "Ask a teammate for a quick walkthrough before you start, so you don't pick up bad habits.",
+      "Do the task in a tool you already know, and explain in your handover why you switched.",
+      "Tell your manager that you haven't been trained, and ask for the task to go to someone who already knows the tool well."
+    ],
+    "reason": "Trying first and asking specific questions respects others' time. Asking straight away is fine but costs them more, and changing the tool or the owner avoids the task."
+  },
+  {
+    "id": "w007",
+    "difficulty": 1,
+    "scenario": "You sent a client an email with the wrong attachment. It holds only general information, nothing confidential. No one has noticed yet.",
+    "options": [
+      "Send the right file straight away with a short apology, and let your manager know.",
+      "Send the right file straight away with a short apology, and leave it there.",
+      "Ask your manager how they would like you to handle it before you send anything else to the client.",
+      "Wait to see if the client mentions it, and send the right file if they do."
+    ],
+    "reason": "A quick, open fix is best, and a heads-up means your manager isn't surprised. Waiting for permission is slow for a small mistake, and hoping no one notices is the weakest."
+  },
+  {
+    "id": "w008",
+    "difficulty": 1,
+    "scenario": "Two teammates want your help today. One has a client deadline at 5 pm. The other wants comments on a plan that is due next week.",
+    "options": [
+      "Help with the 5 pm deadline first, and agree a time tomorrow to go through the plan.",
+      "Help with the 5 pm deadline first, and tell the other teammate you'll get to it when you can.",
+      "Split the afternoon evenly between them, so that both get some of your time.",
+      "Start with the plan, since that teammate asked first and it's fairer to go in order."
+    ],
+    "reason": "Prioritise by urgency and give the other person a firm time. A vague promise is weaker, splitting evenly puts the deadline at risk, and first come, first served ignores the stakes."
+  },
+  {
+    "id": "w009",
+    "difficulty": 1,
+    "scenario": "On a shared project, you find a small error in a section that a senior colleague wrote. The report goes out tomorrow.",
+    "options": [
+      "Message them today with the page, the figure and what you think it should be, and ask them to confirm.",
+      "Mention to them that there may be an error in their section and suggest that they check it again.",
+      "Correct the figure yourself in the shared file, and leave a comment saying that you changed it.",
+      "Leave it as it is, as they are more senior than you and have probably checked the section more than once already."
+    ],
+    "reason": "A specific, private and timely note is easy to act on. A vague warning costs them time, changing it without asking could be wrong, and staying silent lets the error out."
+  },
+  {
+    "id": "w010",
+    "difficulty": 1,
+    "scenario": "You finish your work for the day two hours early. Your manager is in meetings all afternoon.",
+    "options": [
+      "Ask the team if anyone needs a hand, and use any spare time on the next item in your plan.",
+      "Get a head start on tomorrow's work, and tell your manager about it in the morning.",
+      "Use the time for an online course that's related to your role.",
+      "Message your manager to ask what you should do, and wait for a reply before starting anything."
+    ],
+    "reason": "Helping the team's current work comes first, and getting ahead is nearly as good. Learning is useful but less pressing, and waiting for instructions shows the least initiative."
+  },
+  {
+    "id": "w011",
+    "difficulty": 2,
+    "scenario": "You are analysing survey data for a client. The results don't support the message your team planned to present on Friday.",
+    "options": [
+      "Recheck the analysis, then show the team lead today what the data says and suggest how the message could change.",
+      "Tell the team lead that the results are not as expected, and ask how they'd like to present them.",
+      "Present the planned message on Friday, and include the full results in the appendix, where the client can look at them if they wish.",
+      "Look for a subgroup in the survey whose answers do support the planned message, and lead with that."
+    ],
+    "reason": "Check, raise it early and bring a way forward. Raising it without a proposal is still honest, burying it in an appendix misleads, and hunting for a flattering subgroup is worse."
+  },
+  {
+    "id": "w012",
+    "difficulty": 2,
+    "scenario": "A teammate on your group project has missed two deadlines. You've heard that they are dealing with something at home.",
+    "options": [
+      "Talk to them privately, ask how things are going, and agree what they can manage and what to move.",
+      "Quietly pick up their tasks for now, so that the project stays on track and they get some space without having to ask for it.",
+      "Raise the missed deadlines at the next team meeting, so the group can agree how to share out the work.",
+      "Tell the project lead that they are unreliable, so that it's on record if the project runs late."
+    ],
+    "reason": "A private, caring talk fixes both the person's load and the plan. Covering quietly isn't sustainable, raising it in front of everyone embarrasses them, and reporting first skips the conversation."
+  },
+  {
+    "id": "w013",
+    "difficulty": 2,
+    "scenario": "Your manager asks you to finish a task by a method you think is slower than one you know from university.",
+    "options": [
+      "Explain your method briefly, with an estimate of the time it saves, and go with whichever they choose.",
+      "Use their method this time, and suggest yours once you have seen how the task works in practice.",
+      "Use your method, and show them the time you saved when you hand in the result.",
+      "Use their method, and tell your teammates that there's a much faster way to do it that your manager doesn't know about."
+    ],
+    "reason": "Offer the idea with evidence and respect the decision. Suggesting it afterwards is fine but late, switching without asking breaks trust, and grumbling helps no one."
+  },
+  {
+    "id": "w014",
+    "difficulty": 2,
+    "scenario": "You are given access to a customer database for a project. A friend at another company asks how many customers you have in their suburb.",
+    "options": [
+      "Tell them that you can't share anything from work data, and change the subject.",
+      "Say that you're not sure if you can share it, and that you'll ask your manager.",
+      "Give them a rough range rather than the real number, so that nothing exact gets out.",
+      "Give them the number, as a count on its own doesn't identify any customer."
+    ],
+    "reason": "Work data is not yours to share, in any form. Checking first is safe but unnecessary, and both a range and an exact count are a breach."
+  },
+  {
+    "id": "w015",
+    "difficulty": 2,
+    "scenario": "Halfway through a three-month project, the client asks for an extra feature. Your team could do it, but the main delivery would slip by two weeks.",
+    "options": [
+      "Work out the effect on time and cost, and give the client the choice between adding it now and doing it later.",
+      "Tell the client that it's a good idea for a second phase, and carry on with the plan as it was agreed at the start of the project.",
+      "Agree to the feature, and ask the team to work extra hours so that the date doesn't move.",
+      "Agree to the feature to keep the client happy, and tell them about the delay nearer the time."
+    ],
+    "reason": "Give the client a clear trade-off and let them decide. Deferring it is safe but decides for them, overloading the team isn't sustainable, and hiding the delay damages trust most."
+  },
+  {
+    "id": "w016",
+    "difficulty": 2,
+    "scenario": "You are the only person in a workshop who doesn't follow a key term that everyone keeps using.",
+    "options": [
+      "Ask for a one-line explanation when there's a natural pause, as others may be unsure as well.",
+      "Look the term up on your phone while you listen, and ask afterwards if it's still unclear.",
+      "Write it down, and ask a colleague you know well to explain it to you after the workshop.",
+      "Nod along, and work out what it means from the slides when they are sent around."
+    ],
+    "reason": "Asking openly is quickest and often helps others too. Looking it up mostly works, asking later means you miss part of the workshop, and nodding along hides the gap."
+  },
+  {
+    "id": "w017",
+    "difficulty": 2,
+    "scenario": "You and a colleague disagree about how to lay out a dashboard. You have each explained your view twice.",
+    "options": [
+      "Suggest showing both versions to two of the people who'll use it, and go with what works for them.",
+      "Ask your manager to look at both of the versions and choose one, so that you can both stop debating it and move on.",
+      "Agree to use their layout, and keep your own version in case theirs doesn't work out.",
+      "Build your own version, since the work is assigned to you, and let them know that it's finished."
+    ],
+    "reason": "Letting users decide settles it with evidence. A manager's decision ends it but uses their time, giving in with a backup plan leaves it unresolved, and going ahead alone harms the relationship."
+  },
+  {
+    "id": "w018",
+    "difficulty": 2,
+    "scenario": "A colleague from overseas has just joined, and some of the team joke about their accent. The colleague laughs along.",
+    "options": [
+      "Say calmly at the time that it's not okay, and check in with the colleague privately afterwards.",
+      "Check in with the colleague privately, and ask if they'd like you to do anything about it.",
+      "Speak to your manager about how the team has been behaving, without telling the colleague that you've done so.",
+      "Let it go for now, as the colleague is laughing and doesn't seem to mind."
+    ],
+    "reason": "Speaking up at the time sets the standard, and the check-in supports the person. A private check-in alone is still good, going around them is weaker, and laughing along doesn't mean it's fine."
+  },
+  {
+    "id": "w019",
+    "difficulty": 2,
+    "scenario": "Your manager is on leave. A client asks for a 10% discount to sign today. You don't have the authority to agree to it.",
+    "options": [
+      "Tell the client that you'll get an answer today, and take it to whoever is covering for your manager.",
+      "Tell the client that you can't approve discounts, and offer to raise it when your manager is back.",
+      "Text your manager on leave, explain that it's urgent, and hold the client until they reply.",
+      "Agree to the discount to secure the sale, and explain your reasons to your manager afterwards."
+    ],
+    "reason": "Use the cover arrangement and give a clear timeframe. Waiting for your manager may lose the sale but stays within your limits, interrupting leave skips the cover, and going beyond your authority is the most serious."
+  },
+  {
+    "id": "w020",
+    "difficulty": 2,
+    "scenario": "You realise on Wednesday that you won't finish a report due on Friday, even if you work late both nights.",
+    "options": [
+      "Tell your manager today, with what will be ready by Friday and two options for the rest.",
+      "Tell your manager today that you're behind, and ask for the deadline to be moved to Monday.",
+      "Work late on both nights to get as far as you can, and tell your manager on Friday morning how much is still missing.",
+      "Hand in a thinner version of the report on Friday without pointing out what was left out."
+    ],
+    "reason": "Early warning with options gives your manager the most room. Early warning alone is next, a Friday surprise leaves no time to react, and hiding the gap is the worst."
+  },
+  {
+    "id": "w021",
+    "difficulty": 3,
+    "scenario": "You find that a model your team has used for a month has a bug. It slightly overstated the results in two reports that clients have already received.",
+    "options": [
+      "Tell your lead today, with the size of the error, the reports affected and a draft correction for the clients.",
+      "Fix the bug, rerun both reports, and take the corrected versions to your lead when they're ready.",
+      "Fix the bug so that future reports are right, and tell your lead that the figures in some of the past ones were very slightly high.",
+      "Fix the bug for future reports, and note the change in the code history for anyone who looks."
+    ],
+    "reason": "Clients relied on those figures, so your lead needs the full picture now. Fixing first delays that, playing it down leaves the clients uninformed, and a note in the code tells nobody."
+  },
+  {
+    "id": "w022",
+    "difficulty": 3,
+    "scenario": "Your team is about to launch an app. In testing, you find that it doesn't work with a screen reader. The launch is in three days, and the team is tired.",
+    "options": [
+      "Show the team what breaks and for whom, and propose fixing the main steps before launch and the rest soon after.",
+      "Raise it with the product owner, and ask them to decide whether the launch should be moved.",
+      "Log it as a high-priority issue for the first update after release, and let the launch go ahead on the date that was planned.",
+      "Mention it after the launch, when the team has had a rest and has time to deal with it."
+    ],
+    "reason": "A specific, staged fix respects both the users and the date. Escalating without a proposal is still responsible, logging it for later launches something you know excludes people, and staying quiet is worst."
+  },
+  {
+    "id": "w023",
+    "difficulty": 3,
+    "scenario": "A senior manager asks you to leave a poor result out of a slide deck for the board, saying it will only confuse people.",
+    "options": [
+      "Say that you think the board would want to know, and offer to add a line of context so it's clear.",
+      "Ask your own manager for advice before you change anything in the deck.",
+      "Take the result out, and keep a record of who asked you to do it and when.",
+      "Take the result out, since they know the board better than you do."
+    ],
+    "reason": "Offer a constructive way to stay honest. Getting advice before acting is a good second, while recording it protects only you, and simply complying misleads the board."
+  },
+  {
+    "id": "w024",
+    "difficulty": 3,
+    "scenario": "You are coordinating four volunteers for a community event. One keeps changing the plan without telling the others, and two of them are now annoyed.",
+    "options": [
+      "Speak to the volunteer alone, hear why they made the changes, and agree how changes get shared from now on.",
+      "Send the whole group a message to remind everyone to check with you before changing the plan.",
+      "Give the volunteer a separate task of their own, so their changes don't affect the others.",
+      "Ask the two volunteers who are annoyed to sort it out with them directly, as they know the details of what was changed."
+    ],
+    "reason": "Go to the source, listen and set a shared rule. A group reminder may miss its target, isolating them avoids the issue, and handing it to the others gives up your role."
+  },
+  {
+    "id": "w025",
+    "difficulty": 3,
+    "scenario": "You are offered free tickets to the AFL Grand Final by a supplier. Your team will choose between that supplier and two others next month.",
+    "options": [
+      "Decline politely, and tell your manager about the offer so that it can be recorded.",
+      "Ask your manager or the compliance team whether you're allowed to accept the tickets.",
+      "Decline politely, and don't mention it, since you didn't take anything.",
+      "Accept, but step back from scoring that supplier so that the choice stays fair."
+    ],
+    "reason": "Decline and disclose, because the timing alone creates a conflict. Asking first is sound, declining silently leaves out something others should know, and accepting creates the conflict."
+  },
+  {
+    "id": "w026",
+    "difficulty": 3,
+    "scenario": "You are leading a stand-up. A developer says a task is “nearly done” for the fourth day in a row.",
+    "options": [
+      "Ask what is left and what's in the way, and offer to look at it together straight after.",
+      "Ask them for a firm finish time, and check in with them again when that time comes.",
+      "Reassign part of the task to someone else, so that the work isn't held up any longer.",
+      "Say in front of the team that the task has already taken far too long and that it needs to be finished by the end of today."
+    ],
+    "reason": "Find the blocker and offer help without an audience. A firm time adds clarity but may miss the cause, reassigning is premature, and calling them out in public makes it harder to ask for help."
+  },
+  {
+    "id": "w027",
+    "difficulty": 3,
+    "scenario": "A client texts you at 9 pm asking for a file that holds other customers' details. They say that they need it for a meeting at 8 am.",
+    "options": [
+      "Reply that you can't share that file, and offer a version without the other customers' details before 8 am.",
+      "Reply that you can't share that file, and that you'll look at it with your manager in the morning.",
+      "Leave it until you start work, as it came in outside hours, and then ask your manager.",
+      "Send the file with a password, and ask them to delete it after the meeting."
+    ],
+    "reason": "Protect the data and still solve their problem. A clear no is right but leaves them stuck, silence leaves them waiting, and a password does not make the sharing allowed."
+  },
+  {
+    "id": "w028",
+    "difficulty": 3,
+    "scenario": "Your graduate rotation is ending. The team you are leaving wants you to finish a project, while your new team wants you full time from Monday.",
+    "options": [
+      "Set out the time left on the project, and bring both managers together to agree a handover plan.",
+      "Write full handover notes by Friday, and tell your old team that you'll answer questions as they come.",
+      "Do the old project in the evenings, so that neither of the teams is let down.",
+      "Start with the new team on Monday as agreed, and let your old manager work out who should take on the rest of the project."
+    ],
+    "reason": "The managers own the trade-off, so give them the facts and a shared decision. Good notes help but one side decides alone, evenings hide the clash, and walking away drops the work."
+  },
+  {
+    "id": "w029",
+    "difficulty": 3,
+    "scenario": "While reviewing expense claims, you notice that a well-liked colleague has claimed the same taxi trip twice.",
+    "options": [
+      "Report what you found, with both receipts, to the person who handles claims, without guessing at the reason.",
+      "Ask the colleague about it privately first to give them a chance to explain, and then report it if they can't.",
+      "Reject the second claim in the system, and leave a note that it's a duplicate.",
+      "Approve both claims, as the amount is small and it was probably a mistake."
+    ],
+    "reason": "State the facts to the right person and leave the judgement to them. Asking first is kind but could tip off someone if it's deliberate, a silent rejection leaves it unrecorded, and approving it is a failure of the review."
+  },
+  {
+    "id": "w030",
+    "difficulty": 3,
+    "scenario": "Your team uses an AI tool to draft client summaries. You spot a statistic in a draft that you can't find in any source. The summary is due in an hour.",
+    "options": [
+      "Take the statistic out, check the draft's other figures against their sources, and tell the team what you found.",
+      "Take the statistic out, send the summary on time, and check the rest of the figures afterwards.",
+      "Keep the statistic, but add “approximately” in front of it, along with a note to say that the figure is still being confirmed.",
+      "Keep the statistic, as the tool has been reliable so far and the client is waiting for the summary."
+    ],
+    "reason": "One invented figure means that the others need checking before it goes out. Removing it but checking later risks a second error, softening an unsupported claim is still a claim, and trusting it is worst."
+  }
+]

@@ -7,6 +7,7 @@ import { go } from '../lib/router';
 
 export function configSummary(cfg: GameConfig): string {
   const p = cfg.perRoundSeconds;
+  if (cfg.ladder && cfg.totalSeconds) return `${cfg.totalSeconds / 60} min, climb as high as you can`;
   if (cfg.openEnded && cfg.totalSeconds) return `${cfg.totalSeconds / 60} min, as many as you can`;
   if (typeof p === 'number') return `${cfg.rounds} rounds × ${p} s`;
   if (Array.isArray(p)) return `${cfg.rounds} rounds in ${Math.round(p.reduce((a, b) => a + b, 0) / 60)} min`;
@@ -15,7 +16,7 @@ export function configSummary(cfg: GameConfig): string {
 }
 
 export function GameList() {
-  const families = ['cognitive', 'emotional', 'basic'] as const;
+  const families = ['platform', 'cognitive', 'emotional', 'workplace', 'reasoning', 'trading', 'basic'] as const;
   return (
     <div className="page">
       <h1>Drill</h1>
@@ -60,6 +61,7 @@ export function GameIntro({ game }: { game: GameModule }) {
           <li key={i}>{h}</li>
         ))}
       </ul>
+      {game.seenAt && <p className="small muted">Format reported at: {game.seenAt}</p>}
       {game.fidelityNote && <p className="note">{game.fidelityNote}</p>}
       {game.id === 'face-match' && (
         <p>

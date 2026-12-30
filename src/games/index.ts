@@ -8,8 +8,20 @@ import { redPen } from './red-pen';
 import { faceMatch } from './emotion/faces';
 import { feelingForecast, bestResponse } from './emotion/scenarios';
 import { basics40, basics8 } from './basic';
+import { digitRecall, lightSum, numberPick, oddOneOut, pathSlide, ringBack, shapeSpin } from './platform';
+import { dataDesk, gridGap, logicRoom, patternGrid, switchBox } from './reasoning';
+import { codeMatch, nextNumber, oddsOn, quick80, ruleFlip } from './trading';
+import { workCall } from './workplace';
 
-export const GAME_LIST: GameModule[] = [tokenTally, bubbleSums, turnCopy, packIt, slidePath, redPen, faceMatch, feelingForecast, bestResponse, basics40, basics8];
+export const GAME_LIST: GameModule[] = [
+  numberPick, shapeSpin, digitRecall, ringBack, oddOneOut, pathSlide, lightSum,
+  tokenTally, bubbleSums, turnCopy, packIt, slidePath, redPen,
+  faceMatch, feelingForecast, bestResponse,
+  workCall,
+  dataDesk, patternGrid, logicRoom, switchBox, gridGap,
+  nextNumber, oddsOn, quick80, codeMatch, ruleFlip,
+  basics40, basics8,
+];
 
 export const GAMES = Object.fromEntries(GAME_LIST.map((g) => [g.id, g])) as Record<GameId, GameModule>;
 
@@ -25,10 +37,22 @@ export const SECTION_LABEL: Record<Section, string> = {
   understanding: 'Understanding emotions',
   managing: 'Managing emotions',
   basic: 'Basic skills',
+  arithmetic: 'Mental arithmetic',
+  memory: 'Working memory',
+  spatial: 'Spatial',
+  attention: 'Attention to detail',
+  reasoning: 'Reasoning',
+  trading: 'Trading maths',
+  reaction: 'Speed and switching',
+  judgement: 'Workplace judgement',
 };
 
 export const FAMILY_LABEL = {
+  platform: 'Interview-platform games',
   cognitive: 'Cognitive games',
   emotional: 'Emotional intelligence games',
+  workplace: 'Workplace judgement',
+  reasoning: 'Reasoning tests',
+  trading: 'Trading-firm tests',
   basic: 'Basic skills test',
 } as const;

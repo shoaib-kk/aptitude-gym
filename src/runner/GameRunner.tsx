@@ -49,6 +49,7 @@ export function GameRunner(props: RunnerProps) {
     startedAt: Date.now(),
     round: -1,
     level: startLevel,
+    peak: 0,
     recent: [] as boolean[],
     streak: 0,
     score: 0,
@@ -65,6 +66,7 @@ export function GameRunner(props: RunnerProps) {
   const [cur, setCur] = useState<Current | null>(null);
   const [reveal, setReveal] = useState<Outcome | null>(null);
   const [waitNext, setWaitNext] = useState(false);
+  const [askQuit, setAskQuit] = useState(false);
   const [, setTick] = useState(0);
 
   function perItemMs(round: number): number | null {
@@ -83,7 +85,7 @@ export function GameRunner(props: RunnerProps) {
 
   function levelFor(round: number): number {
     if (tutorial) return 1;
-    if (mode === 'drill') return run.level;
+    if (mode === 'drill' || cfg.ladder) return run.level;
     if (game.testLevel) return game.testLevel(round, cfg.rounds);
     return Math.min(cfg.maxLevel, 1 + Math.floor((round * cfg.maxLevel) / cfg.rounds));
   }
@@ -186,7 +188,11 @@ export function GameRunner(props: RunnerProps) {
       void store.addItems([log]);
     }
 
-    if (mode === 'drill') {
+    if (cfg.ladder) {
+      if (outcome.correct) run.peak = Math.max(run.peak, c.level);
+      run.score = run.peak;
+      if (!tutorial) run.level = Math.max(1, Math.min(cfg.maxLevel, run.level + (outcome.correct ? 1 : -1)));
+    } else if (mode === 'drill') {
       // Adaptive: 3 right in a row -> harder; 2 wrong in a row -> easier.
       run.recent.push(outcome.correct);
       const last = run.recent.slice(-3);
@@ -256,6 +262,7 @@ export function GameRunner(props: RunnerProps) {
 
   let roundLabel: string;
   if (tutorial) roundLabel = `Practice ${cur.round + 1} of ${tutorialRounds}`;
+  else if (cfg.ladder) roundLabel = `Level ${cur.level}`;
   else if (mode === 'drill') roundLabel = `Item ${cur.round + 1} · level ${cur.level}`;
   else if (cfg.openEnded) roundLabel = `Puzzle ${cur.round + 1}`;
   else roundLabel = `Round ${cur.round + 1} of ${cfg.rounds}`;
@@ -269,7 +276,7 @@ export function GameRunner(props: RunnerProps) {
         </div>
         <div className="runner-stats">
           {showScore && game.bonus && run.streak >= 3 && <span className="pill pill-accent">Streak {run.streak}</span>}
-          {showScore && <span className="pill">Score {run.score}</span>}
+          {showScore && <span className="pill">{cfg.ladder ? 'Top level' : 'Score'} {run.score}</span>}
           {totalLeft != null && (
             <span className={'pill' + (totalLeft < 15000 ? ' pill-warn' : '')} aria-label="Time left in this game">
               ⏱ {fmtClock(totalLeft)}
@@ -280,18 +287,28 @@ export function GameRunner(props: RunnerProps) {
               End drill
             </button>
           )}
-          {onQuit && mode !== 'drill' && (
-            <button
-              className="btn btn-small btn-ghost"
-              onClick={() => {
-                if (confirm(mode === 'test' ? 'Abandon the rest of this test? This game will not count; games you have finished are kept.' : 'Quit this run?')) {
-                  run.ended = true;
-                  onQuit();
-                }
-              }}
-            >
+          {onQuit && mode !== 'drill' && !askQuit && (
+            <button className="btn btn-small btn-ghost" onClick={() => setAskQuit(true)}>
               {mode === 'test' ? 'Abandon' : 'Quit'}
             </button>
+          )}
+          {onQuit && askQuit && (
+            <span className="row gap-s" role="alertdialog" aria-label="Confirm quitting">
+              <span className="small">{mode === 'test' ? 'Abandon the test? This game won’t count.' : 'Quit this run?'}</span>
+              <button
+                className="btn btn-small btn-bad"
+                onClick={() => {
+                  run.ended = true;
+                  window.clearTimeout(run.pending);
+                  onQuit();
+                }}
+              >
+                Yes, stop
+              </button>
+              <button className="btn btn-small" onClick={() => setAskQuit(false)}>
+                Keep going
+              </button>
+            </span>
           )}
         </div>
       </div>

@@ -5,11 +5,13 @@ import { TestPage } from './pages/TestPage';
 import { StatsPage } from './pages/StatsPage';
 import { Notes } from './pages/Notes';
 import { FacesPage } from './pages/FacesPage';
+import { InterviewPage } from './pages/InterviewPage';
 
 const NAV = [
   ['', 'Home'],
   ['drill', 'Drill'],
   ['test', 'Test mode'],
+  ['interview', 'Video interview'],
   ['stats', 'Stats'],
   ['notes', 'Notes'],
 ] as const;
@@ -36,6 +38,7 @@ export function App() {
         {top === '' && <Home />}
         {top === 'drill' && <DrillPage gameId={route[1]} />}
         {top === 'test' && <TestPage />}
+        {top === 'interview' && <InterviewPage />}
         {top === 'stats' && <StatsPage />}
         {top === 'notes' && <Notes />}
         {top === 'faces' && <FacesPage />}

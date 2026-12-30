@@ -11,7 +11,29 @@ export type GameId =
   | 'feeling-forecast'
   | 'best-response'
   | 'basics-40'
-  | 'basics-8';
+  | 'basics-8'
+  // interview-platform games
+  | 'number-pick'
+  | 'shape-spin'
+  | 'digit-recall'
+  | 'ring-back'
+  | 'odd-one-out'
+  | 'path-slide'
+  | 'light-sum'
+  // reasoning tests
+  | 'data-desk'
+  | 'pattern-grid'
+  | 'logic-room'
+  | 'switch-box'
+  | 'grid-gap'
+  // trading-firm tests
+  | 'next-number'
+  | 'odds-on'
+  | 'quick-80'
+  | 'code-match'
+  | 'rule-flip'
+  // workplace judgement
+  | 'work-call';
 
 /** Score-report sections, mirroring the real report's sub-scores. */
 export type Section =
@@ -21,9 +43,17 @@ export type Section =
   | 'perceiving'
   | 'understanding'
   | 'managing'
-  | 'basic';
+  | 'basic'
+  | 'arithmetic'
+  | 'memory'
+  | 'spatial'
+  | 'attention'
+  | 'reasoning'
+  | 'trading'
+  | 'reaction'
+  | 'judgement';
 
-export type Family = 'cognitive' | 'emotional' | 'basic';
+export type Family = 'cognitive' | 'emotional' | 'basic' | 'platform' | 'reasoning' | 'trading' | 'workplace';
 
 /**
  * drill    – endless, adaptive level, feedback on
@@ -43,6 +73,11 @@ export interface GameConfig {
   /** Keep serving items until totalSeconds runs out ("as many puzzles as possible"). */
   openEnded?: boolean;
   maxLevel: number;
+  /**
+   * Adaptive ladder in every mode: a right answer moves up a level, a wrong one moves down.
+   * Timed and test runs then score the highest level won, not the number of items finished.
+   */
+  ladder?: boolean;
 }
 
 export interface Outcome {
@@ -106,6 +141,8 @@ export interface GameModule<I = any, A = any> {
   explainAfter?: boolean;
   /** Short note shown in the game's intro about how faithful the copy is. */
   fidelityNote?: string;
+  /** Where candidates have reported this format. */
+  seenAt?: string;
 }
 
 export interface ItemRecord<I = unknown, A = unknown> {

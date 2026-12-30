@@ -13,6 +13,18 @@ const COG3: GameId[] = ['token-tally', 'turn-copy', 'red-pen'];
 const EI: GameId[] = ['face-match', 'feeling-forecast', 'best-response'];
 
 export const BATTERIES: Battery[] = [
+  {
+    id: 'platform-short',
+    name: 'HireVue games, short set',
+    games: ['shape-spin', 'digit-recall', 'number-pick'],
+    note: 'For a CommBank or BHP style invite. Candidates report two or three games; a picture-based personality one cannot be drilled, so it is left out.',
+  },
+  {
+    id: 'platform-full',
+    name: 'HireVue games, all seven',
+    games: ['number-pick', 'shape-spin', 'digit-recall', 'ring-back', 'odd-one-out', 'path-slide', 'light-sum'],
+    note: 'For ANZ, Telstra or any invite that does not say which games you will get.',
+  },
   { id: 'cog6', name: 'Cognitive, 6 games', games: COG6, note: 'The full cognitive battery: numerical, problem solving and verbal.' },
   {
     id: 'cog3',
@@ -32,6 +44,30 @@ export const BATTERIES: Battery[] = [
     games: [...COG6, ...EI, 'basics-40'],
     note: 'For a one-sitting invite of about 70 minutes with all three assessments. Use a mouse.',
   },
+  {
+    id: 'judgement',
+    name: 'Workplace judgement + data',
+    games: ['work-call', 'data-desk'],
+    note: 'For Amberjack and Cappfinity style invites. Follow it with the three-question video interview.',
+  },
+  {
+    id: 'reasoning',
+    name: 'Reasoning battery',
+    games: ['data-desk', 'pattern-grid', 'logic-room'],
+    note: 'For numerical and logical tests, such as Macquarie’s. Add a verbal set from elsewhere: there is no verbal reasoning here yet.',
+  },
+  {
+    id: 'deductive',
+    name: 'Deductive games',
+    games: ['switch-box', 'grid-gap'],
+    note: 'For Aon (cut-e) invites.',
+  },
+  {
+    id: 'trading',
+    name: 'Trading-firm battery',
+    games: ['next-number', 'odds-on', 'quick-80', 'code-match', 'rule-flip'],
+    note: 'For Optiver and similar. The real tests are separate links, so you can also run them one at a time from Drill.',
+  },
 ];
 
 /** Tutorials: 2-3 untimed practice items; long items get 2. */
@@ -43,6 +79,13 @@ export const TUTORIAL_ROUNDS: Partial<Record<GameId, number>> = {
   'best-response': 2,
   'basics-40': 2,
   'basics-8': 2,
+  'ring-back': 1,
+  'path-slide': 2,
+  'data-desk': 2,
+  'logic-room': 2,
+  'next-number': 2,
+  'odds-on': 2,
+  'work-call': 1,
 };
 
 export function gameSeconds(cfg: GameConfig): number {

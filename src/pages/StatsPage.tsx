@@ -8,6 +8,8 @@ import { SCORED_MODES, standingFrom } from '../lib/history';
 import { RateBar, seqFill, TrendChart } from './Charts';
 
 const RECENT = 100;
+/** Games whose items carry a topic worth breaking down. */
+const WITH_TOPICS: GameId[] = ['number-pick', 'digit-recall', 'data-desk', 'logic-room', 'work-call', 'next-number', 'odds-on', 'quick-80', 'rule-flip'];
 const fmtDate = (t: number) => new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 
 interface GameStats {
@@ -234,6 +236,7 @@ export function StatsPage() {
   const [runs, setRuns] = useState<RunLog[] | null>(null);
   const [items, setItems] = useState<ItemLog[]>([]);
   const [msg, setMsg] = useState('');
+  const [askDelete, setAskDelete] = useState(false);
 
   const load = async () => {
     const [r, i] = await Promise.all([store.runs(), store.items()]);
@@ -308,6 +311,10 @@ export function StatsPage() {
         <TopicBreakdown title="EI scenarios: accuracy by difficulty" items={[...itemsOf('feeling-forecast'), ...itemsOf('best-response')]} />
       )}
 
+      {WITH_TOPICS.filter((id) => itemsOf(id).length >= 5).map((id) => (
+        <TopicBreakdown key={id} title={`${GAMES[id].name}: accuracy by type`} items={itemsOf(id)} />
+      ))}
+
       <div className="card">
         <h2>Your data</h2>
         <p className="muted small">Everything is stored in this browser only. Export a backup to move it to another device.</p>
@@ -348,13 +355,14 @@ export function StatsPage() {
           <button
             className="btn btn-ghost"
             onClick={async () => {
-              if (!confirm('Delete all runs and logged items from this browser? This cannot be undone.')) return;
+              if (!askDelete) return setAskDelete(true);
+              setAskDelete(false);
               await store.clearAll();
               await load();
               setMsg('All stats deleted.');
             }}
           >
-            Delete all stats
+            {askDelete ? 'Really delete everything? This cannot be undone' : 'Delete all stats'}
           </button>
         </div>
         {msg && <p className="flash">{msg}</p>}
