@@ -79,7 +79,7 @@ export function Home() {
         </button>
         <button className="card action-card" onClick={() => go('test')}>
           <span className="action-title">Test mode</span>
-          <span>A full battery under exam conditions: required tutorials, no pausing, one attempt per game.</span>
+          <span>A full battery under exam conditions: the real order and timers, one attempt per game.</span>
         </button>
         <button className="card action-card" onClick={() => go('interview')}>
           <span className="action-title">Video interview</span>
@@ -123,7 +123,7 @@ export function Home() {
         </p>
       </section>
       <p className="muted small">
-        Unofficial practice tool, not affiliated with any test provider. Game rules and timings are approximations from
+        Unofficial practice tool, not affiliated with any test provider, bank or employer named here. Game rules and timings are approximations from
         public descriptions; scores here are not real percentiles.
       </p>
     </div>
